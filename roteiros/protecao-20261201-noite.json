@@ -13,13 +13,12 @@
     "É considerada a oração mais antiga a Maria, rezada pelos primeiros *cristãos*.",
     "À vossa proteção recorremos, Santa Mãe de *Deus*;",
     "não desprezeis as nossas súplicas em nossas *necessidades*,",
-    "mas livrai-nos sempre de todos os *perigos*,",
-    "ó Virgem gloriosa e *bendita*.",
+    "mas livrai-nos sempre de todos os perigos, ó Virgem gloriosa e *bendita*.",
     "Mãe, que Jesus nos deu aos pés da cruz, guarda esta noite quem eu *amo*.",
     "Por Cristo, nosso Senhor, *amém*."
   ],
   "referencia": {
-    "linha": 6,
+    "linha": 5,
     "texto": "João 19,27"
   },
   "cenas": [
@@ -28,7 +27,6 @@
     "virgin mary statue",
     "praying hands light",
     "storm clouds light",
-    "white roses",
     "crucifix church",
     "moon clouds night",
     "mother child sunset"
@@ -43,7 +41,7 @@
     "https://aleteia.org/2016/07/08/let-us-pray-the-earliest-known-marian-prayer",
     "https://catholicculture.org/culture/liturgicalyear/prayers/view.cfm?id=1084"
   ],
-  "legenda": "À vossa proteção recorremos, Santa Mãe de Deus 🕯️\n\nUma oração encontrada num papiro de mais de 1.700 anos: os primeiros cristãos já corriam para o colo de Maria. Envie para a sua mãe ou para alguém que está com medo e escreva AMÉM.\n\n#nossasenhora #oração #oracaodanoite #maria #advento #catolico #igrejacatolica #candeiadiaria"
-  ,"slot": "noite",
+  "legenda": "À vossa proteção recorremos, Santa Mãe de Deus 🕯️\n\nUma oração encontrada num papiro de mais de 1.700 anos: os primeiros cristãos já corriam para o colo de Maria. Envie para a sua mãe ou para alguém que está com medo e escreva AMÉM.\n\n#nossasenhora #oração #oracaodanoite #maria #advento #catolico #igrejacatolica #candeiadiaria",
+  "slot": "noite",
   "data": "2026-12-01"
 }
