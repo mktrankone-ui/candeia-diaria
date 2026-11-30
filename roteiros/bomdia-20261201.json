@@ -1,0 +1,48 @@
+{
+  "id": "bomdia-20261201",
+  "serie": "Terça-feira",
+  "tema": "amanhecer",
+  "trilha_tema": "amanhecer",
+  "fundo": "videos",
+  "voz": "masculina",
+  "formato": "bom_dia",
+  "estilo": "classico",
+  "layout": "centro",
+  "rodape": "Bom dia!",
+  "linhas": [
+    "Deus, hoje é terça-feira, 1º de dezembro, o primeiro dia do mês do *Natal*.",
+    "Obrigado por me acordar em pleno Advento, esperando o Teu *Filho*.",
+    "Entrego nas Tuas mãos este mês inteiro e tudo o que ele *trouxer*.",
+    "Jesus agradeceu ao Pai por revelar o Seu amor aos *pequeninos*.",
+    "Dá-me um coração simples, que sabe esperar e *confiar*.",
+    "Que neste mês eu faça as pazes com quem está *afastado* de mim.",
+    "Abençoa o meu trabalho, a minha casa e cada pessoa que eu *amo*.",
+    "Nossa Senhora, que esperou Jesus em silêncio, prepara o meu *coração*.",
+    "Em nome de Jesus, *amém*."
+  ],
+  "referencia": {
+    "linha": 3,
+    "texto": "Lucas 10,21"
+  },
+  "cenas": [
+    "sunrise mountains",
+    "sunrise sky clouds",
+    "person walking road sunrise",
+    "sun rays clouds",
+    "morning mist lake",
+    "couple hug sunset",
+    "family walking field",
+    "virgin mary statue",
+    "sunrise cross",
+    "family hug sunset"
+  ],
+  "cta": [
+    "Envie este bom dia para quem você quer *abraçar* neste Natal",
+    "Dezembro começou com oração"
+  ],
+  "cta_falado": "Envie este bom dia para alguém que você quer abraçar neste Natal.",
+  "cta_tipo": "enviar",
+  "legenda": "Bom dia, Deus 🙏 Terça-feira, 1º de dezembro\n\nComeçou dezembro, o mês do Natal. Pense em alguém que você quer abraçar neste Natal e envie este bom dia para essa pessoa agora. Escreva AMÉM para entregar o mês a Deus.\n\n#bomdia #bomdiadeus #tercafeira #dezembro #advento #oracao #candeiadiaria #catolico #igrejacatolica",
+  "slot": "bomdia",
+  "data": "2026-12-01"
+}
