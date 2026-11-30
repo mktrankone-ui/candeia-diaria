@@ -1,10 +1,27 @@
-== protecao-20261201-noite
-ok 0 candle light dark 796784 | flame, candle, dark, darkness, light, one, single, black, night, fire, black fire, black candle, black candles, candle, candle, candle, candle, candle
-ok 4 storm clouds light 8029038 | clouds, sky, atmosphere, nature, cloudscape, cloudy, storm, weather, rain
-ok 5 crucifix church 784764 | church, cross, crucifix, jesus, christ, faith, golden, good friday, bible, schwerin, mecklenburg western pomerania, pulpit, gothic, good friday, good friday, good friday, schwerin, pulpit, pulpit, pulpit, pulpit, pulpit
-ok 6 moon clouds night 1235270 | landscape, sea, moon, heaven, fog, clouds, stars, nature, night, waves, blue
-ok 7 mother child sunset 9950817 | newborn, baby, baby hand, hand holding, motherhood, love, softness, bonding, tenderness, family, baby skin, cuteness, closeness, touch, baby clothing, care, sensuality, wrinkles, colors, mother and child
+== bomdia-20261201
+ok 0 sunrise ocean 223040 | mountain, sunrise, ocean, oahu, makapuu, hawaii
+ok 1 sunrise sky clouds 48976 | sunrise, clouds, mist, fog, morning, sky, nature, landscape, hills, scenic, outdoors, scenery, bohemian switzerland
+ok 2 person walking road sunrise 139365 | beach, sand, sunrise, shore, water, sea, ocean, gran canaria, spain, summer, running, man, woman, hiking, walking
+ok 3 sun rays clouds 86745 | clouds, sunset, sky, weather, atmosphere, sun, rays, nature, panorama, landscape
+ok 4 morning mist lake 127994 | fog, sunrise, lake, morning, water, calm, peaceful, netherlands, drenthe, mist, drone, 4k, aerial, nature
+ok 5 couple hug sunset 88166 | sunset, ocean, rocks, waves, sea, couple, people, colourful, water, holiday, peaceful, calm, dusk
+ok 6 sunrise field 130181 | sunrise, field, fog, trees, drone, 4k, aerial, forest, netherlands, drenthe, nature
+ok 7 sun rays forest 382586 | man, hiking, sun rays, misty forest, sunlight, fog, woodland, nature, sunbeams, trees, morning light, atmospheric, forest
+ok 8 sunrise field 129080 | mist, fog, field, trees, birds, morning, farmland, sunrise, netherlands, drenthe, forest
+ok 9 morning mist lake 188595 | mountains, lake, autumn, autumnal leaves, reflection, water surface, morning light, tranquility, majestic, mt togakushi, japan, landscape, timelapse
 AVISO: narração pelo edge-tts (não oficial). Cadastre AZURE_SPEECH_KEY antes de monetizar.
-trilha 465 Drifting Off (Calm)
-ok protecao-20261201-noite (44.0s, fundo=fotos, voz=pt-BR-ThalitaMultilingualNeural)
+trilha 119 New Dawn (Inspiring)
+[vost#0:0/rawvideo @ 0x64b90a2b9a40] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x64b90a2b96c0] Error muxing a packet
+[out#0/rawvideo @ 0x64b90a2b96c0] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x64b90a2b96c0] Terminating thread with return code -32 (Broken pipe)
+ok bomdia-20261201 (50.6s, fundo=videos, voz=pt-BR-AntonioNeural)
 1 vídeo(s) gerado(s)
+[vost#0:0/rawvideo @ 0x65105df55300] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x65105dea6fc0] Error muxing a packet
+[out#0/rawvideo @ 0x65105dea6fc0] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x65105dea6fc0] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x65105dea6fc0] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x65105dea6fc0] Error closing file: Broken pipe
