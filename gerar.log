@@ -1,34 +1,57 @@
-== advento1-20261129-noite
-ok 0 candle flame dark 2692556 | tea light, light, worships, candlelight, flame, meditation, prayer, candle, contemplative, memorial candle, ecclesiastical, shining, memorial lights, sacrificial candle, sacrificial light, reflection, warmth, burn, grief, seem, consolation, meditation, meditation, meditation, prayer, candle, candle, candle, candle, candle, grief
-ok 1 advent wreath 4707370 | advent, advent wreath, candles, christmas, christmas time, fir branch, pre-christmas time, decoration
-ok 2 path forest light 7119503 | forest, path, trees, walk, nature, way, outdoors, wilderness
-ok 3 milky way 4055838 | road, night, stars, milky way, galaxy, milky way, milky way, galaxy, galaxy, galaxy, galaxy, galaxy
-ok 4 candle light 1012936 | candle, flame, fire, light, burn, wax candle, candlelight, comfortable, darkness, romantic, mood, dark
-ok 5 night sky stars 4416194 | milky way, galaxy, stars, night, nature, sky, cosmos, night sky, bakground
-ok 6 night sky stars 7009453 | meteor shower, starry sky, sky, nature, stars, night, night sky, meteor shower, meteor shower, meteor shower, meteor shower, meteor shower
-ok 7 candle flame dark 7678622 | hanukkah, candle, fire, flame, fireplace, ignition, wicks, hot, candlestick, oil
-ok 8 candle light dark 2541239 | candle, warmth, flame, candlelight, warm, wax, light
+== bomdia-20261201
+ok 0 sunrise mountains 85373 | aerial drone, lake, waterfall, rocks, waves, water, alpes, dolomiti, dolomites, alpine, mountains, nature, italy, national park, forest, woods, flowers, scenic, reflection, sunrise, landscape, panorama, sunset
+ok 1 sunrise sky clouds 85371 | lake, mountains, sunrise, reflection, clouds, low clouds, wilderness, sky, low lying clouds, movement, landscape
+ok 2 person walking road sunrise 50701 | man, walking, silhouette, sunlight, relax, person, nature, sunrise
+ok 3 sun rays clouds 283159 | sunset, nature, twilight, beach, dark, sea, ocean, clouds, horizon, love, seascape, water, scenery, silhouette, evening, scenic, sun rays, sun, boat, people, seagull, bird, sky, meditation, spiritual
+ok 4 morning mist lake 75034 | swamp, fog, water mist, morning, travel, tourism, republic of korea, landscape
+ok 5 couple hug sunset 197549 | couple, sunset, sea, ocean, beach, sky, nature, landscape, water, dawn, lanzarote, canary islands
+ok 6 sunrise field 129083 | mist, fog, field, trees, birds, morning, farmland, sunrise, netherlands, drenthe, forest
+ok 7 sunrise ocean 215485 | sea, ocean, bridge, sun, sunrise, nature
+ok 8 morning mist lake 235235 | duck, lake, morning, mist, fog, haze, belgium, beach, ter hills resort, centerparcs, early, outdoors
+ok 9 sunrise sky clouds 47126 | sun, sky, hot sun, sunrise, sunlight, summer, nature, clouds
 AVISO: narração pelo edge-tts (não oficial). Cadastre AZURE_SPEECH_KEY antes de monetizar.
+trilha 115 New Dawn (Hopeful)
+[vost#0:0/rawvideo @ 0x5cac0dc0d2c0] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x5cac0dc0cf40] Error muxing a packet
+[out#0/rawvideo @ 0x5cac0dc0cf40] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x5cac0dc0cf40] Terminating thread with return code -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x63cc965736c0] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x63cc964c1200] Error muxing a packet
+[out#0/rawvideo @ 0x63cc964c1200] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x63cc964c1200] Terminating thread with return code -32 (Broken pipe)
+ok bomdia-20261201 (50.6s, fundo=videos, voz=pt-BR-AntonioNeural)
+== protecao-20261201-noite
+ok 4 storm clouds light 41452 | blue, clouds, blue sky, bright, clouds sky, cloudscape, cloudy, day, fluffy, light, natural, nature, scene, space, storm, summer, sunlight
+AVISO: narração pelo edge-tts (não oficial). Cadastre AZURE_SPEECH_KEY antes de monetizar.
+  idioma errado (it, pt=0.01) tentativa 1: ó Virgem gloriosa e bendita.
+  idioma errado (it, pt=0.00) tentativa 2: ó Virgem gloriosa e bendita.
+  trocando a narração inteira para a voz de reserva pt-BR-FranciscaNeural
 trilha 96 Floating Light (Peaceful)
-ok advento1-20261129-noite (42.5s, fundo=fotos, voz=pt-BR-ThalitaMultilingualNeural)
-== bomdia-20261129
-ok 0 morning mist lake 1122492 | reflection, nature, two toned, water, natural, landscape, sky, natural beauty, nature landscape, peaceful, outdoor, tranquil, meditation nature, meditation, fog, tree, lake, pond, foggy, haze, misty, morning
-ok 1 sunrise ocean 4701313 | sun, morning, sunrise, sky, red, landscape, cloud, water, nature, ocean, sunset, seagull, sun, sunrise, sunset, sunset, seagull, seagull, seagull, seagull, seagull
-ok 2 morning mist lake 2826762 | lake, fog, morning, water, nature, landscape, trees, summer, outdoor, reflection, blue, green, bright, light, weather, park, natural, sunrise, dawn, blue sky, sunlight, sky, scenery
-ok 3 morning mist lake 4469102 | landscape, nature, clouds, the water, lake, scenic, trees, mood, sky, morning, fall, environment, atmospheric, natural, colors, reflections, quebec, canada, morning, morning, morning, morning, morning, canada, canada
-ok 4 candle light dark 4825401 | candle, smoke, glow, wick, blown out, dark, light, mood
-ok 5 morning mist lake 290688 | early morning, sunrise, clouds, canim lake, british columbia, canada, scenery, weather, beautiful, nature, mood, outdoor, reflections, morning glory, countryside, landscape, fog, tree, british columbia, weather, morning glory, morning glory, morning glory, morning glory, morning glory
-ok 6 morning mist lake 1037923 | night, forest, river, lake, fog, trees, water, dawn, morning, early morning, nature, vacation, travels, journey, beach
-ok 7 sunrise ocean 2816820 | tenby, sunrise, seascape, light, beach, rocks, tide, golden hour, first light, pembrokeshire, wales, uk, beautiful, feel good, seaside, vacation, coast, tourism, britain, alone, sea, ocean, nature, brown sunrise, brown alone
-ok 8 sunrise ocean 2783491 | zanzibar, nature, sea, africa, sunrise, indian ocean
-ok 9 sun rays forest 4572778 | hike, forest, people, fall, uetliberg, zurich, canton, switzerland, few, love, summer, nature, path, light, sun, beam, fir tree, tree, green, leaves
-AVISO: narração pelo edge-tts (não oficial). Cadastre AZURE_SPEECH_KEY antes de monetizar.
-trilha 509 Forever (Hopeful)
-ok bomdia-20261129 (49.7s, fundo=fotos, voz=pt-BR-AntonioNeural)
-== joaopaulo-20261130-noite
-ok 0 candle light dark 3891027 | candle, christmas, light, the atmosphere, christmas motif, advent season, christmas decoration, christmas tree, christmas tree decorations
-ok 3 storm clouds light 5391392 | sky, cloud, sunset, clouds, nature, summer, weather, sun, cumulus, atmosphere, landscapes, storm, magic, dream
-AVISO: narração pelo edge-tts (não oficial). Cadastre AZURE_SPEECH_KEY antes de monetizar.
-trilha 216 Against All Odds (Emotional)
-ok joaopaulo-20261130-noite (74.2s, fundo=fotos, voz=pt-BR-AntonioNeural)
-3 vídeo(s) gerado(s)
+[vost#0:0/rawvideo @ 0x587476ced9c0] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x587476c3a380] Error muxing a packet
+[out#0/rawvideo @ 0x587476c3a380] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x587476c3a380] Terminating thread with return code -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x6072a73799c0] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x6072a72c6380] Error muxing a packet
+[out#0/rawvideo @ 0x6072a72c6380] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x6072a72c6380] Terminating thread with return code -32 (Broken pipe)
+ok protecao-20261201-noite (42.2s, fundo=videos, voz=pt-BR-FranciscaNeural)
+2 vídeo(s) gerado(s)
+[vost#0:0/rawvideo @ 0x5ba1cc4999c0] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x5ba1cc3e6380] Error muxing a packet
+[out#0/rawvideo @ 0x5ba1cc3e6380] Task finished with error code: -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x606c4a5d2440] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x606c4a5a53c0] Error muxing a packet
+[out#0/rawvideo @ 0x606c4a5a53c0] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x606c4a5a53c0] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x5ba1cc3e6380] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x606c4a5a53c0] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x606c4a5a53c0] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x5ba1cc3e6380] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x5ba1cc3e6380] Error closing file: Broken pipe
