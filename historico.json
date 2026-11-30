@@ -1245,5 +1245,68 @@
    "https://vaticannews.va/en/pope/news/2021-05/gun-shots-fear-prayer-and-forgiveness.html",
    "https://www.fatima.pt/pt/news/topdf/passam-hoje-45-anos-do-atentado-a-vida-do-papa-joao-paulo-ii"
   ]
+ },
+ {
+  "id": "bomdia-20261201",
+  "data": "2026-12-01",
+  "slot": "bomdia",
+  "serie": "Terça-feira",
+  "formato": "bom_dia",
+  "tema": "amanhecer",
+  "fundo": "videos",
+  "estilo": "classico",
+  "layout": "centro",
+  "voz": "masculina",
+  "cta_tipo": "enviar",
+  "referencia": "Lucas 10,21",
+  "trilha": "New Dawn (Uplifting)",
+  "duracao": 50.6,
+  "horario_publicacao": "2026-12-01T06:30:00-03:00",
+  "metricool_id": 447734813,
+  "cenas": [
+   "sunrise mountains",
+   "sunrise sky clouds",
+   "person walking road sunrise",
+   "sun rays clouds",
+   "morning mist lake",
+   "couple hug sunset",
+   "family walking beach sunset",
+   "church candles",
+   "cross sunset",
+   "family hug sunset"
+  ]
+ },
+ {
+  "id": "protecao-20261201-noite",
+  "data": "2026-12-01",
+  "slot": "noite",
+  "serie": "Reze comigo a oração mais antiga a Maria",
+  "formato": "tradicional",
+  "tema": "nossa_senhora",
+  "fundo": "fotos",
+  "estilo": "poppins",
+  "layout": "centro",
+  "voz": "feminina",
+  "cta_tipo": "enviar",
+  "referencia": "João 19,27",
+  "trilha": "Drifting Off (Calm)",
+  "duracao": 44.0,
+  "horario_publicacao": "2026-12-01T20:30:00-03:00",
+  "metricool_id": 447725140,
+  "cenas": [
+   "candle light dark",
+   "church candles",
+   "virgin mary statue",
+   "praying hands light",
+   "storm clouds light",
+   "crucifix church",
+   "moon clouds night",
+   "mother child sunset"
+  ],
+  "oracao": "À vossa proteção (Sub tuum praesidium)",
+  "fontes": [
+   "https://aleteia.org/2016/07/08/let-us-pray-the-earliest-known-marian-prayer",
+   "https://catholicculture.org/culture/liturgicalyear/prayers/view.cfm?id=1084"
+  ]
  }
 ]
