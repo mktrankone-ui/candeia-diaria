@@ -1,41 +1,10 @@
-== bomdia-20261201
-ok 0 morning mist lake 298524 | lake, nature, mountains, forest, landscape, clouds, foggy, valley, magic, morning, haze, fog, sunrise, trees, mist, summer
-ok 1 sunrise sky clouds 42481 | sea, wave, ocean, water, sky, beach, waves, nature, blue, landscape, sunrise, clouds, horizon, sun, seascape, summer, beautiful, travel, dusk, island, storm
-ok 2 person walking road sunrise 223578 | man, walking, fog, morning, scenic, sunrise, hiking, alone, drenthe, netherlands, landscape
-ok 3 sun rays clouds 364194 | sunbeams, sun rays, sunrise, sunset, golden hour, valley, mountains, clouds, highland, rural, village, ha giang, vietnam, drone, aerial, 4k
-ok 4 morning mist lake 316173 | sunset, landscape, hill, fog, morning mist, forest, nature, mood, morning mood, fall, autumn day
-ok 5 couple hug sunset 200478 | couple, sea, beach, waves, sunset, sunrise, canary islands, spain, water, lanzarote, foam, romantic
-ok 6 sunrise ocean 201386 | footprint, sea, ocean, waves, beach, sunset, water, sky, travel, sunrise, seascape, landscape, sand, nature
-ok 7 sunrise sky clouds 39346 | cloudscape, tropics, vietnam, muine, time-lapse, sunrise, sunset, outdoors, landscape, dawn, ocean, sea, summer, dusk, nature, palms, trees, horizon, twilight, forest, sky, clouds
-ok 8 morning mist lake 111101 | forest, nature, fog, mist, morning, early, daylight, netherlands, drenthe, trees, road, path, live wallpaper
-ok 9 sunrise field 130178 | sunrise, fog, trees, forest, drone, 4k, aerial, field, netherlands, drenthe, nature
+== protecao-20261201-noite
+ok 0 candle light dark 796784 | flame, candle, dark, darkness, light, one, single, black, night, fire, black fire, black candle, black candles, candle, candle, candle, candle, candle
+ok 4 storm clouds light 8029038 | clouds, sky, atmosphere, nature, cloudscape, cloudy, storm, weather, rain
+ok 5 crucifix church 784764 | church, cross, crucifix, jesus, christ, faith, golden, good friday, bible, schwerin, mecklenburg western pomerania, pulpit, gothic, good friday, good friday, good friday, schwerin, pulpit, pulpit, pulpit, pulpit, pulpit
+ok 6 moon clouds night 1235270 | landscape, sea, moon, heaven, fog, clouds, stars, nature, night, waves, blue
+ok 7 mother child sunset 9950817 | newborn, baby, baby hand, hand holding, motherhood, love, softness, bonding, tenderness, family, baby skin, cuteness, closeness, touch, baby clothing, care, sensuality, wrinkles, colors, mother and child
 AVISO: narração pelo edge-tts (não oficial). Cadastre AZURE_SPEECH_KEY antes de monetizar.
-trilha 117 New Dawn (Uplifting)
-[vost#0:0/rawvideo @ 0x5b0a08d07680] Error submitting a packet to the muxer: Broken pipe
-    Last message repeated 1 times
-[out#0/rawvideo @ 0x5b0a08cb1e00] Error muxing a packet
-[out#0/rawvideo @ 0x5b0a08cb1e00] Task finished with error code: -32 (Broken pipe)
-[vost#0:0/rawvideo @ 0x5c92dd45c040] Error submitting a packet to the muxer: Broken pipe
-    Last message repeated 1 times
-[out#0/rawvideo @ 0x5c92dd387a40] Error muxing a packet
-[out#0/rawvideo @ 0x5c92dd387a40] Task finished with error code: -32 (Broken pipe)
-[out#0/rawvideo @ 0x5c92dd387a40] Terminating thread with return code -32 (Broken pipe)
-[vost#0:0/rawvideo @ 0x60782a3b6200] Error submitting a packet to the muxer: Broken pipe
-    Last message repeated 1 times
-[out#0/rawvideo @ 0x60782a346b00] Error muxing a packet
-[out#0/rawvideo @ 0x60782a346b00] Task finished with error code: -32 (Broken pipe)
-[out#0/rawvideo @ 0x60782a346b00] Terminating thread with return code -32 (Broken pipe)
-[vost#0:0/rawvideo @ 0x649c89683c00] Error submitting a packet to the muxer: Broken pipe
-    Last message repeated 1 times
-[out#0/rawvideo @ 0x649c89683880] Error muxing a packet
-[out#0/rawvideo @ 0x649c89683880] Task finished with error code: -32 (Broken pipe)
-[out#0/rawvideo @ 0x649c89683880] Terminating thread with return code -32 (Broken pipe)
-ok bomdia-20261201 (50.6s, fundo=videos, voz=pt-BR-AntonioNeural)
+trilha 465 Drifting Off (Calm)
+ok protecao-20261201-noite (44.0s, fundo=fotos, voz=pt-BR-ThalitaMultilingualNeural)
 1 vídeo(s) gerado(s)
-[vost#0:0/rawvideo @ 0x55bcd78b90c0] Error submitting a packet to the muxer: Broken pipe
-    Last message repeated 1 times
-[out#0/rawvideo @ 0x55bcd7842300] Error muxing a packet
-[out#0/rawvideo @ 0x55bcd7842300] Task finished with error code: -32 (Broken pipe)
-[out#0/rawvideo @ 0x55bcd7842300] Terminating thread with return code -32 (Broken pipe)
-[out#0/rawvideo @ 0x55bcd7842300] Error writing trailer: Broken pipe
-[out#0/rawvideo @ 0x55bcd7842300] Error closing file: Broken pipe
