@@ -1,10 +1,10 @@
 {
- "atualizado_em": "2026-11-23",
+ "atualizado_em": "2026-11-30",
  "horarios": {
   "bomdia": "06:30 do próprio dia",
-  "noite": "18:30",
+  "noite": "20:30",
   "fuso": "America/Sao_Paulo",
-  "teste": "TESTE desde 24/11 (pedido do Fernando, 23/11): bom dia às 06:30 do próprio dia em vez de 22:00 da véspera. Motivo: views do TikTok travadas em ~200 por vídeo há 3 semanas (mediana 191/217/171) e os 2 vídeos acima de 500 do início saíram às 8h; quem vê 'bom dia' de manhã compartilha na hora. Medir até 07/12: mediana de views e compartilhamentos do bom dia às 06:30 x bom dia às 22:00 (TK mediana 202, 3 shares/vídeo em 29/10-22/11). Se ficar abaixo, volta para 22:00 da véspera. Noite às 18:30 segue em teste até 30/11 (se ficar abaixo de IG 134 / TK 189, volta para 20:30 a partir de 01/12)."
+  "teste": "Bom dia às 06:30 do próprio dia (TESTE desde 24/11, medir até 07/12). Parcial 30/11 (6 vídeos): TK mediana 188,5 views x 207 do bom dia às 22h da véspera (21 vídeos), mas shares no TK subiram (mediana 8,5 x 3; 3,6% x 2,2% das views); IG caiu (157 x 195 views). Se em 07/12 o TK seguir abaixo de 207, volta para 22:00 da véspera. Noite: o teste das 18:30 (17–29/11) ficou abaixo nas duas semanas (TK mediana 126 em 13 vídeos x 189,5 às 20:30; IG 117 x 133,5). Como combinado, a noite VOLTA para 20:30 a partir de 01/12 (TESTE T2 abaixo). Exceção 08/12: vídeo extra às 12:00 (TESTE T1)."
  },
  "pesos_series": {
   "Oração da manhã": 1.0,
@@ -79,27 +79,37 @@
   "Ainda não vêm do Metricool (23/11, período todo e últimos 7 dias): retenção % do IG (IGRE27), alcance, tempo médio, % assistido e % For You do TikTok (TKPO11/13/15/16); IGEV43/44 só 0. Seguidores do TK via TKEV07.",
   "23/11 (Fernando aprovou): TESTE noite curta. Vídeos da noite com até 40 s (7 a 8 frases), pedido de oração já na 1ª frase/1º segundo (ex.: 'Se o seu coração está apertado hoje, reze comigo') e fechamento com CTA 'enviar' para um destinatário específico (mãe, quem está doente, quem procura emprego). Motivo: noite tem mediana 0 compartilhamento no TikTok contra 3 do bom dia; vídeos de 60 s+ não tiveram mais views que os curtos. Vídeos longos (60–75 s) só nos formatos terco, salmo ou evangelho e no máximo 1 a cada 4 vídeos até o perfil se aproximar dos requisitos de monetização. Medir até 07/12.",
   "23/11: compartilhamento é a alavanca para passar de 500 views no TikTok. Melhor vídeo recente: bom dia de domingo de Cristo Rei (569 views, 25 shares). Priorizar CTA 'enviar' com destinatário específico e aproveitar festas e datas litúrgicas no bom dia.",
-  "23/11 (ideia do Fernando): TESTE formato 'historia' (história de santo/milagre/episódio da Igreja com gancho de curiosidade, ex.: 'Você conhece a história de Santa Isabel?', 'O Papa que desafiou o comunismo'), 2x por semana na noite, 45–75 s, só fatos com fonte. Medir até 07/12: views, shares e retenção no TikTok contra a mediana da noite (TK 186). O antigo 'santo' (17/11 Santa Isabel, sem gancho de história: TK 172, 0 shares) não serve de comparação direta: o teste é o formato narrativo com curiosidade."
+  "23/11 (ideia do Fernando): TESTE formato 'historia' (história de santo/milagre/episódio da Igreja com gancho de curiosidade, ex.: 'Você conhece a história de Santa Isabel?', 'O Papa que desafiou o comunismo'), 2x por semana na noite, 45–75 s, só fatos com fonte. Medir até 07/12: views, shares e retenção no TikTok contra a mediana da noite (TK 186). O antigo 'santo' (17/11 Santa Isabel, sem gancho de história: TK 172, 0 shares) não serve de comparação direta: o teste é o formato narrativo com curiosidade.",
+  "30/11 (5ª análise, semana 23–29/11, pistas): TK 76→102 seguidores (+26; antes +28 e +28), IG 39→48 (+9). TK 14 vídeos: 2.423 views, média 173 (antes 213), mediana 165 (antes 183), nenhum acima de 500. Shares TK subiram (62 x 53), quase todos do bom dia (53).",
+  "Curva TK: ganho diário médio 2,6 (02–08/11) → 4,0 → 4,0 → 3,7 (23–29/11). Subiu nas primeiras semanas e agora está estável em ~4/dia, não acelerando. Os dias de mais seguidores coincidem com festas: 22/11 Cristo Rei +11, 21/11 +8, 29/11 Advento +6.",
+  "Padrão dos vídeos acima de 500 no TK (3 de 61): manhã, curtos (43–49 s), grande festa/devoção na 1ª frase. Os outros 58 ficam entre ~100 e ~400. Metricool não traz retenção nem % For You do TK (TKPO11/13/15/16 vazios), então não dá para comparar gancho por retenção; o único sinal disponível é share/views.",
+  "Melhores TK da semana: Bom dia quinta 26/11 (Dia de Ação de Graças, 292 views, 11 shares) e Bom dia sexta 27/11 (N. Sra. das Graças/Medalha Milagrosa, 292, 11). No IG o 26/11 teve a melhor retenção de bom dia do perfil (19,7 s, 39% do vídeo, 47% passam dos 3 s). Data com motivo concreto ('pense em uma pessoa a quem você é grato') > dia da semana genérico (Domingo 29/11: 167).",
+  "Noite no TK: mediana 118 (7 vídeos), shares quase zero. Tradicionais curtas (Santo Anjo 42 s: 102; Pai-Nosso 48 s: 118) ficaram abaixo das tradicionais longas das semanas anteriores (Pai-Nosso+Ave-Maria 77 s: 268; Salve Rainha 63 s: 228). Pista de que, nas tradicionais, rezar a oração inteira vale mais que encurtar. Confundido com o horário 18:30.",
+  "História #1 (Kolbe, 26/11, 73 s): TK 110 views e 0 share (pior da noite), mas no IG teve 57% passando dos 3 s, o maior do perfil: o gancho segura no IG e não engatou no TK. Uma amostra; a #2 (João Paulo II, 30/11) entra na próxima análise.",
+  "Mesmo vídeo TK x IG: bom dias e a vela do Advento rendem 1,2–1,7x mais no TK; história, Santo Anjo e Pai-Nosso rendem mais no IG. Bom dia é o motor do TK; IG está estável em ~120 na noite.",
+  "Anomalia: Bom dia sexta 27/11 teve só 4 views e 4 de alcance no IG (no TK 292). Fernando precisa conferir se o Reel foi restringido (Status da conta) ou se não publicou direito.",
+  "Concorrência 30/11: TikTok bloqueou a leitura automática dos perfis e das páginas de busca, e o Chrome do Fernando não estava conectado nesta execução. Sem números novos; seguem valendo os padrões de 02/11 (bom dia com data, tradicionais completas, refazer campeões). A busca mostra páginas de tag por data ('bom dia hj dia 22 novembro'): o público procura o bom dia pela data, o que reforça data por extenso no texto da tela e na legenda.",
+  "Ideia (calendário): 08/12 Imaculada Conceição com a devoção popular da Hora da Graça ao meio-dia; 12/12 N. Sra. de Guadalupe (história do Juan Diego no banco de histórias); 13/12 Santa Luzia; 3º Domingo do Advento 13/12 (Gaudete, vela rosa)."
  ],
  "pesos_voz": {
   "feminina": 1.0,
   "masculina": 1.0
  },
  "pesos_cta": {
-  "amem": 1.0,
-  "enviar": 1.1,
+  "amem": 0.9,
+  "enviar": 1.2,
   "seguir": 0.8,
   "nome": 0.6
  },
  "pesos_formato": {
   "bom_dia": "fixo na manhã",
-  "tradicional": 1.4,
-  "oracao": 0.9,
-  "enviar": 0.9,
+  "tradicional": 1.2,
+  "oracao": 1.0,
+  "enviar": 0.8,
   "salmo": 0.9,
   "evangelho": 1.0,
   "santo": 1.0,
-  "terco": 1.1,
+  "terco": 1.0,
   "misericordia": 1.0,
   "exame": 1.0,
   "historia": 1.5
@@ -107,5 +117,23 @@
  "pesos_duracao": {
   "curto": 3.0,
   "longo": 0.7
- }
+ },
+ "testes": [
+  {
+   "id": "T1-festa-especial-0812",
+   "inicio": "2026-12-07",
+   "fim": "2026-12-09",
+   "o_que": "Solenidade da Imaculada Conceição (08/12) como vídeo especial: bom dia 06:30 com o nome da festa na 1ª frase e na capa ('Hoje é dia da Imaculada Conceição'), CTA enviar para a mãe + jaculatória para escrever ('Ó Maria concebida sem pecado, rogai por nós'); e 1 vídeo extra às 12:00 sobre a Hora da Graça (devoção popular do meio-dia de 08/12, contar como 'conta a tradição', com fonte). 12h é pico do público do TK no Metricool. Na véspera (07/12, noite 20:30) avisar: 'amanhã é dia da Imaculada'.",
+   "por_que": "Os 3 únicos vídeos do TK acima de 500 views são grandes festas (Todos os Santos 605, Cristo Rei 612, Sábado de N. Sra. 504). Nesta semana nenhum passou de 500; o melhor foi festa/devoção (Ação de Graças 292, Medalha Milagrosa 292).",
+   "como_medir": "Em 14/12: views TK de cada vídeo (meta >500), shares (meta >=15) e seguidores ganhos em 08–09/12 (TKEV08) contra a média de 3,7/dia de 23–29/11."
+  },
+  {
+   "id": "T2-noite-2030",
+   "inicio": "2026-12-01",
+   "fim": "2026-12-13",
+   "o_que": "Noite volta para 20:30, mantendo o teste da noite curta (até 40–48 s, pedido de oração no 1º segundo, CTA enviar para destinatário específico) e a história 2x por semana. Domingos do Advento: 'Acenda a vela comigo' (1ª vela 29/11: 211 views e 6 shares no TK, a melhor noite da semana).",
+   "por_que": "Noite às 18:30 caiu para mediana 118–126 no TK; às 20:30 era 189,5. A noite é o que puxa a média de views para baixo.",
+   "como_medir": "Em 07/12 e 14/12: mediana de views TK da noite (meta >=180, voltar ao patamar das 20:30) e shares da noite (mediana >=2)."
+  }
+ ]
 }
