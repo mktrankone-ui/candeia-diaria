@@ -1,0 +1,60 @@
+{
+  "id": "bakhita-20261202-noite",
+  "serie": "Santos que mudaram a história #3",
+  "tema": "fe",
+  "trilha_tema": "dificil",
+  "fundo": "videos",
+  "voz": "masculina",
+  "formato": "historia",
+  "estilo": "poppins",
+  "layout": "baixo",
+  "linhas": [
+    "Ela foi sequestrada aos 9 anos, vendida como escrava e virou *santa*.",
+    "Nasceu por volta de 1869, numa aldeia de Darfur, no *Sudão*.",
+    "O susto do sequestro foi tão grande que ela esqueceu o próprio *nome*.",
+    "Os traficantes a chamaram de Bakhita, que quer dizer *afortunada*.",
+    "Teve o corpo marcado com 114 golpes de faca, cobertos de *sal*.",
+    "Até que um cônsul italiano a comprou e a levou para a *Itália*.",
+    "Em Veneza, com as Irmãs Canossianas, ela conheceu o Deus que sempre a *amou*.",
+    "Em 1890 ela foi batizada com o nome de *Josefina*.",
+    "Quando quiseram levá-la de volta, ela escolheu ficar e servir a *Deus*.",
+    "Ela dizia que, se encontrasse quem a sequestrou, beijaria as mãos *deles*.",
+    "Porque foi por aquele caminho de dor que ela chegou a *Jesus*.",
+    "Morreu em 1947 e, no ano 2000, foi declarada *santa* por João Paulo II.",
+    "Santa Josefina Bakhita, rogai por nós. *Amém*."
+  ],
+  "referencia": {
+    "linha": 10,
+    "texto": "Romanos 8,28"
+  },
+  "fontes": [
+    "https://www.vatican.va/news_services/liturgy/documents/ns_lit_doc_20001001_giuseppina-bakhita_po.html",
+    "https://www.vaticannews.va/en/saints/02/08/st--josephine-bakhita--virgin.html",
+    "https://www.vatican.va/content/john-paul-ii/en/homilies/2000/documents/hf_jp-ii_hom_20001001_canonization.html"
+  ],
+  "cenas": [
+    "desert dunes sunset",
+    "desert dunes",
+    "storm clouds light",
+    "lonely road sunset",
+    "candle light dark",
+    "ocean waves sunset",
+    "church interior light",
+    "light through window",
+    "cathedral interior",
+    "praying hands light",
+    "cross sunset",
+    "church candles",
+    "sun rays clouds",
+    "sunrise ocean"
+  ],
+  "cta": [
+    "Envie para quem acha que não consegue *recomeçar*",
+    "Santos que mudaram a história"
+  ],
+  "cta_falado": "Envie esta história para alguém que acha que não consegue recomeçar.",
+  "cta_tipo": "enviar",
+  "legenda": "Santos que mudaram a história #3 🕯️\n\nSequestrada aos 9 anos e vendida como escrava, Bakhita encontrou Jesus na Itália e virou Santa Josefina Bakhita. Envie para alguém que acha que não consegue recomeçar e escreva AMÉM. Qual santo você quer ver no próximo?\n\n#santajosefinabakhita #bakhita #santos #fé #esperança #catolico #igrejacatolica #candeiadiaria",
+  "slot": "noite",
+  "data": "2026-12-02"
+}
