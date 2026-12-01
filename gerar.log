@@ -1,27 +1,58 @@
-== bomdia-20261201
-ok 0 sunrise ocean 223040 | mountain, sunrise, ocean, oahu, makapuu, hawaii
-ok 1 sunrise sky clouds 48976 | sunrise, clouds, mist, fog, morning, sky, nature, landscape, hills, scenic, outdoors, scenery, bohemian switzerland
-ok 2 person walking road sunrise 139365 | beach, sand, sunrise, shore, water, sea, ocean, gran canaria, spain, summer, running, man, woman, hiking, walking
-ok 3 sun rays clouds 86745 | clouds, sunset, sky, weather, atmosphere, sun, rays, nature, panorama, landscape
-ok 4 morning mist lake 127994 | fog, sunrise, lake, morning, water, calm, peaceful, netherlands, drenthe, mist, drone, 4k, aerial, nature
-ok 5 couple hug sunset 88166 | sunset, ocean, rocks, waves, sea, couple, people, colourful, water, holiday, peaceful, calm, dusk
-ok 6 sunrise field 130181 | sunrise, field, fog, trees, drone, 4k, aerial, forest, netherlands, drenthe, nature
-ok 7 sun rays forest 382586 | man, hiking, sun rays, misty forest, sunlight, fog, woodland, nature, sunbeams, trees, morning light, atmospheric, forest
-ok 8 sunrise field 129080 | mist, fog, field, trees, birds, morning, farmland, sunrise, netherlands, drenthe, forest
-ok 9 morning mist lake 188595 | mountains, lake, autumn, autumnal leaves, reflection, water surface, morning light, tranquility, majestic, mt togakushi, japan, landscape, timelapse
+== bakhita-20261202-noite
+ok 0 desert dunes sunset 156259 | woman, board, desert, sand dunes, adrenaline, fun, nature, manali, sunset, landscape, sky, horizon, young
+ok 1 desert dunes 189392 | desert, sand dunes, outdoor, nature, vietnam, tourism, sightseeing, panoramic, travel
+ok 2 storm clouds light 45029 | clouds, wind, blue, beauty, blue sky, bright, clouds sky, cloudscape, cloudy, daylight, day, light, natural, nature, scene, storm, summer, sunlight, view, water, speed
+ok 3 lonely road sunset 94821 | sunset, desert, road, sun, landscape, light
+ok 5 ocean waves sunset 138636 | surf, sport, waves, beach, ocean, sea, dusk, sunset, nature, summer, meditation, relaxation
+ok 12 sun rays clouds 21196 | lighthouse, ocean, waves, sun rays, sea, clouds, beautiful, tenerife, tower, slow motion
+ok 13 sunrise ocean 353078 | wave, rock, splash, sunset, sea, shore, seascape, coastline, splashing, coast, beach, spray, ocean, rocky, stone, crash, dramatic, sunrise, crashing, shoreline, rolling, stormy, storm, power
 AVISO: narração pelo edge-tts (não oficial). Cadastre AZURE_SPEECH_KEY antes de monetizar.
-trilha 119 New Dawn (Inspiring)
-[vost#0:0/rawvideo @ 0x64b90a2b9a40] Error submitting a packet to the muxer: Broken pipe
+trilha 282 The Last Letter (Emotional)
+[vost#0:0/rawvideo @ 0x63bbcf658ec0] Error submitting a packet to the muxer: Broken pipe
     Last message repeated 1 times
-[out#0/rawvideo @ 0x64b90a2b96c0] Error muxing a packet
-[out#0/rawvideo @ 0x64b90a2b96c0] Task finished with error code: -32 (Broken pipe)
-[out#0/rawvideo @ 0x64b90a2b96c0] Terminating thread with return code -32 (Broken pipe)
-ok bomdia-20261201 (50.6s, fundo=videos, voz=pt-BR-AntonioNeural)
-1 vídeo(s) gerado(s)
-[vost#0:0/rawvideo @ 0x65105df55300] Error submitting a packet to the muxer: Broken pipe
+[out#0/rawvideo @ 0x63bbcf5ea500] Error muxing a packet
+[out#0/rawvideo @ 0x63bbcf5ea500] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x63bbcf5ea500] Terminating thread with return code -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x58b3bafecd40] Error submitting a packet to the muxer: Broken pipe
     Last message repeated 1 times
-[out#0/rawvideo @ 0x65105dea6fc0] Error muxing a packet
-[out#0/rawvideo @ 0x65105dea6fc0] Task finished with error code: -32 (Broken pipe)
-[out#0/rawvideo @ 0x65105dea6fc0] Terminating thread with return code -32 (Broken pipe)
-[out#0/rawvideo @ 0x65105dea6fc0] Error writing trailer: Broken pipe
-[out#0/rawvideo @ 0x65105dea6fc0] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x58b3bafe85c0] Error muxing a packet
+[out#0/rawvideo @ 0x58b3bafe85c0] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x58b3bafe85c0] Terminating thread with return code -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x5e97f8ab2800] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x5e97f89f64c0] Error muxing a packet
+[out#0/rawvideo @ 0x5e97f89f64c0] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x5e97f89f64c0] Terminating thread with return code -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x57dc12339a40] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x57dc122bff40] Error muxing a packet
+[out#0/rawvideo @ 0x57dc122bff40] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x57dc122bff40] Terminating thread with return code -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x64bc45581800] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x64bc454c54c0] Error muxing a packet
+[out#0/rawvideo @ 0x64bc454c54c0] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x64bc454c54c0] Terminating thread with return code -32 (Broken pipe)
+ok bakhita-20261202-noite (77.5s, fundo=videos, voz=pt-BR-AntonioNeural)
+== bomdia-20261202
+ok 0 sunrise ocean 431161 | sunrise, sunset, sunlight, dawn, dusk, horizon, morning, sunshine, scenic, beach, sun, sea, ocean, calm, coastline, reflection, twilight, peaceful, shore, sundown, serenity, nature, tranquil, view, serene, tranquility, coastal, idyllic, paradise, seascape, seaside, peace
+ok 1 morning mist lake 3896268 | lake, morning, nature, the fog, bridge
+ok 2 sun rays forest 1127359 | forest, shine, nature, sun, beams, sunshine
+ok 3 sunrise ocean 4310439 | tanzania, zanzibar, africa, sea, to travel, island, beach, tropical, ocean, heaven, water, summer, vacations, nature, sunrise, red, clouds, reflection, relaxation, dawn, landscape, quiet
+ok 4 wheat field sunset 5236260 | wheat, tarweaar, right, grain, aar, crop, agriculture, field, summer wheat
+ok 5 sunrise ocean 1773094 | sunrise, birds, sea, sunset, nature, sun, light, morning, orange, flying, wildlife, fly, dream, environment, water, sky, weather, travel, landscape, beach, silhouette, evening, ocean, coast, sunrise, sunrise, sunrise, sunrise, sunrise, sunset, morning, beach
+ok 6 sunbeam forest 947822 | forest, sunbeams, nature, sunbeam, fog, landscape, backlighting, mystical, trees, light rays, shine, quiet, autumn forest, fall, sun
+ok 7 morning mist lake 2737977 | pond, sunrise, fountain, mist, water, landscape, tree, sky, sun, morning, reflection, blue, forest, nature, outdoor, sunlight, summer, tranquil, rural, dawn, grass, blue sky, platform
+ok 8 sunrise ocean 431159 | sunrise, sunset, sunlight, dawn, dusk, horizon, morning, sunshine, scenic, beach, sun, sea, ocean, nature, calm, coastline, reflection, twilight, peaceful, shore, sundown, serenity, tranquil, view, serene, tranquility, coastal, idyllic, paradise, seascape, seaside, peace, tropic, exotic, heaven, caribbean, backdrop
+ok 9 sunrise ocean 4811951 | sri lanka, beach, sea shell, sea, ocean, nature, blue sky, landscape, sky, sand, water, travel, blue, tourism, island, tropical, sunset, holiday, idyllic, clouds, paradise, sunrise, relaxation, wave, outdoor
+AVISO: narração pelo edge-tts (não oficial). Cadastre AZURE_SPEECH_KEY antes de monetizar.
+trilha 115 New Dawn (Hopeful)
+ok bomdia-20261202 (51.2s, fundo=fotos, voz=pt-BR-ThalitaMultilingualNeural)
+2 vídeo(s) gerado(s)
+[vost#0:0/rawvideo @ 0x5ea9fd1c20c0] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x5ea9fd1c1d40] Error muxing a packet
+[out#0/rawvideo @ 0x5ea9fd1c1d40] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x5ea9fd1c1d40] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x5ea9fd1c1d40] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x5ea9fd1c1d40] Error closing file: Broken pipe
