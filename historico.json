@@ -1308,5 +1308,47 @@
    "https://aleteia.org/2016/07/08/let-us-pray-the-earliest-known-marian-prayer",
    "https://catholicculture.org/culture/liturgicalyear/prayers/view.cfm?id=1084"
   ]
+ },
+ {
+  "id": "bomdia-20261202",
+  "data": "2026-12-02",
+  "slot": "bomdia",
+  "serie": "Quarta-feira",
+  "formato": "bom_dia",
+  "tema": "amanhecer",
+  "referencia": "Mateus 15,32",
+  "fundo": "fotos",
+  "estilo": "classico",
+  "layout": "baixo",
+  "trilha": "New Dawn (Hopeful)",
+  "voz": "feminina",
+  "cta_tipo": "enviar",
+  "duracao": 51.2,
+  "horario_publicacao": "2026-12-02T06:30:00-03:00",
+  "metricool_id": 449412381
+ },
+ {
+  "id": "bakhita-20261202-noite",
+  "data": "2026-12-02",
+  "slot": "noite",
+  "serie": "Santos que mudaram a história #3",
+  "formato": "historia",
+  "tema": "fe",
+  "referencia": "Romanos 8,28",
+  "fundo": "videos",
+  "estilo": "poppins",
+  "layout": "baixo",
+  "trilha": "The Last Letter (Emotional)",
+  "voz": "masculina",
+  "cta_tipo": "enviar",
+  "duracao": 77.5,
+  "horario_publicacao": "2026-12-02T20:30:00-03:00",
+  "metricool_id": 449412454,
+  "historia": "Santa Josefina Bakhita",
+  "fontes": [
+   "https://www.vatican.va/news_services/liturgy/documents/ns_lit_doc_20001001_giuseppina-bakhita_po.html",
+   "https://www.vaticannews.va/en/saints/02/08/st--josephine-bakhita--virgin.html",
+   "https://www.vatican.va/content/john-paul-ii/en/homilies/2000/documents/hf_jp-ii_hom_20001001_canonization.html"
+  ]
  }
 ]
