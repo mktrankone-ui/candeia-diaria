@@ -1,0 +1,48 @@
+{
+  "id": "bomdia-20261202",
+  "serie": "Quarta-feira",
+  "tema": "amanhecer",
+  "trilha_tema": "amanhecer",
+  "fundo": "fotos",
+  "voz": "feminina",
+  "formato": "bom_dia",
+  "estilo": "classico",
+  "layout": "baixo",
+  "rodape": "Bom dia!",
+  "linhas": [
+    "Deus, hoje é quarta-feira, 2 de dezembro, e o Advento me lembra que Tu *vens*.",
+    "Obrigada por mais um dia de vida e pela noite que *passou*.",
+    "No Evangelho de hoje, Jesus olha a multidão cansada e sente *compaixão*.",
+    "Olha para mim também, Senhor, com tudo o que eu estou *carregando*.",
+    "Multiplica a minha força como multiplicaste os pães para o Teu *povo*.",
+    "Abençoa a minha família, o meu trabalho e cada pessoa da minha *casa*.",
+    "Enxuga as lágrimas de quem eu amo e não está *bem*.",
+    "Nossa Senhora, a seis dias da tua festa, cuida de mim como *mãe*.",
+    "Em nome de Jesus, *amém*."
+  ],
+  "referencia": {
+    "linha": 2,
+    "texto": "Mateus 15,32"
+  },
+  "cenas": [
+    "sunrise mountains",
+    "golden hour meadow",
+    "woman walking field sunset",
+    "person walking road sunrise",
+    "wheat field sunset",
+    "family walking field",
+    "sunbeam forest",
+    "virgin mary statue",
+    "cross sunset",
+    "hands holding sunset"
+  ],
+  "cta": [
+    "Envie este bom dia para quem está *cansado*",
+    "Deus vê o que você carrega"
+  ],
+  "cta_falado": "Envie este bom dia para alguém que anda cansado e precisa de força hoje.",
+  "cta_tipo": "enviar",
+  "legenda": "Bom dia, Deus 🙏 Quarta-feira, 2 de dezembro\n\nNo Evangelho de hoje, Jesus olha a multidão cansada e sente compaixão. Pense em alguém que anda carregando peso demais e envie este bom dia para essa pessoa agora. Escreva AMÉM para entregar o seu dia a Deus.\n\n#bomdia #bomdiadeus #quartafeira #2dedezembro #advento #oracao #candeiadiaria #catolico #igrejacatolica",
+  "slot": "bomdia",
+  "data": "2026-12-02"
+}
