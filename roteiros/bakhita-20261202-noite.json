@@ -3,14 +3,13 @@
   "serie": "Santos que mudaram a história #3",
   "tema": "fe",
   "trilha_tema": "dificil",
-  "fundo": "videos",
+  "fundo": "fotos",
   "voz": "masculina",
   "formato": "historia",
   "estilo": "poppins",
   "layout": "baixo",
   "linhas": [
     "Ela foi sequestrada aos 9 anos, vendida como escrava e virou *santa*.",
-    "Nasceu por volta de 1869, numa aldeia de Darfur, no *Sudão*.",
     "O susto do sequestro foi tão grande que ela esqueceu o próprio *nome*.",
     "Os traficantes a chamaram de Bakhita, que quer dizer *afortunada*.",
     "Teve o corpo marcado com 114 golpes de faca, cobertos de *sal*.",
@@ -24,7 +23,7 @@
     "Santa Josefina Bakhita, rogai por nós. *Amém*."
   ],
   "referencia": {
-    "linha": 10,
+    "linha": 9,
     "texto": "Romanos 8,28"
   },
   "fontes": [
@@ -34,9 +33,8 @@
   ],
   "cenas": [
     "desert dunes sunset",
-    "desert dunes",
     "storm clouds light",
-    "lonely road sunset",
+    "desert dunes",
     "candle light dark",
     "ocean waves sunset",
     "church interior light",
