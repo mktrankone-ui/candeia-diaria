@@ -1,0 +1,40 @@
+{
+  "id": "tempestade-20261203-noite",
+  "serie": "Oração de quem está na tempestade",
+  "tema": "dificil",
+  "trilha_tema": "paz",
+  "fundo": "fotos",
+  "voz": "feminina",
+  "formato": "oracao",
+  "estilo": "montserrat",
+  "layout": "centro",
+  "linhas": [
+    "Se a sua vida está balançando como casa na tempestade, reze *comigo*.",
+    "Senhor Jesus, no Evangelho de hoje Tu falas da casa construída sobre a *rocha*.",
+    "A chuva caiu, os ventos sopraram, e aquela casa não *caiu*.",
+    "Esta noite eu entrego a Ti tudo o que está me *abalando*.",
+    "Sê a rocha da minha família quando tudo parecer *desmoronar*.",
+    "Acalma o meu coração e me dá um sono *tranquilo*.",
+    "Maria, Mãe do Advento, cobre a minha casa com o teu *manto*.",
+    "Em nome de Jesus, *amém*."
+  ],
+  "referencia": {"linha": 1, "texto": "Mateus 7,24-25"},
+  "cenas": [
+    "storm clouds light",
+    "waves rocks ocean",
+    "lighthouse waves",
+    "candle light dark",
+    "family hug sunset",
+    "night lake moon",
+    "virgin mary statue",
+    "praying hands light",
+    "sunbeam dark clouds"
+  ],
+  "cta": ["Envie para quem está passando por uma *tempestade*", "Ninguém precisa atravessar sozinho"],
+  "cta_falado": "Envie esta oração para alguém que está passando por uma tempestade agora.",
+  "cta_tipo": "enviar",
+  "legenda": "Oração de quem está na tempestade 🕯️\n\nNo Evangelho de hoje, Jesus fala da casa construída sobre a rocha: a chuva veio, o vento soprou e ela ficou de pé. Pense em alguém que está atravessando uma tempestade e envie esta oração para essa pessoa. Escreva AMÉM se Jesus é a sua rocha.\n\n#oração #oracaodanoite #fé #Jesus #advento #catolico #igrejacatolica #candeiadiaria"
+,
+  "slot": "noite",
+  "data": "2026-12-03"
+}

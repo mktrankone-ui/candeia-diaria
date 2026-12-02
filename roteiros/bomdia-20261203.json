@@ -1,0 +1,42 @@
+{
+  "id": "bomdia-20261203",
+  "serie": "Quinta-feira",
+  "tema": "amanhecer",
+  "trilha_tema": "amanhecer",
+  "fundo": "videos",
+  "voz": "masculina",
+  "formato": "bom_dia",
+  "estilo": "classico",
+  "layout": "centro",
+  "rodape": "Bom dia!",
+  "linhas": [
+    "Deus, hoje é quinta-feira, 3 de dezembro, dia de São Francisco *Xavier*.",
+    "Obrigado por me acordar com vida e por mais um dia de *Advento*.",
+    "Francisco Xavier atravessou o mar para levar o Teu nome até a Índia e o *Japão*.",
+    "Eu não preciso cruzar oceanos, mas quero levar a Tua paz para a minha *casa*.",
+    "Tu mandaste anunciar o Evangelho a toda *criatura*.",
+    "Que hoje, no meu trabalho, a minha bondade fale de *Ti*.",
+    "Abençoa a minha família e protege quem eu amo e está *longe*.",
+    "Nossa Senhora, a cinco dias da tua festa, caminha *comigo*.",
+    "Em nome de Jesus, *amém*."
+  ],
+  "referencia": {"linha": 4, "texto": "Marcos 16,15"},
+  "cenas": [
+    "sunrise ocean",
+    "sunrise mountains",
+    "ocean waves sunset",
+    "person walking road sunrise",
+    "cross sunset",
+    "man walking mountain sunrise",
+    "family walking field",
+    "virgin mary statue",
+    "sun rays clouds",
+    "person standing ocean sunset"
+  ],
+  "cta": ["Envie este bom dia para quem está *longe*", "A distância não impede a oração"],
+  "cta_falado": "Envie este bom dia para alguém que você ama e que mora longe de você.",
+  "cta_tipo": "enviar",
+  "legenda": "Bom dia, Deus 🙏 Quinta-feira, 3 de dezembro\n\nHoje é dia de São Francisco Xavier, o missionário que levou Jesus até a Índia e o Japão. Pense em alguém que você ama e que está longe, e envie este bom dia para essa pessoa agora. Escreva AMÉM para entregar o seu dia a Deus.\n\n#bomdia #bomdiadeus #quintafeira #3dedezembro #saofranciscoxavier #advento #oracao #candeiadiaria #catolico",
+  "slot": "bomdia",
+  "data": "2026-12-03"
+}
