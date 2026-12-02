@@ -1350,5 +1350,41 @@
    "https://www.vaticannews.va/en/saints/02/08/st--josephine-bakhita--virgin.html",
    "https://www.vatican.va/content/john-paul-ii/en/homilies/2000/documents/hf_jp-ii_hom_20001001_canonization.html"
   ]
+ },
+ {
+  "id": "bomdia-20261203",
+  "data": "2026-12-03",
+  "slot": "bomdia",
+  "serie": "Quinta-feira",
+  "formato": "bom_dia",
+  "tema": "amanhecer",
+  "referencia": "Marcos 16,15",
+  "fundo": "videos",
+  "estilo": "classico",
+  "layout": "centro",
+  "trilha": "New Dawn (Uplifting)",
+  "voz": "masculina",
+  "cta_tipo": "enviar",
+  "duracao": 50.8,
+  "horario_publicacao": "2026-12-03T06:30:00-03:00",
+  "metricool_id": 450969988
+ },
+ {
+  "id": "tempestade-20261203-noite",
+  "data": "2026-12-03",
+  "slot": "noite",
+  "serie": "Oração de quem está na tempestade",
+  "formato": "oracao",
+  "tema": "fe",
+  "referencia": "Mateus 7,24-25",
+  "fundo": "fotos",
+  "estilo": "montserrat",
+  "layout": "centro",
+  "trilha": "Weightless (Peaceful)",
+  "voz": "feminina",
+  "cta_tipo": "enviar",
+  "duracao": 44.3,
+  "horario_publicacao": "2026-12-03T20:30:00-03:00",
+  "metricool_id": 450970018
  }
 ]
