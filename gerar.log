@@ -1,16 +1,49 @@
-== bakhita-20261202-noite
-ok 0 desert dunes sunset 8368918 | woman, beauty, mystical, girl, sand, dunes, dress, nature, forest, lady, pretty, women, pose, desert, women, women, women, women, women
-ok 1 storm clouds light 5202778 | clouds, sky, nature, beach, cloud, sea, storm, weather, horizon, blue, summer, atmosphere, cumulus, fancy, blue sky, sun
-ok 2 desert dunes 2111777 | desert, dunes, africa, sand, nature, drought, orange desert, orange sand
-ok 3 candle light dark 6925824 | candle, candlelight, magnolias, blossom, bloom, relaxation, wellness, candlelight, candlelight, candlelight, wellness, wellness, wellness, wellness, wellness
-ok 4 ocean waves sunset 6028682 | sunset, beach, sea, shore, seashore, waves, ebb, ocean, dusk, twilight, sky, clouds, horizon, sea view, coast, coastline, albania, nature, sea view, albania, albania, albania, albania, albania
+== bomdia-20261203
+ok 0 sunrise ocean 31632 | beach, sunset, people, boardwalk, europe, italy, mediterranean, summer, sunrise, late, night, sea, sky, ocean, water, dusk, sand, dawn, love, vacation, calm, happy, coast
+ok 1 sunrise field 65640 | thistle, sunset, countryside, bramble, rural, field, outdoors, dusk, sunrise, scenery, valley, nature, sun, 4k, scenic, wheat, calm, tranquil
+ok 2 ocean waves sunset 87658 | ocean, sea, sunset, waves, rocks, colourful, meditation, spiritual, water, holiday, spirituality, calm, peaceful
+ok 3 person walking road sunrise 212393 | path, road, forest, leaves, park, wellness, fresh air, nature, tunnel, water, fountain, green, walk, walking, peaceful
+ok 4 sun rays forest 382583 | netherlands, sun rays, misty forest, sunlight, fog, woodland, nature, sunbeams, trees, morning light, atmospheric, forest
+ok 5 man walking mountain sunrise 130980 | sunrise, early, morning, nature, forest, man, hiking, walking, alone, fog, mist, quiet, landscape, dwingelderveld, drenthe, netherlands
+ok 6 sunrise sky clouds 39344 | cloudscape, tropics, vietnam, muine, time-lapse, sunrise, sunset, outdoors, landscape, dawn, ocean, sea, summer, dusk, nature, palms, trees, horizon, twilight, forest, sky, clouds
+ok 7 sunrise ocean 182967 | ocean, sea, beach, waves, rocks, sunset, dawn, dusk, seascape, seashore, shore, splash, sunrise, water
+ok 8 sun rays clouds 94396 | field, trees, sun, rays, sky, clouds, landscape
+ok 9 person standing ocean sunset 89614 | sunset, sea, ocean, waves, anture, outdoors
 AVISO: narração pelo edge-tts (não oficial). Cadastre AZURE_SPEECH_KEY antes de monetizar.
-trilha 282 The Last Letter (Emotional)
-ok bakhita-20261202-noite (71.1s, fundo=fotos, voz=pt-BR-AntonioNeural)
-== bomdia-20261202
-ok 0 morning mist lake 1867615 | sunrise, lake, nature, dawn, mood, morning mood, water, landscape, reflection, trees, winter, karg, sunrise, sunrise, sunrise, sunrise, sunrise, lake
-ok 4 wheat field sunset 5288362 | ladybug, insect, wheat, wheat field, beautiful wallpaper, beetle, nature, macro, floral background, happiness, points, lucky charm, summer, close up, dotted, small, sunny, tiny, field, evening sun, landscape, background, plant, agriculture, heaven, grain field, grain, iphone wallpaper
+trilha 117 New Dawn (Uplifting)
+[vost#0:0/rawvideo @ 0x5f5584fd74c0] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x5f5584fca840] Error muxing a packet
+[out#0/rawvideo @ 0x5f5584fca840] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x5f5584fca840] Terminating thread with return code -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x62b24fb09100] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x62b24fb08d80] Error muxing a packet
+[out#0/rawvideo @ 0x62b24fb08d80] Task finished with error code: -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x5647250fca80] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x5647250c9600] Error muxing a packet
+[out#0/rawvideo @ 0x5647250c9600] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x5647250c9600] Terminating thread with return code -32 (Broken pipe)
+ok bomdia-20261203 (50.8s, fundo=videos, voz=pt-BR-AntonioNeural)
+== tempestade-20261203-noite
+ok 0 storm clouds light 5196694 | cloud, sky, clouds, nature, beach, weather, storm, summer, blue, blue sky, atmosphere, cumulus, fancy, beautiful, mood, mountain
+ok 1 waves rocks ocean 1531081 | vietnam, ninhthuanvietnam, feng shui, nature, sunset, sea, waves, rocks, long exposure, asia, ocean
+ok 2 lighthouse waves 5813709 | sunrise, beach, lighthouse, sunset, dusk, dawn, twilight, beacon, tower, watchtower, waves, ebb, ocean waves, ocean, sea, horizon, shore, seashore, flying bird, nature, seagull, gangneung, gangwon do, republic of korea, korea
+ok 3 candle light dark 4870097 | white candle, candlelight, dark, blue flame, black candle, black candles
+ok 4 desert dunes 6277425 | camel, desert, sahara, sand, morocco, buttes, sand dunes, hot, badlands, barren, barren landscape, landscape, nature, desert, morocco, morocco, morocco, morocco, morocco
+ok 5 night lake moon 2600139 | dark, night, sky, night sky, moon, nature, tree
+ok 6 storm clouds light 6401859 | storm, clouds, lake, swans, birds, weather, thunderstorm, nature, water, waterfowls, dark, utah
+ok 7 lonely road sunset 4216302 | landscape, sunset, west, dirt road, way, summer, clouds, the tree in the road, nature, sky, in the evening, twilight, the stage, mood, scenery, tree, east, beautiful, the sun, holiday, dirt road, dirt road, dirt road, dirt road, dirt road
+ok 8 woman thinking window 10578672 | portrait, woman, curly hair, floral dress, window, gazing afar, bold makeup, natural light, creativity, pose, feminine elegance, artistic portrait, lighting effect, modern, pensive, art
 AVISO: narração pelo edge-tts (não oficial). Cadastre AZURE_SPEECH_KEY antes de monetizar.
-trilha 114 Horizon Line (Hopeful)
-ok bomdia-20261202 (51.2s, fundo=fotos, voz=pt-BR-ThalitaMultilingualNeural)
+trilha 458 Still Waters (Peaceful)
+ok tempestade-20261203-noite (44.3s, fundo=fotos, voz=pt-BR-ThalitaMultilingualNeural)
 2 vídeo(s) gerado(s)
+[vost#0:0/rawvideo @ 0x628e31880e00] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x628e31880a80] Error muxing a packet
+[out#0/rawvideo @ 0x628e31880a80] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x628e31880a80] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x628e31880a80] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x628e31880a80] Error closing file: Broken pipe

@@ -1204,5 +1204,41 @@
   "cta_tipo": "enviar",
   "formato": "bom_dia",
   "motor_voz": "edge"
+ },
+ "bomdia-20261203": {
+  "arquivo": "bomdia-20261203.mp4",
+  "url": "https://raw.githubusercontent.com/mktrankone-ui/candeia-diaria/videos/bomdia-20261203.mp4",
+  "serie": "Quinta-feira",
+  "legenda": "Bom dia, Deus 🙏 Quinta-feira, 3 de dezembro\n\nHoje é dia de São Francisco Xavier, o missionário que levou Jesus até a Índia e o Japão. Pense em alguém que você ama e que está longe, e envie este bom dia para essa pessoa agora. Escreva AMÉM para entregar o seu dia a Deus.\n\n#bomdia #bomdiadeus #quintafeira #3dedezembro #saofranciscoxavier #advento #oracao #candeiadiaria #catolico",
+  "duracao": 50.8,
+  "fundo": "videos",
+  "trilha": {
+   "id": 117,
+   "titulo": "New Dawn (Uplifting)",
+   "url": "https://media.snipsound.com/audio/rf_cin02b_new_dawn_uplifting.mp3"
+  },
+  "voz": "pt-BR-AntonioNeural",
+  "tipo_voz": "masculina",
+  "cta_tipo": "enviar",
+  "formato": "bom_dia",
+  "motor_voz": "edge"
+ },
+ "tempestade-20261203-noite": {
+  "arquivo": "tempestade-20261203-noite.mp4",
+  "url": "https://raw.githubusercontent.com/mktrankone-ui/candeia-diaria/videos/tempestade-20261203-noite.mp4",
+  "serie": "Oração de quem está na tempestade",
+  "legenda": "Oração de quem está na tempestade 🕯️\n\nNo Evangelho de hoje, Jesus fala da casa construída sobre a rocha: a chuva veio, o vento soprou e ela ficou de pé. Pense em alguém que está atravessando uma tempestade e envie esta oração para essa pessoa. Escreva AMÉM se Jesus é a sua rocha.\n\n#oração #oracaodanoite #fé #Jesus #advento #catolico #igrejacatolica #candeiadiaria",
+  "duracao": 44.3,
+  "fundo": "fotos",
+  "trilha": {
+   "id": 458,
+   "titulo": "Still Waters (Peaceful)",
+   "url": "https://media.snipsound.com/audio/rf_med01a_2_still_waters_peaceful.mp3"
+  },
+  "voz": "pt-BR-ThalitaMultilingualNeural",
+  "tipo_voz": "feminina",
+  "cta_tipo": "enviar",
+  "formato": "oracao",
+  "motor_voz": "edge"
  }
 }
