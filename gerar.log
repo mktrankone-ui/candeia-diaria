@@ -1,49 +1,14 @@
-== bomdia-20261203
-ok 0 sunrise ocean 31632 | beach, sunset, people, boardwalk, europe, italy, mediterranean, summer, sunrise, late, night, sea, sky, ocean, water, dusk, sand, dawn, love, vacation, calm, happy, coast
-ok 1 sunrise field 65640 | thistle, sunset, countryside, bramble, rural, field, outdoors, dusk, sunrise, scenery, valley, nature, sun, 4k, scenic, wheat, calm, tranquil
-ok 2 ocean waves sunset 87658 | ocean, sea, sunset, waves, rocks, colourful, meditation, spiritual, water, holiday, spirituality, calm, peaceful
-ok 3 person walking road sunrise 212393 | path, road, forest, leaves, park, wellness, fresh air, nature, tunnel, water, fountain, green, walk, walking, peaceful
-ok 4 sun rays forest 382583 | netherlands, sun rays, misty forest, sunlight, fog, woodland, nature, sunbeams, trees, morning light, atmospheric, forest
-ok 5 man walking mountain sunrise 130980 | sunrise, early, morning, nature, forest, man, hiking, walking, alone, fog, mist, quiet, landscape, dwingelderveld, drenthe, netherlands
-ok 6 sunrise sky clouds 39344 | cloudscape, tropics, vietnam, muine, time-lapse, sunrise, sunset, outdoors, landscape, dawn, ocean, sea, summer, dusk, nature, palms, trees, horizon, twilight, forest, sky, clouds
-ok 7 sunrise ocean 182967 | ocean, sea, beach, waves, rocks, sunset, dawn, dusk, seascape, seashore, shore, splash, sunrise, water
-ok 8 sun rays clouds 94396 | field, trees, sun, rays, sky, clouds, landscape
-ok 9 person standing ocean sunset 89614 | sunset, sea, ocean, waves, anture, outdoors
-AVISO: narração pelo edge-tts (não oficial). Cadastre AZURE_SPEECH_KEY antes de monetizar.
-trilha 117 New Dawn (Uplifting)
-[vost#0:0/rawvideo @ 0x5f5584fd74c0] Error submitting a packet to the muxer: Broken pipe
-    Last message repeated 1 times
-[out#0/rawvideo @ 0x5f5584fca840] Error muxing a packet
-[out#0/rawvideo @ 0x5f5584fca840] Task finished with error code: -32 (Broken pipe)
-[out#0/rawvideo @ 0x5f5584fca840] Terminating thread with return code -32 (Broken pipe)
-[vost#0:0/rawvideo @ 0x62b24fb09100] Error submitting a packet to the muxer: Broken pipe
-    Last message repeated 1 times
-[out#0/rawvideo @ 0x62b24fb08d80] Error muxing a packet
-[out#0/rawvideo @ 0x62b24fb08d80] Task finished with error code: -32 (Broken pipe)
-[vost#0:0/rawvideo @ 0x5647250fca80] Error submitting a packet to the muxer: Broken pipe
-    Last message repeated 1 times
-[out#0/rawvideo @ 0x5647250c9600] Error muxing a packet
-[out#0/rawvideo @ 0x5647250c9600] Task finished with error code: -32 (Broken pipe)
-[out#0/rawvideo @ 0x5647250c9600] Terminating thread with return code -32 (Broken pipe)
-ok bomdia-20261203 (50.8s, fundo=videos, voz=pt-BR-AntonioNeural)
 == tempestade-20261203-noite
-ok 0 storm clouds light 5196694 | cloud, sky, clouds, nature, beach, weather, storm, summer, blue, blue sky, atmosphere, cumulus, fancy, beautiful, mood, mountain
-ok 1 waves rocks ocean 1531081 | vietnam, ninhthuanvietnam, feng shui, nature, sunset, sea, waves, rocks, long exposure, asia, ocean
-ok 2 lighthouse waves 5813709 | sunrise, beach, lighthouse, sunset, dusk, dawn, twilight, beacon, tower, watchtower, waves, ebb, ocean waves, ocean, sea, horizon, shore, seashore, flying bird, nature, seagull, gangneung, gangwon do, republic of korea, korea
-ok 3 candle light dark 4870097 | white candle, candlelight, dark, blue flame, black candle, black candles
-ok 4 desert dunes 6277425 | camel, desert, sahara, sand, morocco, buttes, sand dunes, hot, badlands, barren, barren landscape, landscape, nature, desert, morocco, morocco, morocco, morocco, morocco
-ok 5 night lake moon 2600139 | dark, night, sky, night sky, moon, nature, tree
-ok 6 storm clouds light 6401859 | storm, clouds, lake, swans, birds, weather, thunderstorm, nature, water, waterfowls, dark, utah
-ok 7 lonely road sunset 4216302 | landscape, sunset, west, dirt road, way, summer, clouds, the tree in the road, nature, sky, in the evening, twilight, the stage, mood, scenery, tree, east, beautiful, the sun, holiday, dirt road, dirt road, dirt road, dirt road, dirt road
-ok 8 woman thinking window 10578672 | portrait, woman, curly hair, floral dress, window, gazing afar, bold makeup, natural light, creativity, pose, feminine elegance, artistic portrait, lighting effect, modern, pensive, art
+ok 0 storm clouds light 9578653 | clouds, sky, nimbostratus, cumulonimbus, cirrostratus, rain, storm, sunshine, cloudscape, nature
+ok 1 waves rocks ocean 4984766 | pebble beach, oregon, rocks, lighthouse, safety, maritime, ocean, water, landscape, nature, pebbles, blue beach, blue safety, oregon, oregon, oregon, oregon, oregon, lighthouse, lighthouse, lighthouse, pebbles, pebbles
+ok 2 lighthouse waves 5892000 | lighthouse, island, ocean, dock, pier, beacon, seascape, waves, inlet, watchtower, park, trees, jetty, sunset, beach, dark clouds, light, composite, nature, lighthouse, lighthouse, lighthouse, lighthouse, island, island, island, ocean, pier, beacon, beacon, beacon, watchtower, watchtower, watchtower, watchtower, watchtower, jetty, sunset, beach, beach, nature
+ok 3 candle light dark 1853195 | black, candle, fire, light, night, yellow, black fire, black night, black candle, black candles
+ok 4 lighthouse waves 2615245 | sea, nature, lighthouse, storm, waves, water, cloud, sky, winter, coastal, bad weather
+ok 5 night lake moon 3138852 | face, full moon, ball, play, shadows, night
+ok 6 man thinking nature 5658195 | man, handsome, pensive, thinking, guy, male, pose, caucasian, portrait, pensive, thinking, thinking, thinking, thinking, thinking
+ok 7 desert dunes 10407209 | desert, sand dunes, sand patterns, sand, desert landscape, landscape, texture, golden hour, natural beauty, landscape photography, natural pattern, serene, undulating, minimalism, nature, calmness, sand color, natural scenery, wide angle, silence
+ok 8 lonely road sunset 6803970 | talimena scenic drive, sunset, autumn, countryside, road, twilight, fall, arkansas, nature, scenic drive, talimena national scenic byway, arkansas, arkansas, arkansas, arkansas, arkansas
 AVISO: narração pelo edge-tts (não oficial). Cadastre AZURE_SPEECH_KEY antes de monetizar.
-trilha 458 Still Waters (Peaceful)
+trilha 96 Floating Light (Peaceful)
 ok tempestade-20261203-noite (44.3s, fundo=fotos, voz=pt-BR-ThalitaMultilingualNeural)
-2 vídeo(s) gerado(s)
-[vost#0:0/rawvideo @ 0x628e31880e00] Error submitting a packet to the muxer: Broken pipe
-    Last message repeated 1 times
-[out#0/rawvideo @ 0x628e31880a80] Error muxing a packet
-[out#0/rawvideo @ 0x628e31880a80] Task finished with error code: -32 (Broken pipe)
-[out#0/rawvideo @ 0x628e31880a80] Terminating thread with return code -32 (Broken pipe)
-[out#0/rawvideo @ 0x628e31880a80] Error writing trailer: Broken pipe
-[out#0/rawvideo @ 0x628e31880a80] Error closing file: Broken pipe
+1 vídeo(s) gerado(s)
