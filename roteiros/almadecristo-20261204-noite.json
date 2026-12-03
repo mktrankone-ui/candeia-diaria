@@ -1,0 +1,39 @@
+{
+  "id": "almadecristo-20261204-noite",
+  "serie": "Reze comigo a Alma de Cristo",
+  "tema": "eucaristia",
+  "trilha_tema": "noite",
+  "fundo": "videos",
+  "voz": "masculina",
+  "formato": "tradicional",
+  "estilo": "montserrat",
+  "layout": "baixo",
+  "linhas": [
+    "Se o seu coração chegou cansado ao fim desta sexta, reze comigo a *Alma de Cristo*.",
+    "Alma de Cristo, santificai-me. Corpo de Cristo, *salvai-me*.",
+    "Sangue de Cristo, inebriai-me. Água do lado de Cristo, *lavai-me*.",
+    "Paixão de Cristo, confortai-me. Ó bom Jesus, *ouvi-me*.",
+    "Dentro de vossas chagas, escondei-me. Não permitais que me separe de *vós*.",
+    "Do espírito maligno, defendei-me. Na hora da minha morte, *chamai-me*",
+    "e mandai-me ir para vós, para que com os vossos santos vos *louve*",
+    "por todos os séculos dos séculos. *Amém*."
+  ],
+  "referencia": {"linha": 2, "texto": "João 19,34"},
+  "cenas": [
+    "candle light dark",
+    "communion host",
+    "chalice church",
+    "crucifix church",
+    "praying hands light",
+    "sunbeam dark clouds",
+    "cathedral light",
+    "night sky stars",
+    "moon clouds night"
+  ],
+  "cta": ["Envie para quem está *cansado* hoje", "Que ele descanse em Jesus esta noite"],
+  "cta_falado": "Envie esta oração para alguém que está cansado e precisa descansar em Jesus esta noite.",
+  "cta_tipo": "enviar",
+  "legenda": "Reze comigo a Alma de Cristo 🕯️\n\nUma oração antiga da Igreja, rezada há séculos depois da Comunhão, para quem chega ao fim da semana cansado e quer se esconder no coração de Jesus. Envie para alguém que está cansado e escreva AMÉM se você rezou junto.\n\n#almadecristo #oracaodanoite #oração #fé #Jesus #eucaristia #catolico #igrejacatolica #candeiadiaria",
+  "slot": "noite",
+  "data": "2026-12-04"
+}

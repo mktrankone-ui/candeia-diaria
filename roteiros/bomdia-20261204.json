@@ -1,0 +1,42 @@
+{
+  "id": "bomdia-20261204",
+  "serie": "Sexta-feira",
+  "tema": "amanhecer",
+  "trilha_tema": "amanhecer",
+  "fundo": "videos",
+  "voz": "feminina",
+  "formato": "bom_dia",
+  "estilo": "classico",
+  "layout": "baixo",
+  "rodape": "Bom dia!",
+  "linhas": [
+    "Deus, hoje é sexta-feira, 4 de dezembro, primeira sexta-feira do *mês*.",
+    "Obrigada pela noite que passou e por mais este dia de *Advento*.",
+    "Hoje eu consagro o meu dia ao Sagrado Coração de *Jesus*.",
+    "Tu disseste: aprendei de mim, que sou manso e humilde de *coração*.",
+    "Ensina o meu coração a ser *manso* com quem me cansa e me irrita.",
+    "Abençoa o meu trabalho e cada *passo* que eu der hoje.",
+    "Guarda a minha família inteira dentro do Teu *Coração*.",
+    "Nossa Senhora, a quatro dias da tua festa, segura a minha *mão*.",
+    "Sagrado Coração de Jesus, eu confio em *Vós*. Amém."
+  ],
+  "referencia": {"linha": 3, "texto": "Mateus 11,29"},
+  "cenas": [
+    "sunrise mountains",
+    "sunrise sky clouds",
+    "crucifix church",
+    "light through trees",
+    "woman walking field",
+    "road mountains sunrise",
+    "family hug sunset",
+    "virgin mary statue",
+    "sun rays clouds",
+    "mother child sunset"
+  ],
+  "cta": ["Envie este bom dia para a sua *mãe*", "Escreva: Jesus, eu confio em Vós"],
+  "cta_falado": "Envie este bom dia para a sua mãe e escreva nos comentários: Jesus, eu confio em Vós.",
+  "cta_tipo": "enviar",
+  "legenda": "Bom dia, Deus 🙏 Sexta-feira, 4 de dezembro\n\nHoje é a primeira sexta-feira do mês, dia de entregar tudo ao Sagrado Coração de Jesus. Envie este bom dia para a sua mãe e escreva nos comentários: Jesus, eu confio em Vós.\n\n#bomdia #bomdiadeus #sextafeira #4dedezembro #primeirasextafeira #sagradocoracao #advento #oracao #candeiadiaria #catolico",
+  "slot": "bomdia",
+  "data": "2026-12-04"
+}
