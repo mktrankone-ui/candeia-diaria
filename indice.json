@@ -1240,5 +1240,41 @@
   "cta_tipo": "enviar",
   "formato": "oracao",
   "motor_voz": "edge"
+ },
+ "almadecristo-20261204-noite": {
+  "arquivo": "almadecristo-20261204-noite.mp4",
+  "url": "https://raw.githubusercontent.com/mktrankone-ui/candeia-diaria/videos/almadecristo-20261204-noite.mp4",
+  "serie": "Reze comigo a Alma de Cristo",
+  "legenda": "Reze comigo a Alma de Cristo 🕯️\n\nUma oração antiga da Igreja, rezada há séculos depois da Comunhão, para quem chega ao fim da semana cansado e quer se esconder no coração de Jesus. Envie para alguém que está cansado e escreva AMÉM se você rezou junto.\n\n#almadecristo #oracaodanoite #oração #fé #Jesus #eucaristia #catolico #igrejacatolica #candeiadiaria",
+  "duracao": 55.7,
+  "fundo": "videos",
+  "trilha": {
+   "id": 466,
+   "titulo": "Night Light (Calm)",
+   "url": "https://media.snipsound.com/audio/rf_med02b_2_night_light_calm.mp3"
+  },
+  "voz": "pt-BR-AntonioNeural",
+  "tipo_voz": "masculina",
+  "cta_tipo": "enviar",
+  "formato": "tradicional",
+  "motor_voz": "edge"
+ },
+ "bomdia-20261204": {
+  "arquivo": "bomdia-20261204.mp4",
+  "url": "https://raw.githubusercontent.com/mktrankone-ui/candeia-diaria/videos/bomdia-20261204.mp4",
+  "serie": "Sexta-feira",
+  "legenda": "Bom dia, Deus 🙏 Sexta-feira, 4 de dezembro\n\nHoje é a primeira sexta-feira do mês, dia de entregar tudo ao Sagrado Coração de Jesus. Envie este bom dia para a sua mãe e escreva nos comentários: Jesus, eu confio em Vós.\n\n#bomdia #bomdiadeus #sextafeira #4dedezembro #primeirasextafeira #sagradocoracao #advento #oracao #candeiadiaria #catolico",
+  "duracao": 53.4,
+  "fundo": "videos",
+  "trilha": {
+   "id": 117,
+   "titulo": "New Dawn (Uplifting)",
+   "url": "https://media.snipsound.com/audio/rf_cin02b_new_dawn_uplifting.mp3"
+  },
+  "voz": "pt-BR-ThalitaMultilingualNeural",
+  "tipo_voz": "feminina",
+  "cta_tipo": "enviar",
+  "formato": "bom_dia",
+  "motor_voz": "edge"
  }
 }

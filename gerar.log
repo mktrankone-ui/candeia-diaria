@@ -1,9 +1,65 @@
-== tempestade-20261203-noite
-ok 0 storm clouds light 5246545 | mountains, clouds, weather, storm, nature, landscape, outdoors, travel, trip, adventure, sky, mountain, panorama, fog, sun, alps, austria, the hills, alpine, the picturesque, weather, weather, weather, storm, landscape, travel, travel, travel, adventure, mountain, mountain, mountain, mountain, mountain
-ok 1 waves rocks ocean 3823294 | surf, rhode island, nature, ocean, waves
-ok 2 lighthouse waves 8455147 | lake, lake michigan, lighthouse, nature, sky, water, waves, pier, coast
-ok 3 candle light dark 1750978 | christmas, candle, lantern, snowflake, dark, long exposure, light, winter, night, eve, advent, deco, warm, flame, candle, lantern, lantern, lantern, lantern, lantern
+== almadecristo-20261204-noite
+ok 0 eucharist 171781 | priest, church, jesus, eucharist, communion, catholic
+ok 5 sunbeam dark clouds 134510 | clouds, sun, passing clouds, sunbeam, sunlight
 AVISO: narração pelo edge-tts (não oficial). Cadastre AZURE_SPEECH_KEY antes de monetizar.
-trilha 97 Weightless (Peaceful)
-ok tempestade-20261203-noite (44.3s, fundo=fotos, voz=pt-BR-ThalitaMultilingualNeural)
-1 vídeo(s) gerado(s)
+trilha 466 Night Light (Calm)
+[vost#0:0/rawvideo @ 0x5ef917d2cc00] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x5ef917cc5dc0] Error muxing a packet
+[out#0/rawvideo @ 0x5ef917cc5dc0] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x5ef917cc5dc0] Terminating thread with return code -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x6486ed748c00] [vost#0:0/rawvideo @ 0x58037c615e00] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x58037c599200] Error muxing a packet
+[out#0/rawvideo @ 0x58037c599200] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x58037c599200] Terminating thread with return code -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x5a976a25fc00] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x5a976a1f8dc0] Error muxing a packet
+[out#0/rawvideo @ 0x5a976a1f8dc0] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x5a976a1f8dc0] Terminating thread with return code -32 (Broken pipe)
+ok almadecristo-20261204-noite (55.7s, fundo=videos, voz=pt-BR-AntonioNeural)
+== bomdia-20261204
+ok 0 sun rays forest 227011 | mountains, trees, clouds, water, forest, sun rays, sun, fog, foggy, aerial, drone, drone shot, nature
+ok 1 sunrise sky clouds 31028 | water, island, nature, beach, travel, landscape, relax, tropical, sunset, sunrise, paradise, summer, sky, coast, holiday, vacation, clouds, pink, cloudy
+ok 2 sun rays forest 216462 | sunlight, sun, light, trees, summer, forest, woods, green, leaves, branches, slow, shine, ray, bright, spring, summertime, growth, environment, nature, natural, beautiful, upward angle, b roll, cinematic
+ok 3 sunrise sky clouds 74704 | sunrise, sunset, sea, beach, clouds, sun, nature, dusk, island, horizon, water, paradise, mirroring, water reflection, sky, evening, taiwan, landscape
+ok 4 woman walking field 31547 | tree, forest, leaf, branch, park, woman, person, human, walking, autumn, mood, serene, nature, environment
+ok 5 road mountains sunrise 80429 | trees, forest, woods, sunset, woodlands, leaves, road, travel, explore, wild, adventure, mountains, landscape, nature
+ok 6 morning mist lake 262157 | elbe sandstone mountains, morning mist, rainy day, nature, landscape, fogging
+ok 7 sunrise sky clouds 1973 | lighthouse, sunset, sunrise, after effect, sky, sea, ocean, coast, island, aerial, clouds, sun beams, sun rays, snow
+ok 8 sun rays clouds 31180 | cane, sunset, light, sun, sky, nature, clouds
+ok 9 sunrise field 85406 | lake, river, trees, forest, sunset, sunrise, reflecting, water, field, clouds, rural, winter, nature, fields, waterside, landscape
+AVISO: narração pelo edge-tts (não oficial). Cadastre AZURE_SPEECH_KEY antes de monetizar.
+trilha 117 New Dawn (Uplifting)
+[vost#0:0/rawvideo @ 0x6409f57b4280] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x6409f57b3f00] Error muxing a packet
+[out#0/rawvideo @ 0x6409f57b3f00] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x6409f57b3f00] Terminating thread with return code -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x5c699addd700] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x5c699addd380] Error muxing a packet
+[out#0/rawvideo @ 0x5c699addd380] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x5c699addd380] Terminating thread with return code -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x62ee75b619c0] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x62ee75b09880] Error muxing a packet
+[out#0/rawvideo @ 0x62ee75b09880] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x62ee75b09880] Terminating thread with return code -32 (Broken pipe)
+ok bomdia-20261204 (53.4s, fundo=videos, voz=pt-BR-ThalitaMultilingualNeural)
+2 vídeo(s) gerado(s)
+[vost#0:0/rawvideo @ 0x61465c694780] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x61465c610840] Error muxing a packet
+[vost#0:0/rawvideo @ 0x597030fc5e00] [out#0/rawvideo @ 0x61465c610840] Task finished with error code: -32 (Broken pipe)
+Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x597030f49200] Error muxing a packet
+[out#0/rawvideo @ 0x597030f49200] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x61465c610840] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x597030f49200] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x61465c610840] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x61465c610840] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x597030f49200] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x597030f49200] Error closing file: Broken pipe
