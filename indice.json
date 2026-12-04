@@ -1276,5 +1276,113 @@
   "cta_tipo": "enviar",
   "formato": "bom_dia",
   "motor_voz": "edge"
+ },
+ "advento2-20261206-noite": {
+  "arquivo": "advento2-20261206-noite.mp4",
+  "url": "https://raw.githubusercontent.com/mktrankone-ui/candeia-diaria/videos/advento2-20261206-noite.mp4",
+  "serie": "Acenda a vela comigo",
+  "legenda": "2º Domingo do Advento 🕯️\n\nHoje acendemos a segunda vela da coroa e pedimos paz para a nossa casa. Cada domingo até o Natal, uma vela e uma oração aqui na Candeia. Envie para alguém com quem você quer fazer as pazes e escreva: Vem, Senhor Jesus.\n\n#advento #coroadoadvento #oração #paz #fé #catolico #igrejacatolica #candeiadiaria",
+  "duracao": 46.3,
+  "fundo": "videos",
+  "trilha": {
+   "id": 457,
+   "titulo": "Inner Calm (Peaceful)",
+   "url": "https://media.snipsound.com/audio/rf_med01a_inner_calm_peaceful.mp3"
+  },
+  "voz": "pt-BR-AntonioNeural",
+  "tipo_voz": "masculina",
+  "cta_tipo": "enviar",
+  "formato": "oracao",
+  "motor_voz": "edge"
+ },
+ "bernadette-20261207-noite": {
+  "arquivo": "bernadette-20261207-noite.mp4",
+  "url": "https://raw.githubusercontent.com/mktrankone-ui/candeia-diaria/videos/bernadette-20261207-noite.mp4",
+  "serie": "Santos que mudaram a história #4",
+  "legenda": "Santos que mudaram a história #4 🕯️\n\nBernadette tinha 14 anos, era pobre e ninguém acreditava nela. Em Lourdes, a Senhora da gruta se apresentou como a Imaculada Conceição. Amanhã é a festa da Imaculada: envie esta história para a sua mãe e escreva: Ó Maria concebida sem pecado, rogai por nós.\n\n#santabernadette #lourdes #imaculadaconceicao #nossasenhora #santos #fé #catolico #igrejacatolica #candeiadiaria",
+  "duracao": 81.6,
+  "fundo": "videos",
+  "trilha": {
+   "id": 282,
+   "titulo": "The Last Letter (Emotional)",
+   "url": "https://media.snipsound.com/audio/rf_pno02c_2_the_last_letter_emotional.mp3"
+  },
+  "voz": "pt-BR-ThalitaMultilingualNeural",
+  "tipo_voz": "feminina",
+  "cta_tipo": "enviar",
+  "formato": "historia",
+  "motor_voz": "edge"
+ },
+ "bomdia-20261205": {
+  "arquivo": "bomdia-20261205.mp4",
+  "url": "https://raw.githubusercontent.com/mktrankone-ui/candeia-diaria/videos/bomdia-20261205.mp4",
+  "serie": "Sábado",
+  "legenda": "Bom dia, Deus 🙏 Sábado, 5 de dezembro\n\nSábado é dia de Nossa Senhora, e no Evangelho de hoje Jesus diz: de graça recebestes, de graça dai. Pense em alguém que está sozinho e envie este bom dia para essa pessoa agora. Escreva AMÉM para entregar o seu dia a Deus.\n\n#bomdia #bomdiadeus #sabado #5dedezembro #nossasenhora #advento #oracao #candeiadiaria #catolico",
+  "duracao": 51.7,
+  "fundo": "fotos",
+  "trilha": {
+   "id": 117,
+   "titulo": "New Dawn (Uplifting)",
+   "url": "https://media.snipsound.com/audio/rf_cin02b_new_dawn_uplifting.mp3"
+  },
+  "voz": "pt-BR-AntonioNeural",
+  "tipo_voz": "masculina",
+  "cta_tipo": "enviar",
+  "formato": "bom_dia",
+  "motor_voz": "edge"
+ },
+ "bomdia-20261206": {
+  "arquivo": "bomdia-20261206.mp4",
+  "url": "https://raw.githubusercontent.com/mktrankone-ui/candeia-diaria/videos/bomdia-20261206.mp4",
+  "serie": "Domingo",
+  "legenda": "Bom dia, Deus 🙏 Domingo, 6 de dezembro\n\nSegundo domingo do Advento: João Batista nos chama a preparar o caminho do Senhor. Envie este bom dia para alguém da sua família e convide essa pessoa para a Missa de hoje. Escreva: Vem, Senhor Jesus.\n\n#bomdia #bomdiadeus #domingo #6dedezembro #advento #segundodomingodoadvento #oracao #candeiadiaria #catolico",
+  "duracao": 51.0,
+  "fundo": "fotos",
+  "trilha": {
+   "id": 119,
+   "titulo": "New Dawn (Inspiring)",
+   "url": "https://media.snipsound.com/audio/rf_cin02c_new_dawn_inspiring.mp3"
+  },
+  "voz": "pt-BR-ThalitaMultilingualNeural",
+  "tipo_voz": "feminina",
+  "cta_tipo": "enviar",
+  "formato": "bom_dia",
+  "motor_voz": "edge"
+ },
+ "bomdia-20261207": {
+  "arquivo": "bomdia-20261207.mp4",
+  "url": "https://raw.githubusercontent.com/mktrankone-ui/candeia-diaria/videos/bomdia-20261207.mp4",
+  "serie": "Segunda-feira",
+  "legenda": "Bom dia, Deus 🙏 Segunda-feira, 7 de dezembro\n\nNo Evangelho de hoje, quatro amigos descem um paralítico pelo telhado até Jesus. Pense naquele amigo que nunca desistiu de você e envie este bom dia para ele agora. Amanhã é dia da Imaculada Conceição! Escreva AMÉM.\n\n#bomdia #bomdiadeus #segundafeira #7dedezembro #imaculadaconceicao #advento #oracao #candeiadiaria #catolico",
+  "duracao": 50.9,
+  "fundo": "videos",
+  "trilha": {
+   "id": 119,
+   "titulo": "New Dawn (Inspiring)",
+   "url": "https://media.snipsound.com/audio/rf_cin02c_new_dawn_inspiring.mp3"
+  },
+  "voz": "pt-BR-AntonioNeural",
+  "tipo_voz": "masculina",
+  "cta_tipo": "enviar",
+  "formato": "bom_dia",
+  "motor_voz": "edge"
+ },
+ "salverainha-20261205-noite": {
+  "arquivo": "salverainha-20261205-noite.mp4",
+  "url": "https://raw.githubusercontent.com/mktrankone-ui/candeia-diaria/videos/salverainha-20261205-noite.mp4",
+  "serie": "Reze comigo a Salve Rainha",
+  "legenda": "Reze comigo a Salve Rainha 🕯️\n\nSábado é dia de Nossa Senhora, e a três dias da Imaculada Conceição rezamos inteira a oração que a Igreja canta há séculos. Envie para alguém que está chorando hoje e escreva AMÉM se você rezou junto.\n\n#salverainha #nossasenhora #oracaodanoite #oração #fé #terço #catolico #igrejacatolica #candeiadiaria",
+  "duracao": 50.9,
+  "fundo": "fotos",
+  "trilha": {
+   "id": 96,
+   "titulo": "Floating Light (Peaceful)",
+   "url": "https://media.snipsound.com/audio/rf_amb01a_floating_light_peaceful.mp3"
+  },
+  "voz": "pt-BR-FranciscaNeural",
+  "tipo_voz": "feminina",
+  "cta_tipo": "enviar",
+  "formato": "tradicional",
+  "motor_voz": "edge"
  }
 }
