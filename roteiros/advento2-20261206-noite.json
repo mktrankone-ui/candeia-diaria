@@ -1,0 +1,45 @@
+{
+  "id": "advento2-20261206-noite",
+  "serie": "Acenda a vela comigo",
+  "tema": "noite",
+  "trilha_tema": "paz",
+  "fundo": "videos",
+  "voz": "masculina",
+  "formato": "oracao",
+  "estilo": "montserrat",
+  "layout": "baixo",
+  "linhas": [
+    "Hoje é o segundo domingo do Advento: acenda duas velas e reze *comigo*.",
+    "Em muitas comunidades, a segunda vela é a vela da *paz*.",
+    "Senhor, pela boca do profeta Tu dizes: consolai, consolai o meu *povo*.",
+    "Consola a minha casa, onde a paz anda *pequena*.",
+    "Acalma as brigas, as palavras duras e os silêncios *pesados*.",
+    "Que a luz destas duas velas chegue a quem está *longe*.",
+    "Maria, Rainha da paz, prepara o nosso coração para o *Natal*.",
+    "Vem, Senhor Jesus, *amém*."
+  ],
+  "referencia": {
+    "linha": 2,
+    "texto": "Isaías 40,1"
+  },
+  "cenas": [
+    "advent wreath",
+    "candle flame dark",
+    "sunbeam dark clouds",
+    "family hug sunset",
+    "calm lake",
+    "candle light",
+    "virgin mary statue",
+    "candle light dark",
+    "candle flame dark"
+  ],
+  "cta": [
+    "Envie para alguém com quem você quer fazer as *pazes*",
+    "Uma vela por semana até o Natal"
+  ],
+  "cta_falado": "Envie esta oração para alguém com quem você quer fazer as pazes neste Advento.",
+  "cta_tipo": "enviar",
+  "legenda": "2º Domingo do Advento 🕯️\n\nHoje acendemos a segunda vela da coroa e pedimos paz para a nossa casa. Cada domingo até o Natal, uma vela e uma oração aqui na Candeia. Envie para alguém com quem você quer fazer as pazes e escreva: Vem, Senhor Jesus.\n\n#advento #coroadoadvento #oração #paz #fé #catolico #igrejacatolica #candeiadiaria",
+  "slot": "noite",
+  "data": "2026-12-06"
+}

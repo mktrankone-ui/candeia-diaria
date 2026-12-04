@@ -1,0 +1,45 @@
+{
+  "id": "salverainha-20261205-noite",
+  "serie": "Reze comigo a Salve Rainha",
+  "tema": "nossa_senhora",
+  "trilha_tema": "noite",
+  "fundo": "fotos",
+  "voz": "feminina",
+  "formato": "tradicional",
+  "estilo": "poppins",
+  "layout": "baixo",
+  "linhas": [
+    "Sábado é dia de Nossa Senhora: reze comigo a Salve *Rainha*.",
+    "Salve, Rainha, Mãe de misericórdia, vida, doçura e esperança nossa, *salve*!",
+    "A vós bradamos, os degredados filhos de *Eva*.",
+    "A vós suspiramos, gemendo e chorando neste vale de *lágrimas*.",
+    "Eia, pois, advogada nossa, esses vossos olhos misericordiosos a nós *volvei*.",
+    "E depois deste desterro, mostrai-nos Jesus, bendito fruto do vosso *ventre*.",
+    "Ó clemente, ó piedosa, ó doce sempre Virgem *Maria*.",
+    "Rogai por nós, santa Mãe de Deus, para que sejamos dignos das promessas de *Cristo*. Amém."
+  ],
+  "referencia": {
+    "linha": 1,
+    "texto": "Lucas 1,48"
+  },
+  "cenas": [
+    "candle light dark",
+    "virgin mary statue",
+    "desert dunes sunset",
+    "rain window",
+    "our lady statue",
+    "rosary hands",
+    "white roses",
+    "church candles",
+    "night sky stars"
+  ],
+  "cta": [
+    "Envie para quem está *chorando* hoje",
+    "Maria volve os olhos para ela"
+  ],
+  "cta_falado": "Envie esta oração para alguém que está chorando hoje e precisa do colo de Maria.",
+  "cta_tipo": "enviar",
+  "legenda": "Reze comigo a Salve Rainha 🕯️\n\nSábado é dia de Nossa Senhora, e a três dias da Imaculada Conceição rezamos inteira a oração que a Igreja canta há séculos. Envie para alguém que está chorando hoje e escreva AMÉM se você rezou junto.\n\n#salverainha #nossasenhora #oracaodanoite #oração #fé #terço #catolico #igrejacatolica #candeiadiaria",
+  "slot": "noite",
+  "data": "2026-12-05"
+}
