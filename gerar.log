@@ -1,42 +1,9 @@
-== bomdia-20261205
-ok 0 sunrise ocean 143752 | sea, ocean, sunrise, waves, beach, morning mood
-ok 1 sun rays forest 382578 | netherlands, sun rays, misty forest, sunlight, fog, woodland, nature, sunbeams, trees, morning light, atmospheric, forest
-ok 2 sun rays forest 161907 | sunrise, lake, water, sun rays, forest, nature
-ok 3 morning mist lake 56476 | trees, fog, morning, sunrise, cycling, path, mist, sky, magical, nature, landscape
-ok 4 sunrise field 298690 | drenthe, netherlands, morning, fog, mist, early, sun, glare, forest, nature, landscape, scenic, dwingelderveld, wat, field, sunrise
-ok 5 sunrise ocean 179625 | ocean, sea, beach, sunset, pier, water, sunrise, uk, nature
-ok 6 man walking mountain sunrise 130979 | sunrise, early, morning, man, forest, hiking, walking, alone, fog, mist, quiet, landscape, dwingelderveld, drenthe, netherlands, nature
-ok 7 sunrise ocean 154274 | sunrise, sea, ocean, island, waves, sun, water, nature, landscape
-ok 8 sun rays forest 112057 | sunset, in the rays of the sun, forest, nature, landscape, relaxation
-ok 9 sun rays clouds 43778 | sunset, ocean, sun rays, waves, barrier, beach, beautiful, coast, horizon, magical, mountain, nature, romantic, sea, silhouette, sky, splash, tourism, travel, clouds, puerto de la cruz, tenerife
+== bernadette-20261207-noite
+ok 0 candle light dark 4523695 | candle, light, burnt, black, wight, black candle, black candles
+ok 1 fog mountains 2590478 | trees, nature, fog, winter, sky, pines, forest, mountains, adventure, blue forest
+ok 3 storm clouds light 8009636 | eiffel tower, paris, france, thunderstorm, lightning, storm, metal, construction, clouds, heaven, architecture, nature
+ok 5 river stream forest 194248 | waterfall, water, cascade, cascading, flow, flowing, whitewater, nature, trees, forest, woods, environment, fresh, foliage, splash, splashing, scenic, motion, wilderness, river, tropical, safari, africa, scenery, landscape, stream, tourism, powerful, power
 AVISO: narração pelo edge-tts (não oficial). Cadastre AZURE_SPEECH_KEY antes de monetizar.
-trilha 114 Horizon Line (Hopeful)
-[vost#0:0/rawvideo @ 0x5cee40a262c0] Error submitting a packet to the muxer: Broken pipe
-    Last message repeated 1 times
-[out#0/rawvideo @ 0x5cee409e1d80] Error muxing a packet
-[out#0/rawvideo @ 0x5cee409e1d80] Task finished with error code: -32 (Broken pipe)
-[out#0/rawvideo @ 0x5cee409e1d80] Terminating thread with return code -32 (Broken pipe)
-[vost#0:0/rawvideo @ 0x5c03c1514e40] Error submitting a packet to the muxer: Broken pipe
-    Last message repeated 1 times
-[out#0/rawvideo @ 0x5c03c1455240] Error muxing a packet
-[out#0/rawvideo @ 0x5c03c1455240] Task finished with error code: -32 (Broken pipe)
-[out#0/rawvideo @ 0x5c03c1455240] Terminating thread with return code -32 (Broken pipe)
-ok bomdia-20261205 (51.7s, fundo=videos, voz=pt-BR-AntonioNeural)
-== salverainha-20261205-noite
-ok 0 candle light dark 5888601 | candle, light, flame, burn, burning candle, candlelight, incandescent, burning, wick, candle wick
-ok 2 desert dunes sunset 2608502 | death valley, california, desert, valley, mountains, landscape, tourism, san dunes, nature, outdoors, countryside, barren, sunset, sunrise, sky, clouds, orange nature, orange sky, orange landscape, orange sunset, orange mountain, orange sunrise, orange clouds, orange desert, orange death, death valley, death valley, death valley, death valley, death valley
-ok 8 night sky stars 9059825 | night sky, night, stars, starry sky, universe, beautiful wallpaper, sparkle, background
-AVISO: narração pelo edge-tts (não oficial). Cadastre AZURE_SPEECH_KEY antes de monetizar.
-  idioma errado (it, pt=0.00) tentativa 1: Ó clemente, ó piedosa, ó doce sempre Virgem Maria.
-  idioma errado (it, pt=0.00) tentativa 2: Ó clemente, ó piedosa, ó doce sempre Virgem Maria.
-  trocando a narração inteira para a voz de reserva pt-BR-FranciscaNeural
-trilha 465 Drifting Off (Calm)
-ok salverainha-20261205-noite (50.9s, fundo=fotos, voz=pt-BR-FranciscaNeural)
-2 vídeo(s) gerado(s)
-[vost#0:0/rawvideo @ 0x63f73b336980] Error submitting a packet to the muxer: Broken pipe
-    Last message repeated 1 times
-[out#0/rawvideo @ 0x63f73b350cc0] Error muxing a packet
-[out#0/rawvideo @ 0x63f73b350cc0] Task finished with error code: -32 (Broken pipe)
-[out#0/rawvideo @ 0x63f73b350cc0] Terminating thread with return code -32 (Broken pipe)
-[out#0/rawvideo @ 0x63f73b350cc0] Error writing trailer: Broken pipe
-[out#0/rawvideo @ 0x63f73b350cc0] Error closing file: Broken pipe
+trilha 281 Goodbye (Emotional)
+ok bernadette-20261207-noite (77.4s, fundo=fotos, voz=pt-BR-ThalitaMultilingualNeural)
+1 vídeo(s) gerado(s)
