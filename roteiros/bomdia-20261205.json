@@ -3,7 +3,7 @@
   "serie": "Sábado",
   "tema": "amanhecer",
   "trilha_tema": "amanhecer",
-  "fundo": "fotos",
+  "fundo": "videos",
   "voz": "masculina",
   "formato": "bom_dia",
   "estilo": "classico",
@@ -25,16 +25,16 @@
     "texto": "Mateus 10,8"
   },
   "cenas": [
-    "sunrise field",
-    "golden hour meadow",
-    "morning mist lake",
+    "sunrise ocean",
+    "sunrise mountains",
     "sun rays forest",
+    "golden hour meadow",
     "person arms open sunrise",
     "family walking field",
-    "man walking mountain",
+    "man walking mountain sunrise",
     "virgin mary statue",
     "sunrise cross",
-    "hands holding sunset"
+    "sun rays clouds"
   ],
   "cta": [
     "Envie este bom dia para quem está *sozinho*",
