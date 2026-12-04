@@ -1,9 +1,40 @@
 == bernadette-20261207-noite
-ok 0 candle light dark 4523695 | candle, light, burnt, black, wight, black candle, black candles
-ok 1 fog mountains 2590478 | trees, nature, fog, winter, sky, pines, forest, mountains, adventure, blue forest
-ok 3 storm clouds light 8009636 | eiffel tower, paris, france, thunderstorm, lightning, storm, metal, construction, clouds, heaven, architecture, nature
-ok 5 river stream forest 194248 | waterfall, water, cascade, cascading, flow, flowing, whitewater, nature, trees, forest, woods, environment, fresh, foliage, splash, splashing, scenic, motion, wilderness, river, tropical, safari, africa, scenery, landscape, stream, tourism, powerful, power
+ok 1 fog mountains 111508 | nature, mountains, grass, flowers, morning, fog, dawn, live wallpaper
+ok 2 cave light 110685 | canyon, cave, light, sunlight, water, stone, rocky, nature
+ok 5 river stream forest 355471 | waterfall, forest, river, stream, creek, moss, nature
+ok 12 sun rays clouds 6350 | heaven, sun, clouds, move, light rays, bright, blue, nature, light, radiant
 AVISO: narração pelo edge-tts (não oficial). Cadastre AZURE_SPEECH_KEY antes de monetizar.
 trilha 281 Goodbye (Emotional)
-ok bernadette-20261207-noite (77.4s, fundo=fotos, voz=pt-BR-ThalitaMultilingualNeural)
+[vost#0:0/rawvideo @ 0x5642b787b000] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x5642b7885080] Error muxing a packet
+[out#0/rawvideo @ 0x5642b7885080] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x5642b7885080] Terminating thread with return code -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x6416622df080] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x64166228ddc0] Error muxing a packet
+[out#0/rawvideo @ 0x64166228ddc0] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x64166228ddc0] Terminating thread with return code -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x604c5b1b35c0] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x604c5b1b3940] Error muxing a packet
+[out#0/rawvideo @ 0x604c5b1b3940] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x604c5b1b3940] Terminating thread with return code -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x64ce2a96a080] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x64ce2a918dc0] Error muxing a packet
+[out#0/rawvideo @ 0x64ce2a918dc0] Task finished with error code: -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x5ac2682345c0] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x5ac268234940] Error muxing a packet
+[out#0/rawvideo @ 0x5ac268234940] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x5ac268234940] Terminating thread with return code -32 (Broken pipe)
+ok bernadette-20261207-noite (77.4s, fundo=videos, voz=pt-BR-ThalitaMultilingualNeural)
 1 vídeo(s) gerado(s)
+[vost#0:0/rawvideo @ 0x5788bb1005c0] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x5788bb100940] Error muxing a packet
+[out#0/rawvideo @ 0x5788bb100940] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x5788bb100940] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x5788bb100940] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x5788bb100940] Error closing file: Broken pipe
