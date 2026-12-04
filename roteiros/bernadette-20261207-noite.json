@@ -3,22 +3,21 @@
   "serie": "Santos que mudaram a história #4",
   "tema": "nossa_senhora",
   "trilha_tema": "dificil",
-  "fundo": "videos",
+  "fundo": "fotos",
   "voz": "feminina",
   "formato": "historia",
   "estilo": "poppins",
   "layout": "centro",
   "linhas": [
-    "Uma menina pobre de 14 anos ouviu um nome que ela nem *entendia*.",
+    "Uma menina pobre de 14 anos dizia ver uma Senhora, e ninguém *acreditava*.",
     "Era Bernadette, de Lourdes, na França, filha de uma família muito *pobre*.",
     "Em 11 de fevereiro de 1858, perto de uma gruta, ela viu uma *Senhora*.",
-    "Foram dezoito aparições, e muita gente achou que ela *inventava*.",
+    "Foram dezoito aparições, entre fevereiro e julho daquele *ano*.",
     "Num dia, a Senhora pediu que ela cavasse a terra com as *mãos*.",
     "Dali brotou uma fonte de água que corre até *hoje*.",
     "Em 25 de março, Bernadette pediu que a Senhora dissesse o seu *nome*.",
     "E ela se apresentou como a Imaculada *Conceição*.",
     "Quatro anos antes, o Papa Pio IX tinha proclamado esse *dogma*.",
-    "Bernadette foi repetindo aquelas palavras pelo caminho, para não *esquecer*.",
     "Em 1862 a Igreja reconheceu as aparições, e Lourdes recebe milhões de *peregrinos*.",
     "E Bernadette foi declarada santa num 8 de dezembro, em *1933*.",
     "Amanhã é dia da Imaculada. Nossa Senhora de Lourdes, rogai por *nós*. Amém."
@@ -29,8 +28,7 @@
   },
   "fontes": [
     "https://vaticannews.va/en/liturgical-holidays/optional-memorial-of-our-lady-of-lourdes.html",
-    "https://www.ebsco.com/research-starters/history/canonization-bernadette-soubirous",
-    "https://www.aciprensa.com/noticias/102269/inmaculada-concepcion-asi-la-virgen-le-dijo-quien-era-a-santa-bernadette"
+    "https://www.ebsco.com/research-starters/history/canonization-bernadette-soubirous"
   ],
   "cenas": [
     "candle light dark",
@@ -42,7 +40,6 @@
     "virgin mary statue",
     "white roses",
     "cathedral interior",
-    "path forest light",
     "church candles",
     "cathedral light",
     "rosary hands",
