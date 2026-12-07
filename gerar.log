@@ -1,55 +1,97 @@
 == bomdia-20261208
-ok 6 mother child sunset 316213 | mother, baby, happy, family, child, kid, daddy, mum, mummy, father, sister, brother, smile, mother, mother, mother, mother, mother, family
+ok 0 sunrise ocean 199108 | sea, ocean, waves, sunset, sunrise, lanzarote, spain, canary islands, sun, summer, beautiful, peaceful
+ok 1 sun rays forest 224535 | sunset, sun, clouds, trees, forest, dusk, nature
+ok 2 sunrise ocean 238504 | ocean, sea, rocks, sunset, water, coast, shore, sunrise, sundown, coastline, sunlight, seascape, beach
+ok 3 sunrise sky clouds 233616 | countryside, trees, morning, netherlands, drone, sunrise, clouds, sky, drenthe, landscape, nature
+ok 4 sunrise ocean 239212 | palm, beach, tropical, herb, holiday, ocean, tree, leaves, coast, sea, wave, sunrise, twilight, sunset, weather, nature
+ok 5 road mountains sunrise 63435 | mountains, road, adventure, travel, landscape, nature, clouds, sunset, forest
+ok 6 sun rays forest 95419 | tree, pine tree, branches, trunk, green, sun, rays, movement, colors, nature, forest, nice, summer, hot, leaves
+ok 7 sun rays forest 340938 | forest, woodland, trees, green forest, spring forest, forest atmosphere, nature, natural background, sunlight, sun rays, leaves, oak leaves, wild plants, woodland plants, tranquil, peaceful, serene, lush greenery, summer forest, outdoors, scenic nature, fresh green
+ok 8 sunrise ocean 236261 | sea, ocean, water, waves, sunset, beach, clouds, marina, darkness, sunrise, nature
+ok 9 sun rays forest 257263 | sun rays, sun flare, tree tops, sunlight, nature, forest, light rays, outdoors, beautiful, landscape, dappled light, greenery, foliage, peaceful, glow, backlight, serene, woodland, sunshine, majestic, shadows, vibrant, environment, breathtaking, bright
 AVISO: narração pelo edge-tts (não oficial). Cadastre AZURE_SPEECH_KEY antes de monetizar.
-trilha 114 Horizon Line (Hopeful)
-ok bomdia-20261208 (55.2s, fundo=fotos, voz=pt-BR-ThalitaMultilingualNeural)
+trilha 115 New Dawn (Hopeful)
+[vost#0:0/rawvideo @ 0x5f54152a95c0] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x5f54151c0140] Error muxing a packet
+[out#0/rawvideo @ 0x5f54151c0140] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x5f54151c0140] Terminating thread with return code -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x635cef87fb40] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x635cef87f7c0] Error muxing a packet
+[out#0/rawvideo @ 0x635cef87f7c0] Task finished with error code: -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x6012a0792f80] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x6012a0792c00] Error muxing a packet
+[out#0/rawvideo @ 0x6012a0792c00] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x6012a0792c00] Terminating thread with return code -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x61c882be0540] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x61c882be01c0] Error muxing a packet
+[out#0/rawvideo @ 0x61c882be01c0] Task finished with error code: -32 (Broken pipe)
+ok bomdia-20261208 (55.2s, fundo=videos, voz=pt-BR-ThalitaMultilingualNeural)
 == horadagraca-20261208-meiodia
-ok 3 clouds sky 18390 | aerial, aerial shot, clouds, dawn, daylight, dusk, fog, nature, sky, morning, landscape, sunlight
+ok 0 candle light 123824 | candlelight, candle, flame, light, fire, calm, burning, hot
+ok 1 ocean waves sunset 275632 | horizon, sunset, water, sea, beach, orange, ocean, sunrise, dusk, red, sun, wave, sunlight, coast, light, island, paradise, sundown, solitude, reflection, vibrant color, horizon over water, wave - water, sunrise - dawn, summer
+ok 2 river forest 121947 | waterfall, river, stream, forest, nature
+ok 3 fog forest 140243 | forest, trees, fog, morning sun, landscape, time lapse
+ok 4 fog forest 197652 | trees, forest, fog, clouds, haze, weather
+ok 5 river forest 130316 | cascade, river, waterfall, nature, forest, mountains, tree, calm
+ok 6 calm lake 5747 | lake, calm, drone, mountains, trees, nature, landscape, aerial
+ok 7 lake mountains reflection 66967 | sunset, lake, mountains, clouds, sun, water, reflection, nature, river, sea, sky, landscape
+ok 8 calm lake 254930 | forest, lake, river, travel, outdoors, tourism, park, sunset, autumn, finland, tampere, lempala, relax, calm, rest, nature, landscape
 AVISO: narração pelo edge-tts (não oficial). Cadastre AZURE_SPEECH_KEY antes de monetizar.
-trilha 458 Still Waters (Peaceful)
-[vost#0:0/rawvideo @ 0x5ab5b88ff840] Error submitting a packet to the muxer: Broken pipe
+trilha 96 Floating Light (Peaceful)
+[vost#0:0/rawvideo @ 0x58ff835c9340] Error submitting a packet to the muxer: Broken pipe
     Last message repeated 1 times
-[out#0/rawvideo @ 0x5ab5b88a7140] Error muxing a packet
-[out#0/rawvideo @ 0x5ab5b88a7140] Task finished with error code: -32 (Broken pipe)
-[out#0/rawvideo @ 0x5ab5b88a7140] Terminating thread with return code -32 (Broken pipe)
-[vost#0:0/rawvideo @ 0x5c74dd578840] Error submitting a packet to the muxer: Broken pipe
+[out#0/rawvideo @ 0x58ff835c8fc0] Error muxing a packet
+[out#0/rawvideo @ 0x58ff835c8fc0] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x58ff835c8fc0] Terminating thread with return code -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x64b4238dbc80] [vost#0:0/rawvideo @ 0x6348535a8080] Error submitting a packet to the muxer: Broken pipe
     Last message repeated 1 times
-[out#0/rawvideo @ 0x5c74dd520140] Error muxing a packet
-[out#0/rawvideo @ 0x5c74dd520140] Task finished with error code: -32 (Broken pipe)
-[out#0/rawvideo @ 0x5c74dd520140] Terminating thread with return code -32 (Broken pipe)
-[vost#0:0/rawvideo @ 0x59b42bf3f840] Error submitting a packet to the muxer: Broken pipe
+[out#0/rawvideo @ 0x6348535a7d00] Error muxing a packet
+[out#0/rawvideo @ 0x6348535a7d00] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x6348535a7d00] Terminating thread with return code -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x58e634a4a200] Error submitting a packet to the muxer: Broken pipe
     Last message repeated 1 times
-[out#0/rawvideo @ 0x59b42bee7140] Error muxing a packet
-[out#0/rawvideo @ 0x59b42bee7140] Task finished with error code: -32 (Broken pipe)
-[out#0/rawvideo @ 0x59b42bee7140] Terminating thread with return code -32 (Broken pipe)
-[vost#0:0/rawvideo @ 0x5bb4044f1840] [vost#0:0/rawvideo @ 0x57f93075b840] Error submitting a packet to the muxer: Broken pipe
-    Last message repeated 1 times
-[out#0/rawvideo @ 0x57f930703140] Error muxing a packet
-[out#0/rawvideo @ 0x57f930703140] Task finished with error code: -32 (Broken pipe)
-[out#0/rawvideo @ 0x57f930703140] Terminating thread with return code -32 (Broken pipe)
-[vost#0:0/rawvideo @ 0x5ea3c03a4840] Error submitting a packet to the muxer: Broken pipe
-    Last message repeated 1 times
-[out#0/rawvideo @ 0x5ea3c034c140] Error muxing a packet
-[out#0/rawvideo @ 0x5ea3c034c140] Task finished with error code: -32 (Broken pipe)
-[out#0/rawvideo @ 0x5ea3c034c140] Terminating thread with return code -32 (Broken pipe)
-[vost#0:0/rawvideo @ 0x5fcd1a242840] Error submitting a packet to the muxer: Broken pipe
+[out#0/rawvideo @ 0x58e634ad6080] Error muxing a packet
+[out#0/rawvideo @ 0x58e634ad6080] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x58e634ad6080] Terminating thread with return code -32 (Broken pipe)
 ok horadagraca-20261208-meiodia (56.8s, fundo=videos, voz=pt-BR-AntonioNeural)
 == lembraivos-20261208-noite
+ok 2 candle flame dark 93851 | candle, candlelight, diwali, flame, aesthetic, dark, fire
 AVISO: narração pelo edge-tts (não oficial). Cadastre AZURE_SPEECH_KEY antes de monetizar.
 trilha 464 Night Light (Sleepy)
-ok lembraivos-20261208-noite (57.0s, fundo=procedural, voz=pt-BR-ThalitaMultilingualNeural)
+[vost#0:0/rawvideo @ 0x63c984b23380] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x63c984a6b840] Error muxing a packet
+[out#0/rawvideo @ 0x63c984a6b840] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x63c984a6b840] Terminating thread with return code -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x5f44ef489380] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x5f44ef3d1840] Error muxing a packet
+[out#0/rawvideo @ 0x5f44ef3d1840] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x5f44ef3d1840] Terminating thread with return code -32 (Broken pipe)
+ok lembraivos-20261208-noite (57.0s, fundo=videos, voz=pt-BR-ThalitaMultilingualNeural)
 3 vídeo(s) gerado(s)
-[vost#0:0/rawvideo @ 0x5a49ca719840] Error submitting a packet to the muxer: Broken pipe
+[vost#0:0/rawvideo @ 0x5de962437380] Error submitting a packet to the muxer: Broken pipe
     Last message repeated 1 times
-[out#0/rawvideo @ 0x5a49ca6c1140] Error muxing a packet
-[out#0/rawvideo @ 0x5a49ca6c1140] Task finished with error code: -32 (Broken pipe)
-[vost#0:0/rawvideo @ 0x55c0ce3bd840] Error submitting a packet to the muxer: Broken pipe
+[out#0/rawvideo @ 0x5de96237f840] Error muxing a packet
+[out#0/rawvideo @ 0x5de96237f840] Task finished with error code: -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x5b6d632b4d00] Error submitting a packet to the muxer: Broken pipe
     Last message repeated 1 times
-[out#0/rawvideo @ 0x55c0ce365140] Error muxing a packet
-[out#0/rawvideo @ 0x55c0ce365140] Task finished with error code: -32 (Broken pipe)
-[out#0/rawvideo @ 0x55c0ce365140] Terminating thread with return code -32 (Broken pipe)
-[out#0/rawvideo @ 0x5a49ca6c1140] Terminating thread with return code -32 (Broken pipe)
-[out#0/rawvideo @ 0x5a49ca6c1140] Error writing trailer: Broken pipe
-[out#0/rawvideo @ 0x5a49ca6c1140] Error closing file: Broken pipe
-[out#0/rawvideo @ 0x55c0ce365140] Error writing trailer: Broken pipe
-[out#0/rawvideo @ 0x55c0ce365140] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x5b6d632b4980] Error muxing a packet
+[out#0/rawvideo @ 0x5b6d632b4980] Task finished with error code: -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x5f70dea06e40] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x5f70dea06ac0] Error muxing a packet
+[out#0/rawvideo @ 0x5f70dea06ac0] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x5f70dea06ac0] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x5de96237f840] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x5b6d632b4980] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x5f70dea06ac0] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x5f70dea06ac0] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x5de96237f840] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x5de96237f840] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x5b6d632b4980] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x5b6d632b4980] Error closing file: Broken pipe

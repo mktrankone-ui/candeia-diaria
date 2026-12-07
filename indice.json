@@ -1391,11 +1391,11 @@
   "serie": "Terça-feira",
   "legenda": "Bom dia, Deus 🙏 Terça-feira, 8 de dezembro\n\nHoje é dia da Imaculada Conceição, a festa da Mãe de Jesus. Envie este bom dia para a sua mãe e escreva nos comentários: Ó Maria concebida sem pecado, rogai por nós.\n\n#bomdia #bomdiadeus #tercafeira #8dedezembro #imaculadaconceicao #nossasenhora #advento #oracao #candeiadiaria #catolico",
   "duracao": 55.2,
-  "fundo": "fotos",
+  "fundo": "videos",
   "trilha": {
-   "id": 114,
-   "titulo": "Horizon Line (Hopeful)",
-   "url": "https://media.snipsound.com/audio/rf_cin02a_2_horizon_line_hopeful.mp3"
+   "id": 115,
+   "titulo": "New Dawn (Hopeful)",
+   "url": "https://media.snipsound.com/audio/rf_cin02a_new_dawn_hopeful.mp3"
   },
   "voz": "pt-BR-ThalitaMultilingualNeural",
   "tipo_voz": "feminina",
@@ -1411,9 +1411,9 @@
   "duracao": 56.8,
   "fundo": "videos",
   "trilha": {
-   "id": 458,
-   "titulo": "Still Waters (Peaceful)",
-   "url": "https://media.snipsound.com/audio/rf_med01a_2_still_waters_peaceful.mp3"
+   "id": 96,
+   "titulo": "Floating Light (Peaceful)",
+   "url": "https://media.snipsound.com/audio/rf_amb01a_floating_light_peaceful.mp3"
   },
   "voz": "pt-BR-AntonioNeural",
   "tipo_voz": "masculina",
@@ -1427,7 +1427,7 @@
   "serie": "Reze comigo o Lembrai-vos",
   "legenda": "Reze comigo o Lembrai-vos 🕯️ Noite da Imaculada Conceição\n\nUma das orações mais antigas e confiantes a Nossa Senhora, para terminar o dia da sua festa no colo da Mãe. Envie para alguém que está sozinho esta noite e escreva AMÉM se rezou comigo.\n\n#lembraivos #imaculadaconceicao #nossasenhora #oracaodanoite #oração #fé #catolico #igrejacatolica #candeiadiaria",
   "duracao": 57.0,
-  "fundo": "procedural",
+  "fundo": "videos",
   "trilha": {
    "id": 464,
    "titulo": "Night Light (Sleepy)",
