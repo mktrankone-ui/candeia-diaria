@@ -1393,9 +1393,9 @@
   "duracao": 55.2,
   "fundo": "fotos",
   "trilha": {
-   "id": 119,
-   "titulo": "New Dawn (Inspiring)",
-   "url": "https://media.snipsound.com/audio/rf_cin02c_new_dawn_inspiring.mp3"
+   "id": 114,
+   "titulo": "Horizon Line (Hopeful)",
+   "url": "https://media.snipsound.com/audio/rf_cin02a_2_horizon_line_hopeful.mp3"
   },
   "voz": "pt-BR-ThalitaMultilingualNeural",
   "tipo_voz": "feminina",
@@ -1411,9 +1411,9 @@
   "duracao": 56.8,
   "fundo": "videos",
   "trilha": {
-   "id": 457,
-   "titulo": "Inner Calm (Peaceful)",
-   "url": "https://media.snipsound.com/audio/rf_med01a_inner_calm_peaceful.mp3"
+   "id": 458,
+   "titulo": "Still Waters (Peaceful)",
+   "url": "https://media.snipsound.com/audio/rf_med01a_2_still_waters_peaceful.mp3"
   },
   "voz": "pt-BR-AntonioNeural",
   "tipo_voz": "masculina",
@@ -1427,11 +1427,11 @@
   "serie": "Reze comigo o Lembrai-vos",
   "legenda": "Reze comigo o Lembrai-vos 🕯️ Noite da Imaculada Conceição\n\nUma das orações mais antigas e confiantes a Nossa Senhora, para terminar o dia da sua festa no colo da Mãe. Envie para alguém que está sozinho esta noite e escreva AMÉM se rezou comigo.\n\n#lembraivos #imaculadaconceicao #nossasenhora #oracaodanoite #oração #fé #catolico #igrejacatolica #candeiadiaria",
   "duracao": 57.0,
-  "fundo": "videos",
+  "fundo": "procedural",
   "trilha": {
-   "id": 466,
-   "titulo": "Night Light (Calm)",
-   "url": "https://media.snipsound.com/audio/rf_med02b_2_night_light_calm.mp3"
+   "id": 464,
+   "titulo": "Night Light (Sleepy)",
+   "url": "https://media.snipsound.com/audio/rf_med02a_2_night_light_sleepy.mp3"
   },
   "voz": "pt-BR-ThalitaMultilingualNeural",
   "tipo_voz": "feminina",
