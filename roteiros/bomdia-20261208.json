@@ -1,0 +1,48 @@
+{
+  "id": "bomdia-20261208",
+  "serie": "Terça-feira",
+  "tema": "nossa_senhora",
+  "trilha_tema": "amanhecer",
+  "fundo": "fotos",
+  "voz": "feminina",
+  "formato": "bom_dia",
+  "estilo": "classico",
+  "layout": "baixo",
+  "rodape": "Bom dia!",
+  "linhas": [
+    "Deus, hoje é terça-feira, 8 de dezembro, dia da *Imaculada Conceição*.",
+    "Obrigada por esta manhã de festa e por mais um dia de *vida*.",
+    "Tu preservaste Maria de todo pecado para ser a Mãe do Teu *Filho*.",
+    "Como o anjo disse a ela, eu também escuto hoje: não tenhas *medo*.",
+    "Eu entrego nas Tuas mãos tudo o que vou viver *hoje*.",
+    "Abençoa o meu trabalho, a minha casa e cada pessoa que eu *amo*.",
+    "Cuida da minha mãe e de todas as mães que precisam de *colo*.",
+    "Virgem Imaculada, cobre a minha família com o teu *manto*.",
+    "Ó Maria concebida sem pecado, rogai por nós que recorremos a *vós*. Amém."
+  ],
+  "referencia": {
+    "linha": 3,
+    "texto": "Lucas 1,30"
+  },
+  "cenas": [
+    "sunrise sky clouds",
+    "sunrise field",
+    "virgin mary statue",
+    "sun rays clouds",
+    "praying hands light",
+    "family walking field",
+    "mother child sunset",
+    "our lady statue",
+    "white roses",
+    "family hug sunset"
+  ],
+  "cta": [
+    "Envie este bom dia para a sua *mãe*",
+    "Escreva: Ó Maria concebida sem pecado, rogai por nós"
+  ],
+  "cta_falado": "Envie este bom dia para a sua mãe e escreva nos comentários: Ó Maria concebida sem pecado, rogai por nós.",
+  "cta_tipo": "enviar",
+  "legenda": "Bom dia, Deus 🙏 Terça-feira, 8 de dezembro\n\nHoje é dia da Imaculada Conceição, a festa da Mãe de Jesus. Envie este bom dia para a sua mãe e escreva nos comentários: Ó Maria concebida sem pecado, rogai por nós.\n\n#bomdia #bomdiadeus #tercafeira #8dedezembro #imaculadaconceicao #nossasenhora #advento #oracao #candeiadiaria #catolico",
+  "slot": "bomdia",
+  "data": "2026-12-08"
+}

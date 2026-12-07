@@ -1,0 +1,50 @@
+{
+  "id": "horadagraca-20261208-meiodia",
+  "serie": "Hora da Graça",
+  "tema": "nossa_senhora",
+  "trilha_tema": "paz",
+  "fundo": "videos",
+  "voz": "masculina",
+  "formato": "oracao",
+  "estilo": "poppins",
+  "layout": "baixo",
+  "linhas": [
+    "Hoje, do meio-dia à uma da tarde, reze comigo a *Hora da Graça*.",
+    "Conta a tradição que ela nasceu em Montichiari, na Itália, em *1947*.",
+    "Em 2024, a Santa Sé deu parecer favorável à devoção a Maria Rosa *Mística*, nascida ali.",
+    "É uma hora de silêncio, de entrega e de pedir perdão a *Deus*.",
+    "Comece com o Salmo 51: tende piedade de mim, ó Deus, pela vossa *bondade*.",
+    "Depois, entregue a Nossa Senhora o pedido que você guarda no *coração*.",
+    "Em casa, no trabalho ou na igreja, o importante é parar e *rezar*.",
+    "Virgem Imaculada, apresentai ao vosso Filho as nossas *súplicas*. Amém."
+  ],
+  "referencia": {
+    "linha": 4,
+    "texto": "Salmo 51(50),3"
+  },
+  "cenas": [
+    "church candles",
+    "chapel mountains",
+    "cathedral light",
+    "clouds sky",
+    "praying hands light",
+    "white roses",
+    "church interior light",
+    "virgin mary statue",
+    "sun rays clouds"
+  ],
+  "cta": [
+    "Envie para quem precisa de uma *graça* hoje",
+    "Escreva AMÉM se vai rezar comigo"
+  ],
+  "cta_falado": "Envie esta oração para alguém que está esperando uma graça e reze com essa pessoa hoje.",
+  "cta_tipo": "enviar",
+  "fontes": [
+    "https://www.dci.com.br/dci-mais/o-que-e-a-hora-da-graca-em-8-de-dezembro-e-como-fazer-um-pedido/",
+    "https://www.vaticannews.va/en/vatican-city/news/2024-07/dicastery-doctrine-faith-our-lady-rosa-mystica-approval-devotion.html",
+    "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20240705_lettera-devozione-mariarosamistica_en.html"
+  ],
+  "legenda": "Hora da Graça 🙏 8 de dezembro, do meio-dia à uma da tarde\n\nNo dia da Imaculada Conceição, muitos católicos param ao meio-dia para rezar o Salmo 51 e entregar seus pedidos a Nossa Senhora. Envie para alguém que está esperando uma graça e escreva AMÉM se vai rezar junto.\n\n#horadagraca #imaculadaconceicao #8dedezembro #nossasenhora #oração #fé #catolico #igrejacatolica #candeiadiaria",
+  "slot": "meiodia",
+  "data": "2026-12-08"
+}

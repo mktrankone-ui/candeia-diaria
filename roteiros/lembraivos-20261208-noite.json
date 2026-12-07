@@ -1,0 +1,47 @@
+{
+  "id": "lembraivos-20261208-noite",
+  "serie": "Reze comigo o Lembrai-vos",
+  "tema": "nossa_senhora",
+  "trilha_tema": "noite",
+  "fundo": "videos",
+  "voz": "feminina",
+  "formato": "tradicional",
+  "estilo": "montserrat",
+  "layout": "centro",
+  "linhas": [
+    "Hoje é dia da Imaculada: reze comigo o *Lembrai-vos* antes de dormir.",
+    "Lembrai-vos, ó piíssima Virgem Maria, que nunca se ouviu *dizer*",
+    "que algum daqueles que têm recorrido à vossa *proteção*,",
+    "implorado a vossa assistência e reclamado o vosso socorro, fosse por vós *desamparado*.",
+    "Animada eu, pois, com igual confiança, a vós, ó Virgem entre todas *singular*,",
+    "como a Mãe recorro, de vós me *valho*",
+    "e, gemendo sob o peso dos meus pecados, me prostro a vossos *pés*.",
+    "Não desprezeis as minhas súplicas, ó Mãe do Verbo de Deus *humanado*,",
+    "mas dignai-vos de as ouvir propícia e de me alcançar o que vos rogo. *Amém*."
+  ],
+  "referencia": {
+    "linha": 1,
+    "texto": "Lembrai-vos (oração tradicional)"
+  },
+  "cenas": [
+    "church candles",
+    "virgin mary statue",
+    "candle light dark",
+    "praying hands rosary",
+    "rosary hands",
+    "our lady statue",
+    "cathedral interior",
+    "white roses",
+    "night sky stars",
+    "moon clouds night"
+  ],
+  "cta": [
+    "Envie para quem está *sozinho* esta noite",
+    "Que essa pessoa sinta o colo de Maria"
+  ],
+  "cta_falado": "Envie esta oração para alguém que está sozinho esta noite, para que sinta o colo de Nossa Senhora.",
+  "cta_tipo": "enviar",
+  "legenda": "Reze comigo o Lembrai-vos 🕯️ Noite da Imaculada Conceição\n\nUma das orações mais antigas e confiantes a Nossa Senhora, para terminar o dia da sua festa no colo da Mãe. Envie para alguém que está sozinho esta noite e escreva AMÉM se rezou comigo.\n\n#lembraivos #imaculadaconceicao #nossasenhora #oracaodanoite #oração #fé #catolico #igrejacatolica #candeiadiaria",
+  "slot": "noite",
+  "data": "2026-12-08"
+}
