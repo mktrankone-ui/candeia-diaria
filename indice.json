@@ -1384,5 +1384,59 @@
   "cta_tipo": "enviar",
   "formato": "tradicional",
   "motor_voz": "edge"
+ },
+ "bomdia-20261208": {
+  "arquivo": "bomdia-20261208.mp4",
+  "url": "https://raw.githubusercontent.com/mktrankone-ui/candeia-diaria/videos/bomdia-20261208.mp4",
+  "serie": "Terça-feira",
+  "legenda": "Bom dia, Deus 🙏 Terça-feira, 8 de dezembro\n\nHoje é dia da Imaculada Conceição, a festa da Mãe de Jesus. Envie este bom dia para a sua mãe e escreva nos comentários: Ó Maria concebida sem pecado, rogai por nós.\n\n#bomdia #bomdiadeus #tercafeira #8dedezembro #imaculadaconceicao #nossasenhora #advento #oracao #candeiadiaria #catolico",
+  "duracao": 55.2,
+  "fundo": "fotos",
+  "trilha": {
+   "id": 119,
+   "titulo": "New Dawn (Inspiring)",
+   "url": "https://media.snipsound.com/audio/rf_cin02c_new_dawn_inspiring.mp3"
+  },
+  "voz": "pt-BR-ThalitaMultilingualNeural",
+  "tipo_voz": "feminina",
+  "cta_tipo": "enviar",
+  "formato": "bom_dia",
+  "motor_voz": "edge"
+ },
+ "horadagraca-20261208-meiodia": {
+  "arquivo": "horadagraca-20261208-meiodia.mp4",
+  "url": "https://raw.githubusercontent.com/mktrankone-ui/candeia-diaria/videos/horadagraca-20261208-meiodia.mp4",
+  "serie": "Hora da Graça",
+  "legenda": "Hora da Graça 🙏 8 de dezembro, do meio-dia à uma da tarde\n\nNo dia da Imaculada Conceição, muitos católicos param ao meio-dia para rezar o Salmo 51 e entregar seus pedidos a Nossa Senhora. Envie para alguém que está esperando uma graça e escreva AMÉM se vai rezar junto.\n\n#horadagraca #imaculadaconceicao #8dedezembro #nossasenhora #oração #fé #catolico #igrejacatolica #candeiadiaria",
+  "duracao": 56.8,
+  "fundo": "videos",
+  "trilha": {
+   "id": 457,
+   "titulo": "Inner Calm (Peaceful)",
+   "url": "https://media.snipsound.com/audio/rf_med01a_inner_calm_peaceful.mp3"
+  },
+  "voz": "pt-BR-AntonioNeural",
+  "tipo_voz": "masculina",
+  "cta_tipo": "enviar",
+  "formato": "oracao",
+  "motor_voz": "edge"
+ },
+ "lembraivos-20261208-noite": {
+  "arquivo": "lembraivos-20261208-noite.mp4",
+  "url": "https://raw.githubusercontent.com/mktrankone-ui/candeia-diaria/videos/lembraivos-20261208-noite.mp4",
+  "serie": "Reze comigo o Lembrai-vos",
+  "legenda": "Reze comigo o Lembrai-vos 🕯️ Noite da Imaculada Conceição\n\nUma das orações mais antigas e confiantes a Nossa Senhora, para terminar o dia da sua festa no colo da Mãe. Envie para alguém que está sozinho esta noite e escreva AMÉM se rezou comigo.\n\n#lembraivos #imaculadaconceicao #nossasenhora #oracaodanoite #oração #fé #catolico #igrejacatolica #candeiadiaria",
+  "duracao": 57.0,
+  "fundo": "videos",
+  "trilha": {
+   "id": 466,
+   "titulo": "Night Light (Calm)",
+   "url": "https://media.snipsound.com/audio/rf_med02b_2_night_light_calm.mp3"
+  },
+  "voz": "pt-BR-ThalitaMultilingualNeural",
+  "tipo_voz": "feminina",
+  "cta_tipo": "enviar",
+  "formato": "tradicional",
+  "motor_voz": "edge"
  }
 }
