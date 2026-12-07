@@ -1,9 +1,9 @@
 {
   "id": "bomdia-20261208",
   "serie": "Terça-feira",
-  "tema": "nossa_senhora",
+  "tema": "amanhecer",
   "trilha_tema": "amanhecer",
-  "fundo": "fotos",
+  "fundo": "videos",
   "voz": "feminina",
   "formato": "bom_dia",
   "estilo": "classico",
@@ -25,16 +25,16 @@
     "texto": "Lucas 1,30"
   },
   "cenas": [
+    "sunrise ocean",
+    "sun rays forest",
+    "virgin mary",
     "sunrise sky clouds",
-    "sunrise field",
-    "virgin mary statue",
-    "sun rays clouds",
     "praying hands light",
+    "road mountains sunrise",
     "family walking field",
     "mother child sunset",
-    "our lady statue",
-    "white roses",
-    "family hug sunset"
+    "rosary hands",
+    "sun rays clouds"
   ],
   "cta": [
     "Envie este bom dia para a sua *mãe*",

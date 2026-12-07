@@ -1,7 +1,7 @@
 {
   "id": "lembraivos-20261208-noite",
   "serie": "Reze comigo o Lembrai-vos",
-  "tema": "nossa_senhora",
+  "tema": "noite",
   "trilha_tema": "noite",
   "fundo": "videos",
   "voz": "feminina",
@@ -24,14 +24,14 @@
     "texto": "Lembrai-vos (oração tradicional)"
   },
   "cenas": [
-    "church candles",
-    "virgin mary statue",
     "candle light dark",
-    "praying hands rosary",
+    "virgin mary",
+    "candle flame dark",
     "rosary hands",
-    "our lady statue",
-    "cathedral interior",
-    "white roses",
+    "night lake moon",
+    "starry sky mountains",
+    "sunbeam dark clouds",
+    "moonlight ocean",
     "night sky stars",
     "moon clouds night"
   ],

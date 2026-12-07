@@ -1,7 +1,7 @@
 {
   "id": "horadagraca-20261208-meiodia",
   "serie": "Hora da Graça",
-  "tema": "nossa_senhora",
+  "tema": "paz",
   "trilha_tema": "paz",
   "fundo": "videos",
   "voz": "masculina",
@@ -23,14 +23,14 @@
     "texto": "Salmo 51(50),3"
   },
   "cenas": [
-    "church candles",
+    "candle light",
     "chapel mountains",
-    "cathedral light",
-    "clouds sky",
+    "church interior light",
+    "fog forest",
     "praying hands light",
     "white roses",
-    "church interior light",
-    "virgin mary statue",
+    "calm lake",
+    "virgin mary",
     "sun rays clouds"
   ],
   "cta": [
