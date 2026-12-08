@@ -1594,5 +1594,43 @@
   "horario_publicacao": "2026-12-08T20:30:00-03:00",
   "metricool_id": 457753892,
   "teste": "T3-noite-tradicional-inteira"
+ },
+ {
+  "id": "bomdia-20261209",
+  "data": "2026-12-09",
+  "slot": "bomdia",
+  "serie": "Quarta-feira",
+  "formato": "bom_dia",
+  "tema": "amanhecer",
+  "referencia": "Salmo 103(102),2",
+  "fundo": "fotos",
+  "estilo": "classico",
+  "layout": "centro",
+  "trilha": "New Dawn (Hopeful)",
+  "voz": "masculina",
+  "cta_tipo": "enviar",
+  "duracao": 59.3,
+  "horario_publicacao": "2026-12-09T06:30:00-03:00",
+  "metricool_id": 459294211,
+  "teste": "T4-bom-dia-contagem-natal"
+ },
+ {
+  "id": "painosso-20261209-noite",
+  "data": "2026-12-09",
+  "slot": "noite",
+  "serie": "Reze comigo o Pai-Nosso, a Ave-Maria e o Glória",
+  "formato": "tradicional",
+  "tema": "noite",
+  "referencia": "Pai-Nosso, Ave-Maria e Glória (orações tradicionais)",
+  "fundo": "videos",
+  "estilo": "poppins",
+  "layout": "baixo",
+  "trilha": "Floating Light (Peaceful)",
+  "voz": "feminina",
+  "cta_tipo": "enviar",
+  "duracao": 69.0,
+  "horario_publicacao": "2026-12-09T20:30:00-03:00",
+  "metricool_id": 459294239,
+  "teste": "T3-noite-tradicional-inteira"
  }
 ]
