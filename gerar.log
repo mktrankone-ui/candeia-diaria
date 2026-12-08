@@ -1,25 +1,39 @@
-== bomdia-20261209
-ok 3 candle light 1921839 | christmas candle, christmas, candle, xmas, seasonal, christmas tree, decoration, celebration, festive, flame, decorative, celebrate, holiday, christmas candle, christmas candle, christmas candle, christmas candle, christmas candle, candle, christmas tree, christmas tree, christmas tree
-ok 4 path forest light 7739059 | hiking, forest, nature, path, trees, landscape
-ok 5 road mountains sunrise 290715 | early morning, sunrise, clouds, canim lake, british columbia, canada, scenery, weather, beautiful, nature, mood, outdoor, morning glory, countryside, landscape, fog, first frost, autumn, fog bank, paved road
-AVISO: narração pelo edge-tts (não oficial). Cadastre AZURE_SPEECH_KEY antes de monetizar.
-trilha 115 New Dawn (Hopeful)
-ok bomdia-20261209 (59.3s, fundo=fotos, voz=pt-BR-AntonioNeural)
 == painosso-20261209-noite
-ok 0 candle light dark 1689062 | candle, light, flame, burning, candlelight, lit, spirituality, glowing, festive, black candle, black candles
-ok 1 night sky stars 8204368 | night, sky, stars, night sky, milky way, nature, space, cosmic
-ok 2 night lake moon 9304011 | baby, newborn, little, child, sleep, cute, dream, moon, night, dark
-ok 3 wheat field sunset 5996781 | wheat, crop, field, barley, cereal grains, farm, plants, agriculture, countryside, nature, rural, summer, closeup
-ok 4 night lake moon 5947415 | lake, moon, moonlight, water, night, reflection, nature, night sky, sky, port, greece, landscape
-ok 5 milky way 2686941 | sky, clouds, stars, sunset, dusk, evening, night, lake, figures, mountains, valley, beautiful, milky way, night sky, nature, outdoors, landscape
-ok 6 night sky stars 4781587 | aurora, nature, alaska, night, night sky, stars, landscape, adventure, sky, phenomenon, atmosphere, cold, lights, colorful, dark, the arctic, winter
-ok 7 night lake moon 1309279 | moon, cosmos, night sky, full, planet, star, nature, sky
-ok 8 candle flame dark 603010 | candle, flame, light, burn, wick, wax, warmth, mood, the atmosphere, wax candle, comfortable, contemplative, candlelight, security, romantic, dark, calm, fire
-ok 9 night sky stars 6613380 | sky, galaxy, milky way, stars, night sky, starry sky, cosmos, nature, constellation, space, universe, Durgapalpur Parma, Uttarakhand, India
-arquivo inválido descartado 7468634
-ok 10 night lake moon 1902260 | full moon, moon, dark, wolf, night, darkness, mood, grim, night shot, black, wolf, wolf, wolf, wolf, wolf
-ok 11 milky way 9037726 | milky way, galaxy, astrophotography, astro
+ok 0 candle light dark 28919 | Christmas, candle, flame, candlelight, decoration, ornament, gold, glitter, star, wick, wax, glow, warmth, darkness, bokeh, close-up, flicker, holiday, festive, light, candle holder, shimmer
+ok 1 moon clouds night 13654 | moon, full moon, cloud, cloud cover, night, night sky, moonlight, lunar, astronomy, celestial, nature, darkness, black sky, gray, crater, obscured, drifting, silhouette, space, moon phase, mysterious, cloud in front of moon
+ok 2 moon clouds night 11103 | moon, night, cloud, sky, gibbous moon, moonlight, lunar, astronomy, celestial, darkness, black sky, moving cloud, cloud cover, moon glow, lunar crater, natural phenomenon, night sky, dramatic, silhouette, cloudy
+ok 3 wheat field sunset 189271 | sunset, wheat, field, golden, barley, nature, golden hour, sunlight, b roll, 4k, bright, calm
+ok 4 sunbeam dark clouds 31838 | landscape, mountain, karst, cloud, cloudscape, sea of clouds, sun, sunlight, sunbeam, sky, aerial view, sunrise, dramatic sky, mist, mountain peak, valley, nature, horizon, scenic, dawn
+ok 5 calm lake 225837 | duck, bird, wildlife, lake, mallard, pond, plumage, feathers, tree, forest, leaves, reflection, calm, meditation, relaxing, serene, green, nature, landscape
+ok 6 virgin mary 909 | church, historic, architecture, Spain, village, bell tower, tile roof, exterior, interior, altar, religious art, chandelier, Christianity, Catholicism, statue, Virgin Mary, gilded, nave, stone, sacred
+ok 7 candle light dark 30611 | candle, flame, wax, wick, candlelight, ribbed candle, pebble, stone, evergreen sprig, fir branch, bokeh, colorful light, festive, holiday, Christmas, New Year, decoration, still life, warm light, cozy, relaxation, dark background, glowing
+ok 8 candle flame dark 125071 | lantern, candle, flame, fire, burn, candlelight
+ok 9 night lake moon 28916 | moon, lake, tree, silhouette, reflection, moonlight, night, twilight, cloud, sky, water, landscape, nature, shoreline, bare tree, blue, calm, mist, evening, scenic, woodland, tranquility, moonlit landscape
+ok 10 moon clouds night 38900 | full moon, moon, lunar, lunar surface, crater, night, night sky, astronomy, celestial body, space, moonlight, cloud, cloud cover, shadow, passing cloud, close-up, observation, dark sky, natural satellite, movement
+ok 11 candle light dark 27145 | candle, tea-light, flame, candlelight, wick, wax, fire, glow, warm, darkness, bokeh, close-up, ambience, festive, holiday, Christmas, decoration, flicker, cozy, illumination
 AVISO: narração pelo edge-tts (não oficial). Cadastre AZURE_SPEECH_KEY antes de monetizar.
 trilha 96 Floating Light (Peaceful)
-ok painosso-20261209-noite (69.0s, fundo=fotos, voz=pt-BR-ThalitaMultilingualNeural)
-2 vídeo(s) gerado(s)
+[vost#0:0/rawvideo @ 0x58c280d8c3c0] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x58c280da70c0] Error muxing a packet
+[out#0/rawvideo @ 0x58c280da70c0] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x58c280da70c0] Terminating thread with return code -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x6054cfb34ac0] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x6054cfb34540] Error muxing a packet
+[out#0/rawvideo @ 0x6054cfb34540] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x6054cfb34540] Terminating thread with return code -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x580ba2fa0740] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x580ba2ebd180] Error muxing a packet
+[out#0/rawvideo @ 0x580ba2ebd180] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x580ba2ebd180] Terminating thread with return code -32 (Broken pipe)
+ok painosso-20261209-noite (69.0s, fundo=videos, voz=pt-BR-ThalitaMultilingualNeural)
+1 vídeo(s) gerado(s)
+[vost#0:0/rawvideo @ 0x6237f1536140] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x6237f15364c0] Error muxing a packet
+[out#0/rawvideo @ 0x6237f15364c0] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x6237f15364c0] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x6237f15364c0] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x6237f15364c0] Error closing file: Broken pipe
