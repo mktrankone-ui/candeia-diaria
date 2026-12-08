@@ -1,0 +1,51 @@
+{
+  "id": "bomdia-20261209",
+  "serie": "Quarta-feira",
+  "tema": "amanhecer",
+  "trilha_tema": "amanhecer",
+  "fundo": "fotos",
+  "voz": "masculina",
+  "formato": "bom_dia",
+  "estilo": "classico",
+  "layout": "centro",
+  "rodape": "Bom dia!",
+  "linhas": [
+    "Deus, hoje é quarta-feira, 9 de dezembro: faltam *16 dias* para o Natal.",
+    "Obrigado por esta manhã e por mais um dia de *vida*.",
+    "Eu bendigo o Teu nome e não quero esquecer nenhum dos Teus *benefícios*.",
+    "Neste Advento, prepara o meu coração para receber o Teu *Filho*.",
+    "Como São Juan Diego, lembrado hoje pela Igreja, quero caminhar com *simplicidade*.",
+    "Eu Te entrego o meu trabalho, os meus planos e as minhas *preocupações*.",
+    "Abençoa a minha casa e cada pessoa que eu *amo*.",
+    "Penso agora em alguém que eu quero *abraçar* neste Natal.",
+    "Guarda essa pessoa, Senhor, e que a Tua paz chegue até *ela*.",
+    "Nossa Senhora, cobre o nosso dia com o teu manto. Em nome de Jesus, *amém*."
+  ],
+  "referencia": {
+    "linha": 2,
+    "texto": "Salmo 103(102),2"
+  },
+  "cenas": [
+    "sunrise mountains",
+    "sunrise sky clouds",
+    "golden hour meadow",
+    "candle light",
+    "path forest light",
+    "road mountains sunrise",
+    "family walking field",
+    "family hug sunset",
+    "sun rays clouds",
+    "virgin mary statue",
+    "sunrise ocean"
+  ],
+  "cta": [
+    "Envie este bom dia para quem você quer *abraçar* no Natal",
+    "Faltam 16 dias: diga que essa pessoa importa"
+  ],
+  "cta_falado": "Envie este bom dia para quem você quer abraçar neste Natal.",
+  "cta_tipo": "enviar",
+  "legenda": "Bom dia, Deus 🙏 Quarta-feira, 9 de dezembro\n\nFaltam 16 dias para o Natal. Pense em alguém que você quer abraçar neste Natal e envie este bom dia para essa pessoa agora. Escreva AMÉM se rezou comigo.\n\n#bomdia #bomdiadeus #quartafeira #9dedezembro #advento #natal #oracao #candeiadiaria #catolico",
+  "slot": "bomdia",
+  "data": "2026-12-09",
+  "teste": "T4-bom-dia-contagem-natal"
+}

@@ -1,0 +1,52 @@
+{
+  "id": "painosso-20261209-noite",
+  "serie": "Reze comigo o Pai-Nosso, a Ave-Maria e o Glória",
+  "tema": "noite",
+  "trilha_tema": "noite",
+  "fundo": "fotos",
+  "voz": "feminina",
+  "formato": "tradicional",
+  "estilo": "poppins",
+  "layout": "baixo",
+  "linhas": [
+    "Quarta de Advento: reze comigo o Pai-Nosso, a Ave-Maria e o *Glória*.",
+    "Pai nosso, que estais nos céus, santificado seja o vosso *nome*;",
+    "venha a nós o vosso reino, seja feita a vossa vontade, assim na terra como no *céu*.",
+    "O pão nosso de cada dia nos dai *hoje*;",
+    "perdoai-nos as nossas ofensas, assim como nós perdoamos a quem nos tem *ofendido*;",
+    "e não nos deixeis cair em tentação, mas livrai-nos do *mal*. Amém.",
+    "Ave Maria, cheia de graça, o Senhor é *convosco*;",
+    "bendita sois vós entre as mulheres, e bendito é o fruto do vosso ventre, *Jesus*.",
+    "Santa Maria, Mãe de Deus, rogai por nós, pecadores, agora e na hora de nossa *morte*. Amém.",
+    "Glória ao Pai, ao Filho e ao Espírito *Santo*,",
+    "como era no princípio, agora e sempre. *Amém*."
+  ],
+  "referencia": {
+    "linha": 1,
+    "texto": "Pai-Nosso, Ave-Maria e Glória (orações tradicionais)"
+  },
+  "cenas": [
+    "candle light dark",
+    "night sky stars",
+    "starry sky mountains",
+    "wheat field sunset",
+    "sunbeam dark clouds",
+    "moonlight ocean",
+    "virgin mary",
+    "rosary hands",
+    "candle flame dark",
+    "cross hill sky",
+    "night lake moon",
+    "praying hands light"
+  ],
+  "cta": [
+    "Envie para quem te ensinou a *rezar*",
+    "Diga que hoje você rezou por ela"
+  ],
+  "cta_falado": "Envie esta oração para quem te ensinou a rezar, e diga que hoje você rezou por essa pessoa.",
+  "cta_tipo": "enviar",
+  "legenda": "Reze comigo o Pai-Nosso, a Ave-Maria e o Glória 🕯️ Quarta-feira do Advento\n\nAs primeiras orações que a gente aprende, rezadas inteiras antes de dormir. Envie para quem te ensinou a rezar (mãe, avó, madrinha…) e escreva AMÉM se rezou comigo.\n\n#painosso #avemaria #oracaodanoite #advento #oração #fé #catolico #igrejacatolica #candeiadiaria",
+  "slot": "noite",
+  "data": "2026-12-09",
+  "teste": "T3-noite-tradicional-inteira"
+}
