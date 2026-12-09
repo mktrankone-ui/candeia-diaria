@@ -20,15 +20,18 @@
     "Leva a essa pessoa o meu carinho e a Tua *paz*, Senhor.",
     "Santo Anjo do Senhor, guarda os meus passos. Em nome de Jesus, *amém*."
   ],
-  "referencia": {"linha": 2, "texto": "Isaías 9,1"},
+  "referencia": {
+    "linha": 2,
+    "texto": "Isaías 9,1"
+  },
   "cenas": [
     "sunrise field",
     "morning mist lake",
     "sun rays clouds",
-    "candle light",
-    "road mountains sunrise",
-    "family walking field",
-    "woman thinking window",
+    "church candles",
+    "person walking road sunrise",
+    "family hug sunset",
+    "woman walking field sunset",
     "hands holding sunset",
     "sunbeam forest",
     "sunrise ocean"
