@@ -1632,5 +1632,43 @@
   "horario_publicacao": "2026-12-09T20:30:00-03:00",
   "metricool_id": 459294239,
   "teste": "T3-noite-tradicional-inteira"
+ },
+ {
+  "id": "bomdia-20261210",
+  "data": "2026-12-10",
+  "slot": "bomdia",
+  "serie": "Quinta-feira",
+  "formato": "bom_dia",
+  "tema": "amanhecer",
+  "referencia": "Isaías 9,1",
+  "fundo": "videos",
+  "estilo": "classico",
+  "layout": "baixo",
+  "trilha": "New Dawn (Inspiring)",
+  "voz": "feminina",
+  "cta_tipo": "enviar",
+  "duracao": 49.6,
+  "horario_publicacao": "2026-12-10 06:30",
+  "metricool_id": 460830494,
+  "teste": "T4-bom-dia-contagem-natal"
+ },
+ {
+  "id": "loreto-20261210-noite",
+  "data": "2026-12-10",
+  "slot": "noite",
+  "serie": "Histórias da fé: Loreto",
+  "formato": "historia",
+  "tema": "nossa_senhora",
+  "referencia": "João 1,14",
+  "fundo": "videos",
+  "estilo": "montserrat",
+  "layout": "baixo",
+  "trilha": "Inner Calm (Peaceful)",
+  "voz": "masculina",
+  "cta_tipo": "enviar",
+  "duracao": 48.2,
+  "horario_publicacao": "2026-12-10 20:30",
+  "metricool_id": 460840486,
+  "historia": "Nossa Senhora de Loreto (Santa Casa)"
  }
 ]
