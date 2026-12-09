@@ -1,0 +1,46 @@
+{
+  "id": "bomdia-20261210",
+  "serie": "Quinta-feira",
+  "tema": "amanhecer",
+  "trilha_tema": "amanhecer",
+  "fundo": "videos",
+  "voz": "feminina",
+  "formato": "bom_dia",
+  "estilo": "classico",
+  "layout": "baixo",
+  "rodape": "Bom dia!",
+  "linhas": [
+    "Deus, hoje é quinta-feira, 10 de dezembro: faltam *15 dias* para o Natal.",
+    "Obrigada por me acordar e por me dar mais esta *manhã*.",
+    "O povo que andava nas trevas viu uma grande *luz*.",
+    "Acende essa luz em mim e em cada canto da minha *casa*.",
+    "Coloco nas Tuas mãos o meu serviço e cada compromisso de *hoje*.",
+    "Cuida da minha família, dos que estão perto e dos que estão *longe*.",
+    "Penso agora em alguém de quem eu sinto muita *saudade*.",
+    "Leva a essa pessoa o meu carinho e a Tua *paz*, Senhor.",
+    "Santo Anjo do Senhor, guarda os meus passos. Em nome de Jesus, *amém*."
+  ],
+  "referencia": {"linha": 2, "texto": "Isaías 9,1"},
+  "cenas": [
+    "sunrise field",
+    "morning mist lake",
+    "sun rays clouds",
+    "candle light",
+    "road mountains sunrise",
+    "family walking field",
+    "woman thinking window",
+    "hands holding sunset",
+    "sunbeam forest",
+    "sunrise ocean"
+  ],
+  "cta": [
+    "Envie este bom dia para quem está *longe*",
+    "Faltam 15 dias: mostre que você lembrou"
+  ],
+  "cta_falado": "Envie este bom dia para alguém de quem você sente saudade.",
+  "cta_tipo": "enviar",
+  "legenda": "Bom dia, Deus 🙏 Quinta-feira, 10 de dezembro\n\nFaltam 15 dias para o Natal. Pense em alguém de quem você sente saudade e envie este bom dia para essa pessoa agora: ela vai saber que você lembrou dela. Escreva AMÉM se rezou comigo.\n\n#bomdia #bomdiadeus #quintafeira #10dedezembro #advento #natal #oracao #candeiadiaria #catolico",
+  "slot": "bomdia",
+  "data": "2026-12-10",
+  "teste": "T4-bom-dia-contagem-natal"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "loreto-20261210-noite",
+  "serie": "Histórias da fé: Loreto",
+  "tema": "nossa_senhora",
+  "trilha_tema": "paz",
+  "fundo": "fotos",
+  "voz": "masculina",
+  "formato": "historia",
+  "estilo": "montserrat",
+  "layout": "baixo",
+  "linhas": [
+    "Como a casa de Maria, em Nazaré, foi parar na *Itália*?",
+    "Hoje a Igreja lembra Nossa Senhora de Loreto e a sua casinha de três *paredes*.",
+    "Conta a tradição que ali o anjo Gabriel anunciou a Maria que ela seria mãe de *Jesus*.",
+    "Em 1291, com a saída dos cruzados da Terra Santa, a casa corria *perigo*.",
+    "Uma crônica antiga conta que *anjos* a levaram para a Croácia e depois para a Itália.",
+    "Muitos estudiosos acham que esses anjos eram uma família chamada *Angeli*.",
+    "E estudos mostram que as pedras foram trabalhadas como na Galileia do tempo de *Jesus*.",
+    "Numa casa simples assim, Deus quis morar entre *nós*.",
+    "Nossa Senhora de Loreto, rogai por nós. *Amém*."
+  ],
+  "referencia": {"linha": 7, "texto": "João 1,14"},
+  "fontes": [
+    "https://www.vaticannews.va/pt/santo-do-dia/12/10/nossa-senhora-de-loreto.html",
+    "https://www.usccb.org/es/prayer-and-worship/liturgical-year-and-calendar/our-lady-of-loreto",
+    "https://opusdei.org/pt-br/article/celebracao-de-nossa-sra-de-loreto-e-introduzida-no-calendario-romano/"
+  ],
+  "cenas": [
+    "virgin mary statue",
+    "church candles",
+    "light through window",
+    "desert dunes",
+    "sun rays clouds",
+    "ocean waves sunset",
+    "chapel mountains",
+    "candle light",
+    "our lady statue",
+    "rosary hands"
+  ],
+  "cta": [
+    "Envie para quem ama Nossa *Senhora*",
+    "Histórias da fé na Candeia"
+  ],
+  "cta_falado": "Envie esta história para alguém que ama Nossa Senhora.",
+  "cta_tipo": "enviar",
+  "legenda": "Nossa Senhora de Loreto 🕯️ 10 de dezembro\n\nA casinha de Nazaré onde, conta a tradição, Maria recebeu o anúncio do anjo hoje está em Loreto, na Itália. Envie para alguém que ama Nossa Senhora e escreva AMÉM. Você já tinha ouvido essa história?\n\n#nossasenhoradeloreto #loreto #nossasenhora #historiasdafe #advento #catolico #igrejacatolica #fé #candeiadiaria",
+  "slot": "noite",
+  "data": "2026-12-10"
+}
