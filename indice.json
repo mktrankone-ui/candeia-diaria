@@ -1510,5 +1510,41 @@
   "cta_tipo": "enviar",
   "formato": "historia",
   "motor_voz": "edge"
+ },
+ "bomdia-20261211": {
+  "arquivo": "bomdia-20261211.mp4",
+  "url": "https://raw.githubusercontent.com/mktrankone-ui/candeia-diaria/videos/bomdia-20261211.mp4",
+  "serie": "Sexta-feira",
+  "legenda": "Bom dia, Deus 🙏 Sexta-feira, 11 de dezembro\n\nFaltam 14 dias para o Natal. Pense em alguém que vai passar estas festas sozinho e envie este bom dia para essa pessoa agora: ela vai saber que não foi esquecida. Escreva AMÉM se rezou comigo.\n\n#bomdia #bomdiadeus #sextafeira #11dedezembro #advento #natal #oracao #candeiadiaria #catolico",
+  "duracao": 50.2,
+  "fundo": "fotos",
+  "trilha": {
+   "id": 117,
+   "titulo": "New Dawn (Uplifting)",
+   "url": "https://media.snipsound.com/audio/rf_cin02b_new_dawn_uplifting.mp3"
+  },
+  "voz": "pt-BR-AntonioNeural",
+  "tipo_voz": "masculina",
+  "cta_tipo": "enviar",
+  "formato": "bom_dia",
+  "motor_voz": "edge"
+ },
+ "contricao-20261211-noite": {
+  "arquivo": "contricao-20261211-noite.mp4",
+  "url": "https://raw.githubusercontent.com/mktrankone-ui/candeia-diaria/videos/contricao-20261211-noite.mp4",
+  "serie": "Reze comigo o Ato de Contrição",
+  "legenda": "Reze comigo o Ato de Contrição 🕯️ Sexta-feira do Advento\n\nA oração de quem pede perdão a Deus e quer recomeçar, rezada inteira antes de dormir. É um bom jeito de preparar o coração para a confissão de Natal. Envie para alguém que quer voltar para Deus e escreva AMÉM se rezou comigo.\n\n#atodecontricao #confissao #oracaodanoite #advento #oração #fé #catolico #igrejacatolica #candeiadiaria",
+  "duracao": 54.1,
+  "fundo": "videos",
+  "trilha": {
+   "id": 97,
+   "titulo": "Weightless (Peaceful)",
+   "url": "https://media.snipsound.com/audio/rf_amb01a_2_weightless_peaceful.mp3"
+  },
+  "voz": "pt-BR-ThalitaMultilingualNeural",
+  "tipo_voz": "feminina",
+  "cta_tipo": "enviar",
+  "formato": "tradicional",
+  "motor_voz": "edge"
  }
 }

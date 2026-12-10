@@ -1,38 +1,42 @@
-== loreto-20261210-noite
-ok 0 cathedral interior 84530 | chapel, church, cathedral, gothic, stained-glass, window, interior, architecture, medieval, vault, rib-vault, altar, sanctuary, Christianity, Christian, sacred, worship, sunlight, colorful, ornate, slow-zoom
-ok 1 cathedral interior 29398 | Tbilisi, Georgia, cathedral, church, Orthodox, Christianity, candle, prayer, icon, worship, religious, interior, architecture, column, chandelier, visitor, pilgrimage, travel, walking, marble, flame, camera-pan
-ok 3 desert dunes sunset 128663 | desert, sand, dunes, nature
-ok 4 sun rays clouds 36690 | cloud, sky, sunlight, sunbeam, ray, cloudscape, storm cloud, dark, dramatic, atmosphere, weather, nature, backlight, golden light, overcast, cinematic, landscape, daylight, moving cloud, sun rays, sun
-ok 5 ocean waves sunset 248308 | ocean, sea, coastal, seashore, sunset, waves, blue, clouds
-ok 6 candle light dark 43492 | candle, flame, wax, burning, close-up, black background, warm light, orange, red, glow, candlelight, fire, flicker, illumination, calm, relaxation, meditation, ambience, still life, darkness
+== bomdia-20261211
+ok 2 path forest light 6676494 | path, forest, woods, trail, trees, nature
+ok 4 wheat field sunset 10378042 | wheat, grain, field, agriculture, summer, ripe, crop, harvest, landscape, biomass, golden, maturity, livelihood, husk, growth, agricultural product, mature grain, ecosystem, nature, general
 AVISO: narração pelo edge-tts (não oficial). Cadastre AZURE_SPEECH_KEY antes de monetizar.
-trilha 457 Inner Calm (Peaceful)
-[vost#0:0/rawvideo @ 0x56385d2acbc0] Error submitting a packet to the muxer: Broken pipe
+trilha 117 New Dawn (Uplifting)
+ok bomdia-20261211 (50.2s, fundo=fotos, voz=pt-BR-AntonioNeural)
+== contricao-20261211-noite
+ok 0 candle flame dark 95631 | tea light, candle, flame, burning, candlelight, wax, glass holder, red, orange, yellow, warmth, coziness, decoration, illumination, flicker, close-up, dark background, still life, ambient light, candle flame, multicolored, calm
+ok 1 crucifix church 7335 | cross, crucifix, Jesus Christ, Orthodox Christianity, church, candle, flame, prayer, worship, religion, Christianity, faith, spirituality, altar, icon, church interior, devotion, sacred, bokeh, shallow focus
+ok 2 candle light dark 103787 | candle, candlelight, flame, tealight, pillar-candle, antique-book, fire, warm-light, darkness, illumination, flicker, close-up, low-light, still-life, reflection, wax, wick, orange, focus-pull, fade-out
+ok 3 candle light dark 141825 | candle, flame, wick, red candle, burning, candlelight, fire, light, glow, flicker, dark background, black, close-up, copy space, minimalism, warmth, vigil, remembrance, advent, Christmas
+ok 4 candle light dark 135958 | candle, flame, fire, candlelight, wax, wick, pillar-candle, votive-candle, decorative-candle, burning, glow, light, darkness, black-background, still-life, ambience, relaxation, cozy, warm-light, home-decor
+ok 5 moonlight ocean 160944 | full moon, moon, sea, ocean, night, moonlight, reflection, water, horizon, seascape, calm, serene, nature, landscape, golden, moonrise, evening, tranquil, meditation, glow
+ok 6 path forest light 136785 | forest, forest path, tree stump, sunlight, sunbeam, forest floor, leaf litter, foliage, shadow, woodland, nature, outdoors, tranquility, backlight, green, sunray, light, tree, dappled light, forest atmosphere
+ok 7 sunbeam forest 141866 | forest, deciduous forest, tree, sunlight, sunbeam, fog, mist, autumn, bare tree, leaf litter, woodland, forest walk, hiking, point of view, camera movement, nature, landscape, morning, backlighting, blue sky
+ok 8 moon clouds night 32585 | full moon, moon, night sky, cloud, moving cloud, lunar surface, crater, astronomy, celestial body, space, universe, moonlight, night, darkness, blue, silver, lunar, nature, cloud cover, moon glow, serene mood
+AVISO: narração pelo edge-tts (não oficial). Cadastre AZURE_SPEECH_KEY antes de monetizar.
+trilha 97 Weightless (Peaceful)
+[vost#0:0/rawvideo @ 0x583615314b40] Error submitting a packet to the muxer: Broken pipe
     Last message repeated 1 times
-[out#0/rawvideo @ 0x56385d2ac840] Error muxing a packet
-[out#0/rawvideo @ 0x56385d2ac840] Task finished with error code: -32 (Broken pipe)
-[out#0/rawvideo @ 0x56385d2ac840] Terminating thread with return code -32 (Broken pipe)
-[vost#0:0/rawvideo @ 0x5581f4c4a5c0] Error submitting a packet to the muxer: Broken pipe
+[out#0/rawvideo @ 0x5836152eed00] Error muxing a packet
+[out#0/rawvideo @ 0x5836152eed00] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x5836152eed00] Terminating thread with return code -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x58443b1cf280] Error submitting a packet to the muxer: Broken pipe
     Last message repeated 1 times
-[out#0/rawvideo @ 0x5581f4bd4000] Error muxing a packet
-[out#0/rawvideo @ 0x5581f4bd4000] Task finished with error code: -32 (Broken pipe)
-[out#0/rawvideo @ 0x5581f4bd4000] Terminating thread with return code -32 (Broken pipe)
-[vost#0:0/rawvideo @ 0x5d57a7b39e00] Error submitting a packet to the muxer: Broken pipe
+[out#0/rawvideo @ 0x58443b1cef00] Error muxing a packet
+[out#0/rawvideo @ 0x58443b1cef00] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x58443b1cef00] Terminating thread with return code -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x5bd0115c9240] Error submitting a packet to the muxer: Broken pipe
     Last message repeated 1 times
-[out#0/rawvideo @ 0x5d57a7b2d640] Error muxing a packet
-[out#0/rawvideo @ 0x5d57a7b2d640] Task finished with error code: -32 (Broken pipe)
-[out#0/rawvideo @ 0x5d57a7b2d640] Terminating thread with return code -32 (Broken pipe)
-[vost#0:0/rawvideo @ 0x62dc138c1b40] Error submitting a packet to the muxer: Broken pipe
+[out#0/rawvideo @ 0x5bd0115c8ec0] Error muxing a packet
+[out#0/rawvideo @ 0x5bd0115c8ec0] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x5bd0115c8ec0] Terminating thread with return code -32 (Broken pipe)
+ok contricao-20261211-noite (54.1s, fundo=videos, voz=pt-BR-ThalitaMultilingualNeural)
+2 vídeo(s) gerado(s)
+[vost#0:0/rawvideo @ 0x65265b448e80] Error submitting a packet to the muxer: Broken pipe
     Last message repeated 1 times
-[out#0/rawvideo @ 0x62dc138dc3c0] Error muxing a packet
-[out#0/rawvideo @ 0x62dc138dc3c0] Task finished with error code: -32 (Broken pipe)
-[out#0/rawvideo @ 0x62dc138dc3c0] Terminating thread with return code -32 (Broken pipe)
-ok loreto-20261210-noite (48.2s, fundo=videos, voz=pt-BR-AntonioNeural)
-1 vídeo(s) gerado(s)
-[vost#0:0/rawvideo @ 0x5d07574913c0] Error submitting a packet to the muxer: Broken pipe
-    Last message repeated 1 times
-[out#0/rawvideo @ 0x5d0757492780] Error muxing a packet
-[out#0/rawvideo @ 0x5d0757492780] Task finished with error code: -32 (Broken pipe)
-[out#0/rawvideo @ 0x5d0757492780] Terminating thread with return code -32 (Broken pipe)
-[out#0/rawvideo @ 0x5d0757492780] Error writing trailer: Broken pipe
-[out#0/rawvideo @ 0x5d0757492780] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x65265b3dbe40] Error muxing a packet
+[out#0/rawvideo @ 0x65265b3dbe40] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x65265b3dbe40] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x65265b3dbe40] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x65265b3dbe40] Error closing file: Broken pipe
