@@ -1670,5 +1670,43 @@
   "horario_publicacao": "2026-12-10 20:30",
   "metricool_id": 460840486,
   "historia": "Nossa Senhora de Loreto (Santa Casa)"
+ },
+ {
+  "id": "bomdia-20261211",
+  "data": "2026-12-11",
+  "slot": "bomdia",
+  "serie": "Sexta-feira",
+  "formato": "bom_dia",
+  "tema": "amanhecer",
+  "referencia": "Isaías 48,17",
+  "fundo": "fotos",
+  "estilo": "classico",
+  "layout": "centro",
+  "trilha": "New Dawn (Uplifting)",
+  "voz": "masculina",
+  "cta_tipo": "enviar",
+  "duracao": 50.2,
+  "horario_publicacao": "2026-12-11 06:30",
+  "metricool_id": 462382510,
+  "teste": "T4-bom-dia-contagem-natal"
+ },
+ {
+  "id": "contricao-20261211-noite",
+  "data": "2026-12-11",
+  "slot": "noite",
+  "serie": "Reze comigo o Ato de Contrição",
+  "formato": "tradicional",
+  "tema": "noite",
+  "referencia": "Ato de Contrição (oração tradicional)",
+  "fundo": "videos",
+  "estilo": "poppins",
+  "layout": "centro",
+  "trilha": "Weightless (Peaceful)",
+  "voz": "feminina",
+  "cta_tipo": "enviar",
+  "duracao": 54.1,
+  "horario_publicacao": "2026-12-11 20:30",
+  "metricool_id": 462382546,
+  "teste": "T3-noite-tradicional-inteira"
  }
 ]
