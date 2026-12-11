@@ -1546,5 +1546,113 @@
   "cta_tipo": "enviar",
   "formato": "tradicional",
   "motor_voz": "edge"
+ },
+ "advento3-20261213-noite": {
+  "arquivo": "advento3-20261213-noite.mp4",
+  "url": "https://raw.githubusercontent.com/mktrankone-ui/candeia-diaria/videos/advento3-20261213-noite.mp4",
+  "serie": "Acenda a vela comigo",
+  "legenda": "Acenda a vela comigo 🕯️ 3º Domingo do Advento, o domingo da alegria\n\nHoje se acende a vela rosa da coroa do Advento. Já são três: falta pouco para o Natal. Envie para alguém que está precisando de alegria neste fim de ano e escreva AMÉM se acendeu comigo.\n\n#advento #coroadoadvento #gaudete #oracaodanoite #natal #oração #catolico #igrejacatolica #candeiadiaria",
+  "duracao": 47.5,
+  "fundo": "videos",
+  "trilha": {
+   "id": 465,
+   "titulo": "Drifting Off (Calm)",
+   "url": "https://media.snipsound.com/audio/rf_med02b_drifting_off_calm.mp3"
+  },
+  "voz": "pt-BR-ThalitaMultilingualNeural",
+  "tipo_voz": "feminina",
+  "cta_tipo": "enviar",
+  "formato": "oracao",
+  "motor_voz": "edge"
+ },
+ "bomdia-20261212": {
+  "arquivo": "bomdia-20261212.mp4",
+  "url": "https://raw.githubusercontent.com/mktrankone-ui/candeia-diaria/videos/bomdia-20261212.mp4",
+  "serie": "Sábado",
+  "legenda": "Bom dia, Deus 🙏 Sábado, 12 de dezembro, dia de Nossa Senhora de Guadalupe\n\nConta a tradição que ela disse a Juan Diego: \"Não estou eu aqui, que sou tua mãe?\". Envie este bom dia para a sua mãe (ou para quem cuidou de você como mãe) e escreva nos comentários: Mãe de Guadalupe, rogai por nós.\n\n#bomdia #bomdiadeus #sabado #12dedezembro #nossasenhoradeguadalupe #nossasenhora #oracao #candeiadiaria #catolico",
+  "duracao": 50.3,
+  "fundo": "videos",
+  "trilha": {
+   "id": 117,
+   "titulo": "New Dawn (Uplifting)",
+   "url": "https://media.snipsound.com/audio/rf_cin02b_new_dawn_uplifting.mp3"
+  },
+  "voz": "pt-BR-ThalitaMultilingualNeural",
+  "tipo_voz": "feminina",
+  "cta_tipo": "enviar",
+  "formato": "bom_dia",
+  "motor_voz": "edge"
+ },
+ "bomdia-20261213": {
+  "arquivo": "bomdia-20261213.mp4",
+  "url": "https://raw.githubusercontent.com/mktrankone-ui/candeia-diaria/videos/bomdia-20261213.mp4",
+  "serie": "Domingo",
+  "legenda": "Bom dia, Deus 🙏 Domingo, 13 de dezembro, dia de Santa Luzia\n\nHoje é também o terceiro domingo do Advento, o domingo da alegria. Envie este bom dia para alguém que está cuidando da vista (pai, mãe, avó…) e escreva nos comentários: Santa Luzia, rogai por nós.\n\n#bomdia #bomdiadeus #domingo #13dedezembro #santaluzia #advento #oracao #candeiadiaria #catolico",
+  "duracao": 50.6,
+  "fundo": "fotos",
+  "trilha": {
+   "id": 116,
+   "titulo": "Horizon Line (Uplifting)",
+   "url": "https://media.snipsound.com/audio/rf_cin02b_2_horizon_line_uplifting.mp3"
+  },
+  "voz": "pt-BR-AntonioNeural",
+  "tipo_voz": "masculina",
+  "cta_tipo": "enviar",
+  "formato": "bom_dia",
+  "motor_voz": "edge"
+ },
+ "bomdia-20261214": {
+  "arquivo": "bomdia-20261214.mp4",
+  "url": "https://raw.githubusercontent.com/mktrankone-ui/candeia-diaria/videos/bomdia-20261214.mp4",
+  "serie": "Segunda-feira",
+  "legenda": "Bom dia, Deus 🙏 Segunda-feira, 14 de dezembro, dia de São João da Cruz\n\nO santo da \"noite escura\" lembra que nenhuma escuridão é escura para Deus. Envie este bom dia para alguém que está passando por uma fase difícil e diga que você rezou por essa pessoa. Escreva AMÉM se rezou comigo.\n\n#bomdia #bomdiadeus #segundafeira #14dedezembro #saojoaodacruz #advento #oracao #candeiadiaria #catolico",
+  "duracao": 54.9,
+  "fundo": "videos",
+  "trilha": {
+   "id": 115,
+   "titulo": "New Dawn (Hopeful)",
+   "url": "https://media.snipsound.com/audio/rf_cin02a_new_dawn_hopeful.mp3"
+  },
+  "voz": "pt-BR-ThalitaMultilingualNeural",
+  "tipo_voz": "feminina",
+  "cta_tipo": "enviar",
+  "formato": "bom_dia",
+  "motor_voz": "edge"
+ },
+ "saofrancisco-20261212-noite": {
+  "arquivo": "saofrancisco-20261212-noite.mp4",
+  "url": "https://raw.githubusercontent.com/mktrankone-ui/candeia-diaria/videos/saofrancisco-20261212-noite.mp4",
+  "serie": "Reze comigo a Oração de São Francisco",
+  "legenda": "Reze comigo a Oração de São Francisco 🕊️ Sábado do Advento\n\n\"Senhor, fazei de mim um instrumento de vossa paz.\" Rezada inteira antes de dormir. Tem alguém com quem você quer fazer as pazes antes do Natal? Envie esta oração para essa pessoa e escreva AMÉM se rezou comigo.\n\n#oracaodesaofrancisco #paz #perdao #oracaodanoite #advento #oração #catolico #igrejacatolica #candeiadiaria",
+  "duracao": 62.7,
+  "fundo": "fotos",
+  "trilha": {
+   "id": 96,
+   "titulo": "Floating Light (Peaceful)",
+   "url": "https://media.snipsound.com/audio/rf_amb01a_floating_light_peaceful.mp3"
+  },
+  "voz": "pt-BR-AntonioNeural",
+  "tipo_voz": "masculina",
+  "cta_tipo": "enviar",
+  "formato": "tradicional",
+  "motor_voz": "edge"
+ },
+ "terco-20261214-noite": {
+  "arquivo": "terco-20261214-noite.mp4",
+  "url": "https://raw.githubusercontent.com/mktrankone-ui/candeia-diaria/videos/terco-20261214-noite.mp4",
+  "serie": "Terço de segunda — Mistérios Gozosos",
+  "legenda": "Terço de segunda 📿 Mistérios Gozosos no Advento\n\nA Anunciação, a Visitação, o Nascimento, a Apresentação e Jesus encontrado no Templo: os mistérios da alegria, para preparar o coração para o Natal. Envie para alguém da sua família que reza o terço com você e escreva AMÉM se rezou comigo.\n\n#terço #santoterco #misteriosgozosos #advento #nossasenhora #oração #catolico #igrejacatolica #candeiadiaria",
+  "duracao": 74.1,
+  "fundo": "fotos",
+  "trilha": {
+   "id": 96,
+   "titulo": "Floating Light (Peaceful)",
+   "url": "https://media.snipsound.com/audio/rf_amb01a_floating_light_peaceful.mp3"
+  },
+  "voz": "pt-BR-AntonioNeural",
+  "tipo_voz": "masculina",
+  "cta_tipo": "enviar",
+  "formato": "terco",
+  "motor_voz": "edge"
  }
 }
