@@ -3,7 +3,7 @@
   "serie": "Terço de segunda — Mistérios Gozosos",
   "tema": "terco",
   "trilha_tema": "noite",
-  "fundo": "fotos",
+  "fundo": "videos",
   "voz": "masculina",
   "formato": "terco",
   "estilo": "montserrat",
@@ -24,7 +24,10 @@
     "Mãe do Advento, prepara a minha casa para o *Natal*.",
     "Por Cristo, nosso Senhor, *amém*."
   ],
-  "referencia": {"linha": 11, "texto": "Lucas 2,19"},
+  "referencia": {
+    "linha": 11,
+    "texto": "Lucas 2,19"
+  },
   "cenas": [
     "rosary hands",
     "virgin mary statue",
@@ -42,7 +45,10 @@
     "night sky stars",
     "rosary"
   ],
-  "cta": ["Envie para quem reza o terço com *você*", "Amanhã tem mais"],
+  "cta": [
+    "Envie para quem reza o terço com *você*",
+    "Amanhã tem mais"
+  ],
   "cta_falado": "Envie este terço para alguém da sua família que reza com você.",
   "cta_tipo": "enviar",
   "legenda": "Terço de segunda 📿 Mistérios Gozosos no Advento\n\nA Anunciação, a Visitação, o Nascimento, a Apresentação e Jesus encontrado no Templo: os mistérios da alegria, para preparar o coração para o Natal. Envie para alguém da sua família que reza o terço com você e escreva AMÉM se rezou comigo.\n\n#terço #santoterco #misteriosgozosos #advento #nossasenhora #oração #catolico #igrejacatolica #candeiadiaria",

@@ -3,13 +3,13 @@
   "serie": "Reze comigo a Oração de São Francisco",
   "tema": "paz",
   "trilha_tema": "paz",
-  "fundo": "fotos",
+  "fundo": "videos",
   "voz": "masculina",
   "formato": "tradicional",
   "estilo": "montserrat",
   "layout": "centro",
   "linhas": [
-    "Sábado de Advento: reze comigo a oração de quem quer levar a *paz*.",
+    "Reze comigo a oração da *paz*.",
     "Senhor, fazei de mim um instrumento de vossa *paz*.",
     "Onde houver ódio, que eu leve o amor; onde houver ofensa, que eu leve o *perdão*;",
     "onde houver discórdia, que eu leve a união; onde houver dúvida, que eu leve a *fé*;",
@@ -20,22 +20,28 @@
     "Pois é dando que se recebe, é perdoando que se é *perdoado*,",
     "e é morrendo que se vive para a vida *eterna*. Amém."
   ],
-  "referencia": {"linha": 1, "texto": "Oração de São Francisco (oração tradicional)"},
+  "referencia": {
+    "linha": 1,
+    "texto": "Oração de São Francisco (oração tradicional)"
+  },
   "cenas": [
     "candle light dark",
-    "calm lake",
-    "couple hug sunset",
+    "lake mountains reflection",
+    "sun rays clouds",
     "family walking field",
     "praying hands light",
     "sunbeam dark clouds",
-    "hands holding",
+    "river stream forest",
     "friends hug",
     "wheat field sunset",
     "cross sunset",
     "starry sky mountains"
   ],
-  "cta": ["Envie para quem você quer fazer as *pazes*", "antes do Natal"],
-  "cta_falado": "Envie esta oração para alguém com quem você quer fazer as pazes antes do Natal.",
+  "cta": [
+    "Envie para quem você quer fazer as *pazes*",
+    "antes do Natal"
+  ],
+  "cta_falado": "Envie para alguém com quem você quer fazer as pazes.",
   "cta_tipo": "enviar",
   "legenda": "Reze comigo a Oração de São Francisco 🕊️ Sábado do Advento\n\n\"Senhor, fazei de mim um instrumento de vossa paz.\" Rezada inteira antes de dormir. Tem alguém com quem você quer fazer as pazes antes do Natal? Envie esta oração para essa pessoa e escreva AMÉM se rezou comigo.\n\n#oracaodesaofrancisco #paz #perdao #oracaodanoite #advento #oração #catolico #igrejacatolica #candeiadiaria",
   "slot": "noite",

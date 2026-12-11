@@ -3,7 +3,7 @@
   "serie": "Domingo",
   "tema": "amanhecer",
   "trilha_tema": "esperanca",
-  "fundo": "fotos",
+  "fundo": "videos",
   "voz": "masculina",
   "formato": "bom_dia",
   "estilo": "classico",
@@ -20,11 +20,14 @@
     "Santa Luzia, mártir de Cristo, rogai por *nós*.",
     "Em nome de Jesus, eu começo este domingo. *Amém*."
   ],
-  "referencia": {"linha": 2, "texto": "Mateus 6,22"},
+  "referencia": {
+    "linha": 2,
+    "texto": "Mateus 6,22"
+  },
   "cenas": [
     "sunrise mountains",
     "sun rays forest",
-    "candle light",
+    "sunbeam forest",
     "family walking field",
     "light through window",
     "church interior light",
@@ -33,7 +36,10 @@
     "sunrise cross",
     "sunrise ocean"
   ],
-  "cta": ["Envie para quem está cuidando dos *olhos*", "Escreva: Santa Luzia, rogai por nós"],
+  "cta": [
+    "Envie para quem está cuidando dos *olhos*",
+    "Escreva: Santa Luzia, rogai por nós"
+  ],
   "cta_falado": "Envie este bom dia para alguém que está cuidando da vista, e peça a Santa Luzia por essa pessoa.",
   "cta_tipo": "enviar",
   "legenda": "Bom dia, Deus 🙏 Domingo, 13 de dezembro, dia de Santa Luzia\n\nHoje é também o terceiro domingo do Advento, o domingo da alegria. Envie este bom dia para alguém que está cuidando da vista (pai, mãe, avó…) e escreva nos comentários: Santa Luzia, rogai por nós.\n\n#bomdia #bomdiadeus #domingo #13dedezembro #santaluzia #advento #oracao #candeiadiaria #catolico",
