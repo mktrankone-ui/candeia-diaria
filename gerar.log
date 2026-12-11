@@ -1,112 +1,102 @@
-== advento3-20261213-noite
-ok 0 candle flame dark 4615 | candle, flame, moon, night, darkness, evening, candlelight, wax, wick, candle-holder, glow, flicker, sky, cloud, silhouette, tree, forest, outdoor, blue, serenity
-ok 1 milky way 212913 | Milky Way, star, starry sky, signpost, direction, meteor, night sky, galaxy, astronomy, stargazing, long exposure, silhouette, landscape, hill, rural, celestial, cosmos, space, nightscape, travel
-ok 2 candle light dark 59518 | candle, flame, tealight, reflection, darkness, black background, row, flicker, glow, wax, wick, fire, remembrance, memorial, vigil, prayer, meditation, calm, minimalism, warm light, reflective surface
-ok 3 milky way 201015 | Milky Way, star, night sky, timelapse, lake, reflection, conifer, forest, silhouette, twilight, dusk, landscape, nature, mountain, astronomy, astrophotography, water, purple, orange, horizon
-ok 4 moonlight ocean 132804 | night, moon, moonlight, sea, ocean, water, reflection, horizon, coastal-city, city-light, mountain, silhouette, cloud, sky, landscape, long-exposure, nightscape, tranquil, blue, shoreline, evening, nature
-ok 5 candle light 30487 | Advent wreath, candle, candlelight, lighting, flame, Christmas, Merry Christmas, Advent, evergreen, fir branch, ornament, ribbon, silver tray, tablecloth, hand, candle lighter, Christmas decoration, festive, warm light, close-up
-ok 6 milky way 169951 | star, night sky, Milky Way, mountain, mountain range, silhouette, cloud, dusk, nightscape, timelapse, Japan, Hotaka, Chubu Sangaku National Park, alpine landscape, snow-covered, space, galaxy, astronomy, dark sky, nature, night photography
-ok 7 candle light dark 106037 | antique book, antique map, candle, flame, compass, globe, eyeglasses, pentagram, occult, esoteric, mystical, divination, astrology, alchemy, still life, vintage, candlelight, dark, warm light, tabletop
-ok 8 moonlight ocean 160632 | sea, ocean, boat, wave, coast, night, moon, moonlight, cloud, reflection, shoreline, rock, seascape, horizon, water, silver, nightscape, tranquil, distant, sparkle
+== bomdia-20261213
+ok 0 golden hour meadow 154300 | Highland cattle, calf, cow, cattle, livestock, pasture, meadow, grass, field, countryside, farm, animal, mammal, shaggy, brown, golden hour, sunlight, summer, standing, nature
+ok 1 sun rays forest 340939 | forest, woodland, trees, green forest, spring forest, forest atmosphere, nature, natural background, sunlight, sun rays, leaves, oak leaves, wild plants, woodland plants, tranquil, peaceful, serene, lush greenery, summer forest, outdoors, scenic nature, fresh green
+ok 2 sunbeam forest 93611 | sunrise, cloud, mountain, forest, silhouette, horizon, sky, nature, landscape, aerial, sunlight, orange, blue, cloudscape, fog, mist, highland, serene, morning, sunbeam
+ok 3 family walking field 40352 | fountain, water, park, family, woman, child, play, splash, sunlight, backlight, silhouette, outdoor, recreation, leisure, greenery, evening, public-space, fountain-jet, walking, joy
+ok 4 sun rays forest 327312 | winter, snow, forest, sunlight, sun glare, trees, nature, cold season, snow-covered branches, rays of light, woodland, peaceful, calm down, outdoors, natural beauty, frost, seasonal, landscape, environment, background
+ok 5 church interior light 113222 | chapel, memorial, interior, altar, church, wooden-ceiling, chandelier, lantern, display-case, exhibit, sanctuary, prayer, religious, historic, symmetrical, warm-light, chair, vaulted-ceiling, quiet, wooden, slow-camera-push-in
+ok 6 family walking beach sunset 144267 | beach, pebble, sea, wave, shoreline, sunset, golden-hour, silhouette, couple, walking, coastline, surf, sea-foam, horizon, backlight, tranquil, nature, landscape, breakwater, seaside
+ok 7 sunrise ocean 293782 | sunset, beach, sand, sunlight, sea, coastline, gold, close-up, ocean, seascape, paradise, tropical, shore, coast, sun, glitter, warmth, shiny, calm, sunrise, vertical
+ok 8 sunrise cross 105143 | cross, Christianity, Christian, faith, religion, spirituality, hope, alpine, mountain, winter, snow, sunrise, sunlight, fog, cloud, valley, landscape, lens-flare, golden, golden-cross, winter-landscape
+ok 9 sunrise ocean 223363 | woman, sunrise, sea, ocean, coast, sunhat, white-dress, long-hair, seated, stone-wall, reflection, horizon, cloud, golden-hour, sunrise-reflection, relaxation, meditation, solitude, travel, peaceful
+AVISO: narração pelo edge-tts (não oficial). Cadastre AZURE_SPEECH_KEY antes de monetizar.
+trilha 118 Horizon Line (Inspiring)
+[vost#0:0/rawvideo @ 0x587abf7f4a40] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x587abf7f4d80] Error muxing a packet
+[out#0/rawvideo @ 0x587abf7f4d80] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x587abf7f4d80] Terminating thread with return code -32 (Broken pipe)
+ok bomdia-20261213 (50.6s, fundo=videos, voz=pt-BR-AntonioNeural)
+== saofrancisco-20261212-noite
+ok 0 candle light dark 207357 | candle, flame, candlelight, fire, vigil, prayer, memorial, remembrance, spiritual, peaceful, calm, meditation, hope, warm light, orange, darkness, worship, religion, flicker, black background
+ok 1 lake mountains reflection 183634 | boat, sailboat, sailing, lake, water, wind, aerial, drone, island, shoreline, mountain, Switzerland, Engadin, landscape, nature, sunlight, reflection, ripple, green, summer
+ok 2 sun rays clouds 102303 | winter landscape, forest, snow, sunbeam, sunlight, fog, mist, timelapse, tree, deciduous tree, conifer, sky, blue sky, winter forest, landscape, nature, sun rays, cloud, tree silhouette, contrast, contrail
+ok 3 family walking field 161439 | horse, foal, grazing, pasture, meadow, field, herd, farm, countryside, rural, livestock, equine, green grass, brown, cloudy sky, overcast, outdoor, nature, walking, family
+ok 4 clouds sky 221180 | sky, clouds, sunrays, cloudy
+ok 5 desert dunes sunset 284577 | namibia, nature, africa, drone, desert, sand, dunes
+ok 6 river stream forest 119042 | waterfall, river cascade, river, water, nature, forest, rock, moss, water pool, stream, current, flowing water, lush, greenery, sunlight, outdoors, landscape, tranquil, freshwater, natural wonder, flowing waterfall
+ok 7 lake mountains reflection 201232 | mountain, lake, snow, winter, forest, evergreen, reflection, alpine, landscape, village, hotel, shoreline, ice, aerial, drone, mountain range, cloud, dusk, calm, nature
+ok 8 wheat field sunset 132656 | field, agriculture, wheat, harvest, drone
+ok 9 cross sunset 926 | Meteora, Greece, monastery, rock pillar, cliff, mountain, landscape, valley, village, traveler, silhouette, sunset, cross, walking, contemplation, tourism, travel, scenic, Orthodox monastery, nature, man
+ok 10 ocean waves sunset 49053 | beach, sea, ocean, sunset, coast, shoreline, wave, cloud, sky, sand, reflection, orange, dusk, horizon, seascape, surf, tide, tranquil, evening, wet sand, coastal sunset
+AVISO: narração pelo edge-tts (não oficial). Cadastre AZURE_SPEECH_KEY antes de monetizar.
+trilha 457 Inner Calm (Peaceful)
+[vost#0:0/rawvideo @ 0x5ef4ae915740] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x5ef4ae9153c0] Error muxing a packet
+[out#0/rawvideo @ 0x5ef4ae9153c0] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x5ef4ae9153c0] Terminating thread with return code -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x604120861940] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x604120857a40] Error muxing a packet
+[out#0/rawvideo @ 0x604120857a40] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x604120857a40] Terminating thread with return code -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x578c40929b40] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x578c409297c0] Error muxing a packet
+[out#0/rawvideo @ 0x578c409297c0] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x578c409297c0] Terminating thread with return code -32 (Broken pipe)
+ok saofrancisco-20261212-noite (58.6s, fundo=videos, voz=pt-BR-AntonioNeural)
+== terco-20261214-noite
+ok 0 rosary bible 171780 | Bible, Christian, Christianity, prayer, cross, rosary, crucifix, faith, religion, spirituality, devotion, holy-book, scripture, religious-symbol, wooden-stool, book, bead, peaceful, warm-light, still-life, close-up
+ok 1 rosary 134365 | rosary, cross, crucifix, Christian, Christianity, faith, prayer, religious, Catholic, Jesus, divine mercy, pendant, necklace, bead, black bead, silver, devotional, souvenir, market stall, close-up
+ok 3 path forest light 72178 | forest, conifer, pine tree, tree, sunlight, sunbeam, shadow, forest floor, leaf litter, morning light, backlight, nature, landscape, playground, wooden structure, tranquility, camera pan, outdoors, scenic, tree trunk, evergreen, forest path
+ok 5 candle light dark 87801 | candle, tealight, flame, glass-holder, candle-holder, flicker, glow, reflection, darkness, warm-light, orange, wax, wick, night, candlelight, meditation, vigil, close-up, low-light, still-life, burning
+ok 6 lamb field 2676 | lamb, sheep, black lamb, ewe, nursing, running, pasture, farm, grass, wool, livestock, mammal, countryside, spring, green field, red marking, ten, mother-offspring, lambing, outdoors
+ok 7 church altar 134931 | prayer, praying, hand, folded hands, worship, faith, religion, spirituality, meditation, church, altar, devotion, Christianity, flower, floral arrangement, close-up, dark, quiet, supplication, interior, white clothing, sacred, hope
+ok 10 lonely road sunset 211685 | waterfall, Madeira, road, cliff, rock, vegetation, sunset, sunlight, golden-hour, water, spray, mist, roadside, island, landscape, nature, travel, scenic, mountain, stream
 AVISO: narração pelo edge-tts (não oficial). Cadastre AZURE_SPEECH_KEY antes de monetizar.
 trilha 465 Drifting Off (Calm)
-[vost#0:0/rawvideo @ 0x61721ab0f280] Error submitting a packet to the muxer: Broken pipe
+[vost#0:0/rawvideo @ 0x61c642cd1800] Error submitting a packet to the muxer: Broken pipe
     Last message repeated 1 times
-[out#0/rawvideo @ 0x61721aaefdc0] Error muxing a packet
-[out#0/rawvideo @ 0x61721aaefdc0] Task finished with error code: -32 (Broken pipe)
-[out#0/rawvideo @ 0x61721aaefdc0] Terminating thread with return code -32 (Broken pipe)
-ok advento3-20261213-noite (47.5s, fundo=videos, voz=pt-BR-ThalitaMultilingualNeural)
-== bomdia-20261212
-ok 0 sunrise sky clouds 174324 | Mount Fuji, Japan, sea of clouds, mountain, sunrise, dawn, landscape, cloud, mountain range, silhouette, sky, morning, nature, scenic, tranquility, mist, summit, golden hour, layered, volcanic, horizon
-ok 1 sunrise mountains 149180 | sunrise, fog, Belchenflue, Jura Mountains, Switzerland, mountain, rock, summit, cloud, mist, valley, forest, landscape, dawn, golden light, dramatic sky, panorama, nature, timelapse, sea of fog, natural scenery
-ok 2 sun rays clouds 28975 | sunrise, fog, sea of clouds, cloud inversion, timelapse, landscape, dawn, autumn, Switzerland, Jura, power pylon, transmission tower, smoke plume, sun, golden light, silhouette, morning, valley, orange, atmosphere
-ok 3 virgin mary statue 201551 | mountain, cliff, rock, statue, Virgin Mary, shrine, religion, pilgrimage, hiker, climbing, person, ledge, cave, grotto, nature, landscape, outdoors, stone, steep, wilderness
-ok 4 sunrise field 130180 | sunrise, trees, forest, field, fog, drone, 4k, aerial, netherlands, drenthe, nature
-ok 5 sunrise field 66810 | grass, dew, sunlight, morning, backlight, bokeh, nature, green, close-up, water droplet, freshness, lawn, sunbeam, sparkle, grass blade, shallow depth of field, outdoors, serenity, sunrise, natural light, spring morning
-ok 6 mother child sunset 156937 | lamb, sheep, ewe, nursing, suckling, mother, offspring, newborn, livestock, farm-animal, wool, pasture, grassland, field, rural, feeding, nature, sunset, backlight, close-up
-ok 7 golden hour meadow 169565 | sunset, sun, grass, grassland, wild grass, silhouette, landscape, nature, evening, dusk, sky, horizon, meadow, swaying grass, peaceful, outdoors, Netherlands, Drenthe, Dwingelderveld, national park, golden hour
-ok 8 golden hour meadow 123020 | meadow, field, tree, sunlight, sunset, golden hour, sunbeam, grass, countryside, landscape, nature, rural, horizon, evening, backlight, sun flare, green, golden, rolling-hill, serene
-ok 9 golden hour meadow 184116 | aerial, wetland, heathland, stream, river, fog, sunrise, dawn, sunlight, sunbeam, tree, forest, meadow, landscape, nature, autumn, golden-hour, drone, Netherlands, Drenthe
-AVISO: narração pelo edge-tts (não oficial). Cadastre AZURE_SPEECH_KEY antes de monetizar.
-trilha 117 New Dawn (Uplifting)
-[vost#0:0/rawvideo @ 0x5e8eb8fcde80] Error submitting a packet to the muxer: Broken pipe
+[out#0/rawvideo @ 0x61c642c87b00] Error muxing a packet
+[out#0/rawvideo @ 0x61c642c87b00] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x61c642c87b00] Terminating thread with return code -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x5a8570534900] Error submitting a packet to the muxer: Broken pipe
     Last message repeated 1 times
-[out#0/rawvideo @ 0x5e8eb8fb18c0] Error muxing a packet
-[out#0/rawvideo @ 0x5e8eb8fb18c0] Task finished with error code: -32 (Broken pipe)
-[out#0/rawvideo @ 0x5e8eb8fb18c0] Terminating thread with return code -32 (Broken pipe)
-[vost#0:0/rawvideo @ 0x5c956241d380] Error submitting a packet to the muxer: Broken pipe
+[out#0/rawvideo @ 0x5a8570485080] Error muxing a packet
+[out#0/rawvideo @ 0x5a8570485080] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x5a8570485080] Terminating thread with return code -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x63f1189a43c0] Error submitting a packet to the muxer: Broken pipe
     Last message repeated 1 times
-[out#0/rawvideo @ 0x5c956237be40] Error muxing a packet
-[out#0/rawvideo @ 0x5c956237be40] Task finished with error code: -32 (Broken pipe)
-[out#0/rawvideo @ 0x5c956237be40] Terminating thread with return code -32 (Broken pipe)
-[vost#0:0/rawvideo @ 0x626c442fe3c0] Error submitting a packet to the muxer: Broken pipe
+[out#0/rawvideo @ 0x63f1189a3e80] Error muxing a packet
+[out#0/rawvideo @ 0x63f1189a3e80] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x63f1189a3e80] Terminating thread with return code -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x62768884f6c0] Error submitting a packet to the muxer: Broken pipe
     Last message repeated 1 times
-[out#0/rawvideo @ 0x626c44251540] Error muxing a packet
-[out#0/rawvideo @ 0x626c44251540] Task finished with error code: -32 (Broken pipe)
-[out#0/rawvideo @ 0x626c44251540] Terminating thread with return code -32 (Broken pipe)
-ok bomdia-20261212 (50.3s, fundo=videos, voz=pt-BR-ThalitaMultilingualNeural)
-== bomdia-20261213
-ok 2 candle light 7081934 | daffodils, tea, flower vase, yellow flowers, nature, window, candle, pearl earings, spring, easter, relax, still life
-AVISO: narração pelo edge-tts (não oficial). Cadastre AZURE_SPEECH_KEY antes de monetizar.
-trilha 116 Horizon Line (Uplifting)
-ok bomdia-20261213 (50.6s, fundo=fotos, voz=pt-BR-AntonioNeural)
-== bomdia-20261214
-ok 0 sunrise field 298692 | drenthe, netherlands, morning, fog, mist, early, sun, glare, forest, nature, landscape, scenic, dwingelderveld, wat, field, sunrise
-ok 1 sunrise field 130185 | sunrise, dawn, aerial, drone, fog, mist, field, meadow, grassland, tree, landscape, nature, Netherlands, Drenthe, horizon, rural, morning, golden-hour, sunlight, countryside, tranquility
-ok 2 sunrise field 160118 | sunrise, dawn, drone, aerial-view, farmland, field, rural, landscape, road, tree, horizon, cloud, sky, morning, Netherlands, Drenthe, Hoogeveen, agriculture, flight, golden-hour
-ok 3 sunrise sky clouds 85600 | sunrise, cloud, mountain, mountain ridge, sea of clouds, mist, fog, hillside, grass, dawn, sky, orange, landscape, nature, Vietnam, high-altitude, scenic, tranquility, sunrise glow, drifting cloud, trekking
-ok 4 person walking road sunrise 51609 | road, sheep, path, animal, wool, rural, grass, landscape, forest, tree, sunlight, sunbeam, morning, nature, trail, concrete, walking, green, tranquil, backlight
-ok 5 woman thinking nature 369 | girl, thinking, resting, person, woman, beach, holiday, dancing, happy, pleased, satisfied, sunset, evening, relaxing, vacation, 9311383
-ok 6 sun rays clouds 159586 | blue sky, cloud, cumulus cloud, sunbeam, sun ray, cloudscape, daylight, weather, atmosphere, nature, white cloud, dark cloud, cloud movement, sunlight, ray of light, sky, outdoors, meteorology, dramatic sky, sun rays
-ok 7 family hug sunset 120739 | sheep, lamb, ewe, livestock, wool, walking, pasture, countryside, field, grassland, shrub, sunset, dusk, backlight, nature, rural, mammal, family, golden hour, silhouette, sheep and lamb
-ok 8 sunrise ocean 9890 | beach, ocean, sunset, sea, wave, shoreline, sand, cloud, sky, horizon, reflection, tropical, dusk, tranquil, travel, vacation, nature, evening, orange, seascape, sunrise
-ok 9 sunrise ocean 223039 | ocean, mountain, sunrise, beach, makapuu, oahu, hawaii
-AVISO: narração pelo edge-tts (não oficial). Cadastre AZURE_SPEECH_KEY antes de monetizar.
-trilha 115 New Dawn (Hopeful)
-ok bomdia-20261214 (54.9s, fundo=videos, voz=pt-BR-ThalitaMultilingualNeural)
-== saofrancisco-20261212-noite
-ok 0 candle light dark 10321791 | candles, fire, lighting, atmosphere, cozy, candle holder, warmth, darkness, interior, glass, meditation, quiet, peace, relaxation, prayer, calm, evening, spirituality, silence, harmony
-ok 1 calm lake 5579982 | sailing, sails, ships, sailboats, ship, nature, lake, water, hobby, sports, wind, the balaton, hungary, calm waters, peace, serenity
-ok 2 couple hug sunset 2191388 | sunset, couple, love, kissing, newly wed, engaged, evening, romantic, nature, silhouette, relationship, happy, together
-ok 3 clouds sky 3631349 | mountain, nature, flowers, sky, beautiful flowers, flower background, alpine, summit, clouds, hills, flower wallpaper, valleys
-ok 4 clouds sky 4553488 | alpine, summit, landscape, nature, mountain, panorama, snow, mountaineering, sky, view, imposing, clouds, mountain landscape, rock, mountain, mountain, mountain, mountain, mountain
-ok 5 fog forest 4551338 | alpine, mountains, fog, trees, forests, conifers, evergreen, coniferous, conifer forest, alps, mountain landscape, nature, landscape, summit, sky, austria, autumn, mountains, mountains, evergreen, evergreen, nature, nature, nature, austria, austria, austria, austria, austria, autumn, autumn
-ok 6 calm lake 9826181 | duck, nature, lake, pond, water, fall, swim
-ok 7 lake mountains reflection 4341560 | lake, mountains, forest, camping, plant, leaves, nature, banff, alberta, canada, water, travel, park, sky, scenery, summer, outdoor, landscape, camping, camping, camping, camping, camping, nature, banff, canada, canada, canada, travel, scenery, landscape
-ok 8 wheat field sunset 5438915 | grain, ear, nature, wheat, top, field, plants, harvest
-ok 9 fog forest 8292685 | mountains, trees, forest, fog, haze, clouds, nature, outdoors, trees, trees, trees, trees, trees, forest
-ok 10 clouds sky 5487268 | waves, landscape, sea, water, travel, clouds, sky, sand, nature, seascape, exposure, coast, beach, landscape, sea, nature, beach, beach, beach, beach, beach
-AVISO: narração pelo edge-tts (não oficial). Cadastre AZURE_SPEECH_KEY antes de monetizar.
-trilha 96 Floating Light (Peaceful)
-ok saofrancisco-20261212-noite (62.7s, fundo=fotos, voz=pt-BR-AntonioNeural)
-== terco-20261214-noite
-ok 3 path forest light 5598927 | forest, path, trail, forest path, forest trail, trees, undergrowth, landscape, hiking, trekking, nature, woods, outdoors, wildlife
-ok 5 candle light dark 2738532 | candle, tea light, hand, church, light, worships, candlelight, faith, religion, christianity, flame, commemorate, meditation, prayer, contemplative, memorial candle, ecclesiastical, mood, shining, the atmosphere, memorial lights, sacrificial candle, sacrificial light, reflection, symbol, radiant, warmth, burn, grief, seem, consolation, candle light, candle, candle, candle, candle, candle, candle light
-ok 6 lamb field 1359775 | sheep, lamb, field, farm, agriculture, wool, livestock, grass, green, nature, animal, spring, countryside, farming, outdoors, young, baby, rural, cute, lamb, lamb, lamb, lamb, lamb
-ok 7 church altar 9289760 | cathedral, church, architecture, altar, ceiling, religion, chandelier, faith, catholic, people, kaunas, lithuania
-ok 13 night sky stars 1626550 | stars, points, stains, space wallpaper, effect, space, infinite, background, beautiful wallpaper, dark, night, heaven, iphone wallpaper
-AVISO: narração pelo edge-tts (não oficial). Cadastre AZURE_SPEECH_KEY antes de monetizar.
-trilha 96 Floating Light (Peaceful)
-ok terco-20261214-noite (74.1s, fundo=fotos, voz=pt-BR-AntonioNeural)
-6 vídeo(s) gerado(s)
-[vost#0:0/rawvideo @ 0x64028f3dd700] Error submitting a packet to the muxer: Broken pipe
+[out#0/rawvideo @ 0x6276887f7000] Error muxing a packet
+[out#0/rawvideo @ 0x6276887f7000] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x6276887f7000] Terminating thread with return code -32 (Broken pipe)
+ok terco-20261214-noite (74.1s, fundo=videos, voz=pt-BR-AntonioNeural)
+3 vídeo(s) gerado(s)
+[vost#0:0/rawvideo @ 0x6088c5cec8c0] Error submitting a packet to the muxer: Broken pipe
+[vost#0:0/rawvideo @ 0x56dce77fc580] Error submitting a packet to the muxer: Broken pipe
     Last message repeated 1 times
-[out#0/rawvideo @ 0x64028f3cb740] Error muxing a packet
-[out#0/rawvideo @ 0x64028f3cb740] Task finished with error code: -32 (Broken pipe)
-[out#0/rawvideo @ 0x64028f3cb740] Terminating thread with return code -32 (Broken pipe)
-[vost#0:0/rawvideo @ 0x637ea4f0b280] Error submitting a packet to the muxer: Broken pipe
+[out#0/rawvideo @ 0x6088c5cec540] Error muxing a packet
     Last message repeated 1 times
-[out#0/rawvideo @ 0x637ea4f0af00] Error muxing a packet
-[out#0/rawvideo @ 0x637ea4f0af00] Task finished with error code: -32 (Broken pipe)
-[out#0/rawvideo @ 0x637ea4f0af00] Terminating thread with return code -32 (Broken pipe)
-[vost#0:0/rawvideo @ 0x624911318b00] Error submitting a packet to the muxer: Broken pipe
+[out#0/rawvideo @ 0x56dce77fc200] [out#0/rawvideo @ 0x6088c5cec540] Error muxing a packet
+Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x56dce77fc200] Task finished with error code: -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x609454404d40] Error submitting a packet to the muxer: Broken pipe
     Last message repeated 1 times
-[out#0/rawvideo @ 0x624911318780] Error muxing a packet
-[out#0/rawvideo @ 0x624911318780] Task finished with error code: -32 (Broken pipe)
-[out#0/rawvideo @ 0x624911318780] Terminating thread with return code -32 (Broken pipe)
-[out#0/rawvideo @ 0x624911318780] Error writing trailer: Broken pipe
-[out#0/rawvideo @ 0x624911318780] Error closing file: Broken pipe
-[out#0/rawvideo @ 0x64028f3cb740] Error writing trailer: Broken pipe
-[out#0/rawvideo @ 0x64028f3cb740] Error closing file: Broken pipe
-[out#0/rawvideo @ 0x637ea4f0af00] Error writing trailer: Broken pipe
-[out#0/rawvideo @ 0x637ea4f0af00] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x6094544049c0] Error muxing a packet
+[out#0/rawvideo @ 0x6094544049c0] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x6088c5cec540] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x6094544049c0] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x56dce77fc200] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x6088c5cec540] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x6088c5cec540] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x6094544049c0] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x6094544049c0] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x56dce77fc200] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x56dce77fc200] Error closing file: Broken pipe
