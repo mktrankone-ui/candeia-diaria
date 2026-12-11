@@ -1,0 +1,39 @@
+{
+  "id": "advento3-20261213-noite",
+  "serie": "Acenda a vela comigo",
+  "tema": "noite",
+  "trilha_tema": "noite",
+  "fundo": "videos",
+  "voz": "feminina",
+  "formato": "oracao",
+  "estilo": "poppins",
+  "layout": "baixo",
+  "linhas": [
+    "Terceiro domingo do Advento: acenda comigo a vela *rosa*, a vela da alegria.",
+    "Já são três velas acesas, e o Natal está cada vez mais *perto*.",
+    "Senhor, a Tua Palavra hoje nos diz: estai sempre *alegres*.",
+    "Mesmo cansado, o meu coração quer se alegrar com a Tua *chegada*.",
+    "Tira de mim a tristeza que pesa e me devolve a *esperança*.",
+    "Que esta pequena chama ilumine a minha casa nesta *noite*.",
+    "E que eu leve essa alegria para quem está sem *forças*.",
+    "Vem, Senhor Jesus. Por Cristo, nosso Senhor, *amém*."
+  ],
+  "referencia": {"linha": 2, "texto": "1 Tessalonicenses 5,16"},
+  "cenas": [
+    "candle flame dark",
+    "church candles",
+    "candle light dark",
+    "night sky stars",
+    "sunbeam dark clouds",
+    "candle light",
+    "hands holding",
+    "starry sky mountains",
+    "moonlight ocean"
+  ],
+  "cta": ["Envie para quem está precisando de *alegria*", "Já são três velas: falta pouco"],
+  "cta_falado": "Envie esta vela para alguém que está precisando de alegria neste fim de ano.",
+  "cta_tipo": "enviar",
+  "legenda": "Acenda a vela comigo 🕯️ 3º Domingo do Advento, o domingo da alegria\n\nHoje se acende a vela rosa da coroa do Advento. Já são três: falta pouco para o Natal. Envie para alguém que está precisando de alegria neste fim de ano e escreva AMÉM se acendeu comigo.\n\n#advento #coroadoadvento #gaudete #oracaodanoite #natal #oração #catolico #igrejacatolica #candeiadiaria",
+  "slot": "noite",
+  "data": "2026-12-13"
+}

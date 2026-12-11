@@ -1,0 +1,43 @@
+{
+  "id": "bomdia-20261214",
+  "serie": "Segunda-feira",
+  "tema": "amanhecer",
+  "trilha_tema": "amanhecer",
+  "fundo": "videos",
+  "voz": "feminina",
+  "formato": "bom_dia",
+  "estilo": "classico",
+  "layout": "baixo",
+  "rodape": "Bom dia!",
+  "linhas": [
+    "Deus, hoje é segunda-feira, 14 de dezembro, dia de São João da *Cruz*.",
+    "Obrigada por esta nova semana e por mais um *amanhecer*.",
+    "Para Ti, Senhor, nem a escuridão é *escura*.",
+    "Se eu estiver passando por uma noite difícil, segura a minha *mão*.",
+    "Entrego nas Tuas mãos o meu trabalho e tudo o que me espera esta *semana*.",
+    "Cuida da minha família e de quem anda triste sem dizer a *ninguém*.",
+    "São João da Cruz nos lembra que, no fim da vida, seremos examinados no *amor*.",
+    "Então me ensina a amar mais hoje do que *ontem*.",
+    "São João da Cruz, rogai por nós. Em nome de Jesus, *amém*."
+  ],
+  "referencia": {"linha": 2, "texto": "Salmo 139(138),12"},
+  "cenas": [
+    "sunrise mountains",
+    "sunrise field",
+    "sunbeam dark clouds",
+    "hands holding",
+    "person walking road sunrise",
+    "woman thinking nature",
+    "sun rays clouds",
+    "family hug sunset",
+    "cross hill sky",
+    "sunrise ocean"
+  ],
+  "cta": ["Envie para quem está numa fase *difícil*", "Diga que você rezou por ela hoje"],
+  "cta_falado": "Envie este bom dia para alguém que está passando por uma fase difícil, e diga que você rezou por essa pessoa.",
+  "cta_tipo": "enviar",
+  "legenda": "Bom dia, Deus 🙏 Segunda-feira, 14 de dezembro, dia de São João da Cruz\n\nO santo da \"noite escura\" lembra que nenhuma escuridão é escura para Deus. Envie este bom dia para alguém que está passando por uma fase difícil e diga que você rezou por essa pessoa. Escreva AMÉM se rezou comigo.\n\n#bomdia #bomdiadeus #segundafeira #14dedezembro #saojoaodacruz #advento #oracao #candeiadiaria #catolico",
+  "slot": "bomdia",
+  "data": "2026-12-14",
+  "fontes": ["https://www.vatican.va/archive/cathechism_po/index_new/p1s2cap3_683-1065_po.html"]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "bomdia-20261213",
+  "serie": "Domingo",
+  "tema": "amanhecer",
+  "trilha_tema": "esperanca",
+  "fundo": "fotos",
+  "voz": "masculina",
+  "formato": "bom_dia",
+  "estilo": "classico",
+  "layout": "centro",
+  "rodape": "Bom dia!",
+  "linhas": [
+    "Deus, hoje é domingo, 13 de dezembro, dia de Santa *Luzia*.",
+    "Obrigado pela luz desta manhã e pelos olhos que me deixam *vê-la*.",
+    "A lâmpada do corpo é o olho: enche de luz o meu *olhar*.",
+    "Que eu enxergue o bem nas pessoas da minha *casa*.",
+    "Cuida dos olhos de quem está doente e de quem já não enxerga *bem*.",
+    "Abençoa a missa deste terceiro domingo do Advento, o domingo da *alegria*.",
+    "Guarda a minha família e cada passo que eu der *hoje*.",
+    "Santa Luzia, mártir de Cristo, rogai por *nós*.",
+    "Em nome de Jesus, eu começo este domingo. *Amém*."
+  ],
+  "referencia": {"linha": 2, "texto": "Mateus 6,22"},
+  "cenas": [
+    "sunrise mountains",
+    "sun rays forest",
+    "candle light",
+    "family walking field",
+    "light through window",
+    "church interior light",
+    "family walking beach sunset",
+    "church candles",
+    "sunrise cross",
+    "sunrise ocean"
+  ],
+  "cta": ["Envie para quem está cuidando dos *olhos*", "Escreva: Santa Luzia, rogai por nós"],
+  "cta_falado": "Envie este bom dia para alguém que está cuidando da vista, e peça a Santa Luzia por essa pessoa.",
+  "cta_tipo": "enviar",
+  "legenda": "Bom dia, Deus 🙏 Domingo, 13 de dezembro, dia de Santa Luzia\n\nHoje é também o terceiro domingo do Advento, o domingo da alegria. Envie este bom dia para alguém que está cuidando da vista (pai, mãe, avó…) e escreva nos comentários: Santa Luzia, rogai por nós.\n\n#bomdia #bomdiadeus #domingo #13dedezembro #santaluzia #advento #oracao #candeiadiaria #catolico",
+  "slot": "bomdia",
+  "data": "2026-12-13"
+}

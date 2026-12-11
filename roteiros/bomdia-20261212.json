@@ -1,0 +1,43 @@
+{
+  "id": "bomdia-20261212",
+  "serie": "Sábado",
+  "tema": "amanhecer",
+  "trilha_tema": "amanhecer",
+  "fundo": "videos",
+  "voz": "feminina",
+  "formato": "bom_dia",
+  "estilo": "classico",
+  "layout": "baixo",
+  "rodape": "Bom dia!",
+  "linhas": [
+    "Deus, hoje é sábado, 12 de dezembro, dia de Nossa Senhora de *Guadalupe*.",
+    "Obrigada por esta manhã e por me dar uma Mãe tão *perto*.",
+    "Apareceu no céu um grande sinal: uma mulher vestida de *sol*.",
+    "Conta a tradição que ela disse a Juan Diego: não estou eu aqui, que sou tua *mãe*?",
+    "Hoje eu também me coloco debaixo do seu *manto*.",
+    "Entrego nas Tuas mãos o meu dia, o meu trabalho e a minha *casa*.",
+    "Cuida da minha família e de cada mãe que está cansada *hoje*.",
+    "Penso agora na mulher que me ensinou a *rezar*.",
+    "Nossa Senhora de Guadalupe, rogai por nós. Em nome de Jesus, *amém*."
+  ],
+  "referencia": {"linha": 2, "texto": "Apocalipse 12,1"},
+  "cenas": [
+    "sunrise sky clouds",
+    "white roses",
+    "sun rays clouds",
+    "virgin mary statue",
+    "virgin mary",
+    "sunrise field",
+    "mother child sunset",
+    "rosary hands",
+    "church candles",
+    "golden hour meadow"
+  ],
+  "cta": ["Envie este bom dia para a sua *mãe*", "Escreva: Mãe de Guadalupe, rogai por nós"],
+  "cta_falado": "Envie este bom dia para a sua mãe, ou para quem cuidou de você como mãe.",
+  "cta_tipo": "enviar",
+  "legenda": "Bom dia, Deus 🙏 Sábado, 12 de dezembro, dia de Nossa Senhora de Guadalupe\n\nConta a tradição que ela disse a Juan Diego: \"Não estou eu aqui, que sou tua mãe?\". Envie este bom dia para a sua mãe (ou para quem cuidou de você como mãe) e escreva nos comentários: Mãe de Guadalupe, rogai por nós.\n\n#bomdia #bomdiadeus #sabado #12dedezembro #nossasenhoradeguadalupe #nossasenhora #oracao #candeiadiaria #catolico",
+  "slot": "bomdia",
+  "data": "2026-12-12",
+  "fontes": ["https://opusdei.org/pt-br/article/historia-de-nossa-senhora-de-guadalupe/"]
+}
