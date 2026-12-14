@@ -1823,5 +1823,42 @@
   "duracao": 74.1,
   "horario_publicacao": "2026-12-14 20:30",
   "metricool_id": 463941133
+ },
+ {
+  "id": "bomdia-20261215",
+  "data": "2026-12-15",
+  "slot": "bomdia",
+  "serie": "Terça-feira",
+  "formato": "bom_dia",
+  "tema": "amanhecer",
+  "referencia": "Romanos 8,38-39",
+  "fundo": "videos",
+  "estilo": "classico",
+  "layout": "centro",
+  "trilha": "New Dawn (Inspiring)",
+  "voz": "feminina",
+  "cta_tipo": "enviar",
+  "duracao": 52.2,
+  "horario_publicacao": "2026-12-15 06:30",
+  "metricool_id": 467675212,
+  "teste": "T6-bom-dia-saudade"
+ },
+ {
+  "id": "entrega-20261215-noite",
+  "data": "2026-12-15",
+  "slot": "noite",
+  "serie": "Oração de entrega",
+  "formato": "oracao",
+  "tema": "noite",
+  "referencia": "Salmo 4,9",
+  "fundo": "videos",
+  "estilo": "poppins",
+  "layout": "centro",
+  "trilha": "Drifting Off (Calm)",
+  "voz": "masculina",
+  "cta_tipo": "enviar",
+  "duracao": 47.7,
+  "horario_publicacao": "2026-12-15 20:30",
+  "metricool_id": 467664806
  }
 ]
