@@ -1,10 +1,10 @@
 {
- "atualizado_em": "2026-12-07",
+ "atualizado_em": "2026-12-14",
  "horarios": {
   "bomdia": "06:30 do próprio dia",
   "noite": "20:30",
   "fuso": "America/Sao_Paulo",
-  "teste": "Bom dia às 06:30 do próprio dia: teste encerrado em 07/12 e APROVADO (TK mediana 209 views em 13 vídeos x 207 às 22h da véspera em 21; shares mediana 7 x 3). Fica fixo. Noite às 20:30 desde 01/12: mediana TK 149 em 5 vídeos (meta era 180; às 18:30 era 126). Mantém 20:30, o problema da noite é conteúdo, não horário. Exceção 08/12: vídeo extra às 12:00 (teste T1)."
+  "teste": "Bom dia às 06:30 fixo (aprovado em 07/12). Noite às 20:30 mantida: mediana TK 147 na semana 07–13/12; o problema da noite segue sendo conteúdo. O vídeo extra às 12:00 de 08/12 (Hora da Graça) fez 233 views no TK, acima de qualquer noite da semana, mas 0 share: uma amostra só, sem mudança de horário. Metricool (07–14/12) repete os picos do TK às 10h, 12h e 18h."
  },
  "pesos_series": {
   "Oração da manhã": 1.0,
@@ -29,7 +29,7 @@
  },
  "pesos_fundo": {
   "fotos": 1.0,
-  "videos": 1.0
+  "videos": 1.1
  },
  "evitar": [
   "iscas tipo 'não pule este vídeo' / 'Jesus tem um recado'",
@@ -101,10 +101,22 @@
   "IG — alcance da noite despencou: Tempestade 03/12 alcance 17, histórias JP2 33 e Bakhita 42 (antes ~100–110). Somado ao bom dia de 27/11 com alcance 4, pode ser distribuição limitada. Fernando precisa olhar Status da conta no IG.",
   "Mesmo vídeo TK x IG (semana): TK maior em todos os 13, de 1,1x (bom dias de sábado/domingo) a 4,7x (Tempestade). Diferença maior na noite por causa do alcance baixo do IG.",
   "Concorrência 07/12: TikTok bloqueou de novo a leitura dos perfis e das páginas de tag (2ª semana seguida) e esta execução não tem o Chrome do Fernando. Perfil novo para olhar quando houver navegador: @catolico.orantee. Sinal externo: orações de madrugada/manhã cedo (Frei Gilson, 'Rosário da Madrugada') são fenômeno de audiência no YouTube (Diário do Pará, jun/2025) — reforça manter o bom dia cedo.",
-  "Calendário da semana 08–14/12: 08/12 Imaculada (T1), 09/12 São Juan Diego, 12/12 N. Sra. de Guadalupe (sábado, dia de N. Sra.: candidata a especial), 13/12 Santa Luzia + 3º Domingo do Advento (Gaudete, vela rosa: 3ª vela da série)."
+  "Calendário da semana 08–14/12: 08/12 Imaculada (T1), 09/12 São Juan Diego, 12/12 N. Sra. de Guadalupe (sábado, dia de N. Sra.: candidata a especial), 13/12 Santa Luzia + 3º Domingo do Advento (Gaudete, vela rosa: 3ª vela da série).",
+  "14/12 (7ª análise, semana 07–13/12, pistas): TK 119→142 seguidores (+23, 3,3/dia; antes +17 e 2,4/dia). Ganho positivo todos os dias (mín. +1). Dias fortes: 08/12 +7 (Imaculada, 770 views, 32 shares) e 10/12 +5 (bom dia da saudade, 478). 15 vídeos no TK: 3.783 views, média 252 (antes 207), mediana 159 (antes 196). 2 acima de 500 (Imaculada 770; Santa Luzia 622 com ~1 dia no ar). Shares 76 (antes 38). IG 55→59 (+4).",
+  "O TK virou 'pico ou piso': 3 bom dias de 478–770 e os outros 12 vídeos entre 126 e 233. Mediana do bom dia caiu para 167 (antes 211–213). Fora dos picos, o perfil não cresceu em views por vídeo.",
+  "Padrão dos 7 vídeos do TK com 478+ views (todos bom dia, 43–55 s): festa grande e POPULAR no Brasil na 1ª frase (Todos os Santos, Cristo Rei, Imaculada, Santa Luzia, Sábado de N. Sra.) ou um marco + pessoa concreta e afetiva (1º dia do mês do Natal + 'alguém para abraçar'; 'alguém de quem você sente saudade'). Festa pouco conhecida aqui não basta: N. Sra. de Guadalupe (12/12, sábado) teve 147.",
+  "Bom dia por voz + fundo (perfil inteiro, 41 vídeos): feminina + vídeos mediana 260 (10 vídeos; inclui 770 e 478) x masculina + vídeos 198, feminina + fotos 201, masculina + fotos 188. Nesta semana os 2 bom dias com masculina + fotos foram os piores (153 e 156). Pesos: feminina 1,1→1,2 e vídeos 1,0→1,1 (pequeno: festa e tema andam junto).",
+  "Saudade/quem está longe é o destinatário que mais espalha nas duas redes: IG 03/12 ('alguém que você ama e que está longe', 71 shares) e TK 10/12 ('alguém de quem você sente saudade', 478 views, 11 shares, +5 seguidores no dia). 'Quem vai passar as festas sozinho' (11/12) não repetiu (156).",
+  "T1 (Imaculada 08/12) APROVADO: bom dia 770 views (maior do perfil), 32 shares (4,2% das views), seguidores 08–09/12 = +7 e +3 (média 5/dia > 3,7). O vídeo extra das 12h (Hora da Graça) fez 233 views e 0 share.",
+  "T3 (noite com tradicional inteira) REPROVADO: Lembrai-vos 169, Pai-Nosso+Ave-Maria+Glória 126, Ato de Contrição 147, Oração de São Francisco 128 → mediana 137,5 (meta 180) e curtidas mediana 22,5 (meta 25). No acumulado, tradicional caiu para mediana 147 (15 vídeos) x 172 da noite. Peso 1,4→1,1.",
+  "T4 (bom dia com contagem para o Natal) PARCIAL: 153, 478, 156 (mediana 156, meta 260; 1 acima de 400, meta cumprida só por um). A contagem sozinha não puxa: o que diferenciou o 478 foi 'saudade' + voz feminina + vídeos.",
+  "Noite no TK por formato (acumulado): terço mediana 213 (5), oração temática 183 (9, vela do Advento 354/178/184), tradicional 147 (15), história 144 (5). Pesos: terço 1,0→1,2; oração 1,0→1,2; história 0,7→0,5. A história de 07/12 (Bernadette) saiu com 77 s, contra a regra de até 50 s; a de 50 s (Loreto 10/12) fez 144, também abaixo da noite.",
+  "IG: 10/12 bom dia teve 7 views (alcance 5), 12/12 Guadalupe 2 views (alcance 2) e Loreto 16 — mesmo padrão do 27/11 (alcance 4). Já são 4 Reels quase sem entrega. Fernando precisa abrir esses Reels no app e o Status da conta.",
+  "Concorrência 14/12: TikTok segue bloqueando a leitura dos perfis e das tags (3ª semana) e não há Chrome do Fernando na execução. Sinal de busca: o TikTok tem páginas de tag como 'o que fazer quando esquecer um dia da novena' e '1º dia da novena com a família' — novena dia a dia é hábito de busca e de retorno. Novena de Natal (16 a 24/12) é tradição forte no Brasil (Santuário de Aparecida publica um dia por dia).",
+  "Calendário 14–21/12: 16/12 começa a Novena de Natal (até 24/12); 17/12 começam as antífonas do Ó; 18/12 N. Sra. do Ó (Expectação do Parto); 20/12 4º Domingo do Advento (4ª vela, fecha a série 'Acenda a vela comigo'); 24/12 véspera e 25/12 Natal (especiais: o padrão diz que festa grande popular passa de 500)."
  ],
  "pesos_voz": {
-  "feminina": 1.1,
+  "feminina": 1.2,
   "masculina": 1.0
  },
  "pesos_cta": {
@@ -115,16 +127,16 @@
  },
  "pesos_formato": {
   "bom_dia": "fixo na manhã",
-  "tradicional": 1.4,
-  "oracao": 1.0,
+  "tradicional": 1.1,
+  "oracao": 1.2,
   "enviar": 0.8,
   "salmo": 0.9,
   "evangelho": 1.0,
   "santo": 1.0,
-  "terco": 1.0,
+  "terco": 1.2,
   "misericordia": 1.0,
   "exame": 1.0,
-  "historia": 0.7
+  "historia": 0.5
  },
  "pesos_duracao": {
   "curto": 3.0,
@@ -137,7 +149,9 @@
    "fim": "2026-12-09",
    "o_que": "Solenidade da Imaculada Conceição (08/12) como vídeo especial: bom dia 06:30 com o nome da festa na 1ª frase e na capa ('Hoje é dia da Imaculada Conceição'), CTA enviar para a mãe + jaculatória para escrever ('Ó Maria concebida sem pecado, rogai por nós'); e 1 vídeo extra às 12:00 sobre a Hora da Graça (devoção popular do meio-dia de 08/12, contar como 'conta a tradição', com fonte). 12h é pico do público do TK no Metricool. Na véspera (07/12, noite 20:30) avisar: 'amanhã é dia da Imaculada'.",
    "por_que": "Os 3 únicos vídeos do TK acima de 500 views são grandes festas (Todos os Santos 605, Cristo Rei 612, Sábado de N. Sra. 504). Nesta semana nenhum passou de 500; o melhor foi festa/devoção (Ação de Graças 292, Medalha Milagrosa 292).",
-   "como_medir": "Em 14/12: views TK de cada vídeo (meta >500), shares (meta >=15) e seguidores ganhos em 08–09/12 (TKEV08) contra a média de 3,7/dia de 23–29/11."
+   "como_medir": "Em 14/12: views TK de cada vídeo (meta >500), shares (meta >=15) e seguidores ganhos em 08–09/12 (TKEV08) contra a média de 3,7/dia de 23–29/11.",
+   "resultado": "APROVADO: TK 770 views, 32 shares; seguidores 08–09/12 +7 e +3.",
+   "status": "encerrado"
   },
   {
    "id": "T3-noite-tradicional-inteira",
@@ -145,7 +159,9 @@
    "fim": "2026-12-13",
    "o_que": "Em 4 das 6 noites (exceto a vela do Advento no domingo e 1 história curta), rezar inteira uma oração tradicional muito conhecida (Salve Rainha, Pai-Nosso + Ave-Maria + Glória, Magnificat, Ângelus, Lembrai-vos), 50–60 s (só 1 delas pode passar de 60 s), gancho do dia/devoção na 1ª frase ('Terça de Advento: reze comigo a Ave-Maria inteira') e CTA enviar para destinatário concreto. Voz feminina em pelo menos 3.",
    "por_que": "A noite às 20:30 ficou em mediana 149 no TK (meta 180). As melhores noites do perfil são tradicionais inteiras e conhecidas (269, 229, 197); histórias e orações temáticas ficam em 112–149.",
-   "como_medir": "Em 14/12: mediana de views TK das noites do teste (meta >=180) e curtidas (meta mediana >=25), contra 137,5 da noite desta semana."
+   "como_medir": "Em 14/12: mediana de views TK das noites do teste (meta >=180) e curtidas (meta mediana >=25), contra 137,5 da noite desta semana.",
+   "resultado": "REPROVADO: mediana 137,5 (meta 180), curtidas mediana 22,5 (meta 25).",
+   "status": "encerrado"
   },
   {
    "id": "T4-bom-dia-contagem-natal",
@@ -153,7 +169,27 @@
    "fim": "2026-12-11",
    "o_que": "Nos bom dias sem festa forte (09, 10 e 11/12), abrir com a contagem para o Natal no 1º segundo e na capa ('Deus, hoje é quarta-feira, 9 de dezembro: faltam 16 dias para o Natal') e pedir para pensar numa pessoa concreta para abraçar/reencontrar no Natal e enviar. Mantém a data por extenso.",
    "por_que": "Derivado do melhor vídeo da semana (Bom dia 01/12, 482 views: 'primeiro dia do mês do Natal' + 'alguém que você quer abraçar neste Natal') e do campeão de shares do IG (03/12, 71 shares: 'alguém que você ama e que está longe'). Dá ao dia comum um marco de calendário, que é o padrão dos vídeos que chegam perto de 500.",
-   "como_medir": "Em 14/12: views TK dos 3 (meta: mediana >=260 e ao menos 1 acima de 400; bom dia está em 209) e shares (meta mediana >=8). Comparar com 07/12 e 14/12 sem contagem."
+   "como_medir": "Em 14/12: views TK dos 3 (meta: mediana >=260 e ao menos 1 acima de 400; bom dia está em 209) e shares (meta mediana >=8). Comparar com 07/12 e 14/12 sem contagem.",
+   "resultado": "PARCIAL: 153, 478, 156 (mediana 156, meta 260). Só o da saudade passou de 400.",
+   "status": "encerrado"
+  },
+  {
+   "id": "T5-novena-de-natal-noite",
+   "inicio": "2026-12-16",
+   "fim": "2026-12-24",
+   "status": "ativo",
+   "o_que": "Na noite (20:30) de 16 a 24/12, série 'Novena de Natal — dia X de 9' (formato 'oracao', 45–55 s): 1ª frase falada e capa com 'Dia X da Novena de Natal: reze comigo' + o tema do dia (ex.: esperar com Maria, José, os pastores, a manjedoura); 1 pedido curto rezado e uma Ave-Maria; fechamento com envio para uma pessoa concreta e convite para voltar amanhã ('amanhã é o dia X+1'). Voz feminina em pelo menos 6 dos 9, fundo vídeos. Texto próprio (não copiar a novena de Aparecida nem de outros). Em 20/12 a vela do Advento entra no dia 5 da novena em vez de vídeo separado. Nada de 'se não rezar todos os dias…'.",
+   "por_que": "Tradicional solta na noite falhou (T3, mediana 137,5). As noites que passaram de 180 foram da série da vela do Advento (354, 178, 184) e o terço (mediana 213): conteúdo em sequência dá motivo para voltar e seguir. Seguidores vêm de share + continuidade (22/11, 29/11, 08/12). A Novena de Natal é a tradição de dezembro mais forte no Brasil e tem busca no TikTok.",
+   "como_medir": "Em 21/12 (dias 1 a 5) e em 28/12 (completa): mediana de views TK das noites da novena (meta >=180; noite está em 147), shares (meta mediana >=2; noite está em ~0–1) e seguidores/dia de 16 a 21/12 (meta >=3,5; semana 07–13/12 foi 3,3)."
+  },
+  {
+   "id": "T6-bom-dia-saudade",
+   "inicio": "2026-12-15",
+   "fim": "2026-12-21",
+   "status": "ativo",
+   "o_que": "Nos bom dias sem festa grande popular (15, 16, 17, 19 e 21/12), a 1ª frase falada junta data + contagem curta + uma pessoa afetiva concreta ('Deus, hoje é terça, 15 de dezembro. Faltam 10 dias para o Natal e eu penso em quem eu amo e está longe'). Variar o destinatário: saudade, quem está longe, quem vai passar o primeiro Natal sem alguém, a mãe/avó. CTA falado: 'envie este bom dia para essa pessoa agora'. Voz feminina + fundo vídeos em pelo menos 4 dos 7 bom dias. Nos dias de festa popular (18/12 N. Sra. do Ó; 20/12 4º Domingo do Advento) o nome da festa vem na 1ª frase, como no T1.",
+   "por_que": "Os bom dias com 478+ views são festa popular OU marco + pessoa afetiva concreta; o da saudade (10/12, 478, fem + vídeos) foi o único dos 3 da contagem que passou de 400. Fem + vídeos tem mediana 260 no bom dia (10 vídeos) contra ~190–200 nas outras combinações.",
+   "como_medir": "Em 21/12: mediana de views TK dos bom dias da semana (meta >=220; esta semana 167) e quantos passam de 500 (meta >=1). Comparar os bom dias de saudade com os de festa e fem+vídeos com o resto."
   }
  ]
 }
