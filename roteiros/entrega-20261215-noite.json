@@ -1,0 +1,45 @@
+{
+  "id": "entrega-20261215-noite",
+  "serie": "Oração de entrega",
+  "tema": "noite",
+  "trilha_tema": "noite",
+  "fundo": "videos",
+  "voz": "masculina",
+  "formato": "oracao",
+  "estilo": "poppins",
+  "layout": "centro",
+  "linhas": [
+    "Se você chega cansado ao fim deste ano, reze comigo *agora*.",
+    "Senhor, eu Te entrego o peso que carreguei até *hoje*.",
+    "Em paz eu me deito e logo adormeço, porque só Tu me dás *segurança*.",
+    "Toma as contas, as preocupações e as palavras que me *feriram*.",
+    "Cuida de quem eu amo enquanto a casa *dorme*.",
+    "Amanhã começa a Novena de Natal, e eu quero esperar o Teu Filho de coração *leve*.",
+    "Maria, mãe do Advento, fica comigo nesta *noite*.",
+    "Por Cristo, nosso Senhor, *amém*."
+  ],
+  "referencia": {
+    "linha": 2,
+    "texto": "Salmo 4,9"
+  },
+  "cenas": [
+    "lonely road sunset",
+    "hands holding",
+    "night lake moon",
+    "storm clouds light",
+    "candle light dark",
+    "church candles",
+    "virgin mary statue",
+    "starry sky mountains",
+    "moonlight ocean"
+  ],
+  "cta": [
+    "Envie para alguém que está *exausto* neste fim de ano",
+    "Amanhã: dia 1 da Novena de Natal"
+  ],
+  "cta_falado": "Envie esta oração para alguém que está exausto neste fim de ano. E amanhã reze comigo o primeiro dia da Novena de Natal.",
+  "cta_tipo": "enviar",
+  "legenda": "Oração de entrega 🙏 Para quem chega cansado ao fim do ano\n\nEntregue a Deus o peso deste ano e durma em paz. Envie para alguém que está exausto e escreva AMÉM se rezou comigo. Amanhã, às 20:30, começa aqui a Novena de Natal: dia 1 de 9.\n\n#oracaodanoite #oracaodeentrega #novenadenatal #advento #oração #fé #catolico #igrejacatolica #candeiadiaria",
+  "slot": "noite",
+  "data": "2026-12-15"
+}
