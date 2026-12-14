@@ -1654,5 +1654,41 @@
   "cta_tipo": "enviar",
   "formato": "terco",
   "motor_voz": "edge"
+ },
+ "bomdia-20261215": {
+  "arquivo": "bomdia-20261215.mp4",
+  "url": "https://raw.githubusercontent.com/mktrankone-ui/candeia-diaria/videos/bomdia-20261215.mp4",
+  "serie": "Terça-feira",
+  "legenda": "Bom dia, Deus 🙏 Terça-feira, 15 de dezembro\n\nFaltam 10 dias para o Natal. Pense em alguém que você ama e está longe e envie este bom dia para essa pessoa agora: ela vai saber que você rezou por ela. Escreva AMÉM se rezou comigo.\n\n#bomdia #bomdiadeus #tercafeira #15dedezembro #advento #natal #oracao #candeiadiaria #catolico",
+  "duracao": 52.2,
+  "fundo": "videos",
+  "trilha": {
+   "id": 117,
+   "titulo": "New Dawn (Uplifting)",
+   "url": "https://media.snipsound.com/audio/rf_cin02b_new_dawn_uplifting.mp3"
+  },
+  "voz": "pt-BR-ThalitaMultilingualNeural",
+  "tipo_voz": "feminina",
+  "cta_tipo": "enviar",
+  "formato": "bom_dia",
+  "motor_voz": "edge"
+ },
+ "entrega-20261215-noite": {
+  "arquivo": "entrega-20261215-noite.mp4",
+  "url": "https://raw.githubusercontent.com/mktrankone-ui/candeia-diaria/videos/entrega-20261215-noite.mp4",
+  "serie": "Oração de entrega",
+  "legenda": "Oração de entrega 🙏 Para quem chega cansado ao fim do ano\n\nEntregue a Deus o peso deste ano e durma em paz. Envie para alguém que está exausto e escreva AMÉM se rezou comigo. Amanhã, às 20:30, começa aqui a Novena de Natal: dia 1 de 9.\n\n#oracaodanoite #oracaodeentrega #novenadenatal #advento #oração #fé #catolico #igrejacatolica #candeiadiaria",
+  "duracao": 47.7,
+  "fundo": "videos",
+  "trilha": {
+   "id": 465,
+   "titulo": "Drifting Off (Calm)",
+   "url": "https://media.snipsound.com/audio/rf_med02b_drifting_off_calm.mp3"
+  },
+  "voz": "pt-BR-AntonioNeural",
+  "tipo_voz": "masculina",
+  "cta_tipo": "enviar",
+  "formato": "oracao",
+  "motor_voz": "edge"
  }
 }
