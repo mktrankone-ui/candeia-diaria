@@ -1860,5 +1860,41 @@
   "duracao": 47.7,
   "horario_publicacao": "2026-12-15 20:30",
   "metricool_id": 467664806
+ },
+ {
+  "id": "bomdia-20261216",
+  "data": "2026-12-16",
+  "slot": "bomdia",
+  "serie": "Quarta-feira",
+  "formato": "bom_dia",
+  "tema": "amanhecer",
+  "referencia": "Isaías 66,13",
+  "fundo": "videos",
+  "estilo": "classico",
+  "layout": "baixo",
+  "trilha": "New Dawn (Uplifting)",
+  "voz": "feminina",
+  "cta_tipo": "enviar",
+  "duracao": 56.0,
+  "horario_publicacao": "2026-12-16 06:30",
+  "metricool_id": 469440057
+ },
+ {
+  "id": "novena1-20261216-noite",
+  "data": "2026-12-16",
+  "slot": "noite",
+  "serie": "Novena de Natal — dia 1 de 9",
+  "formato": "oracao",
+  "tema": "noite",
+  "referencia": "Isaías 7,14",
+  "fundo": "videos",
+  "estilo": "montserrat",
+  "layout": "centro",
+  "trilha": "Night Light (Sleepy)",
+  "voz": "feminina",
+  "cta_tipo": "enviar",
+  "duracao": 57.7,
+  "horario_publicacao": "2026-12-16 20:30",
+  "metricool_id": 469440078
  }
 ]
