@@ -20,7 +20,10 @@
     "Nossa Senhora, mãe de todas as mães, cuida da minha *família*.",
     "Em nome de Jesus, eu entrego este dia nas Tuas mãos. *Amém*."
   ],
-  "referencia": {"linha": 2, "texto": "Isaías 66,13"},
+  "referencia": {
+    "linha": 2,
+    "texto": "Isaías 66,13"
+  },
   "cenas": [
     "mother child sunset",
     "praying hands light",
@@ -31,9 +34,12 @@
     "church candles",
     "virgin mary statue",
     "sunrise mountains",
-    "mother child sunset"
+    "family walking beach sunset"
   ],
-  "cta": ["Envie este bom dia para quem cuidou de você como *mãe*", "Ela vai saber que você rezou por ela"],
+  "cta": [
+    "Envie este bom dia para quem cuidou de você como *mãe*",
+    "Ela vai saber que você rezou por ela"
+  ],
   "cta_falado": "Envie este bom dia agora para quem cuidou de você como mãe.",
   "cta_tipo": "enviar",
   "legenda": "Bom dia, Deus 🙏 Quarta-feira, 16 de dezembro\n\nFaltam 9 dias para o Natal e hoje começa a Novena. Pense na sua mãe, na sua avó ou em quem cuidou de você como mãe e envie este bom dia para ela agora. Escreva AMÉM se rezou comigo.\n\n#bomdia #bomdiadeus #quartafeira #16dedezembro #advento #natal #oracao #candeiadiaria #catolico",
