@@ -1690,5 +1690,41 @@
   "cta_tipo": "enviar",
   "formato": "oracao",
   "motor_voz": "edge"
+ },
+ "bomdia-20261216": {
+  "arquivo": "bomdia-20261216.mp4",
+  "url": "https://raw.githubusercontent.com/mktrankone-ui/candeia-diaria/videos/bomdia-20261216.mp4",
+  "serie": "Quarta-feira",
+  "legenda": "Bom dia, Deus 🙏 Quarta-feira, 16 de dezembro\n\nFaltam 9 dias para o Natal e hoje começa a Novena. Pense na sua mãe, na sua avó ou em quem cuidou de você como mãe e envie este bom dia para ela agora. Escreva AMÉM se rezou comigo.\n\n#bomdia #bomdiadeus #quartafeira #16dedezembro #advento #natal #oracao #candeiadiaria #catolico",
+  "duracao": 56.0,
+  "fundo": "videos",
+  "trilha": {
+   "id": 117,
+   "titulo": "New Dawn (Uplifting)",
+   "url": "https://media.snipsound.com/audio/rf_cin02b_new_dawn_uplifting.mp3"
+  },
+  "voz": "pt-BR-ThalitaMultilingualNeural",
+  "tipo_voz": "feminina",
+  "cta_tipo": "enviar",
+  "formato": "bom_dia",
+  "motor_voz": "edge"
+ },
+ "novena1-20261216-noite": {
+  "arquivo": "novena1-20261216-noite.mp4",
+  "url": "https://raw.githubusercontent.com/mktrankone-ui/candeia-diaria/videos/novena1-20261216-noite.mp4",
+  "serie": "Novena de Natal — dia 1 de 9",
+  "legenda": "Novena de Natal 🕯️ Dia 1 de 9\n\nHoje começa a Novena de Natal: nove noites rezando juntos até o nascimento de Jesus. Coloque o seu pedido nas mãos de Deus, envie para alguém da sua família rezar com você e escreva AMÉM. Amanhã, às 20:30, o dia 2.\n\n#novenadenatal #novena #advento #natal #avemaria #oração #catolico #igrejacatolica #candeiadiaria",
+  "duracao": 57.7,
+  "fundo": "videos",
+  "trilha": {
+   "id": 464,
+   "titulo": "Night Light (Sleepy)",
+   "url": "https://media.snipsound.com/audio/rf_med02a_2_night_light_sleepy.mp3"
+  },
+  "voz": "pt-BR-ThalitaMultilingualNeural",
+  "tipo_voz": "feminina",
+  "cta_tipo": "enviar",
+  "formato": "oracao",
+  "motor_voz": "edge"
  }
 }
