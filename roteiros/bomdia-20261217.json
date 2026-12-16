@@ -1,0 +1,49 @@
+{
+  "id": "bomdia-20261217",
+  "serie": "Quinta-feira",
+  "tema": "amanhecer",
+  "trilha_tema": "amanhecer",
+  "fundo": "videos",
+  "voz": "masculina",
+  "formato": "bom_dia",
+  "estilo": "classico",
+  "layout": "centro",
+  "rodape": "Bom dia!",
+  "linhas": [
+    "Deus, hoje é quinta-feira, 17 de dezembro: faltam 8 dias para o Natal e eu penso em quem vai sentir uma *ausência*.",
+    "Obrigado, Senhor, por me acordar e por todo amor que eu já *recebi*.",
+    "Tu disseste: felizes os que choram, porque serão *consolados*.",
+    "Abraça quem vai passar este Natal pela primeira vez sem alguém que *ama*.",
+    "Seca as lágrimas que ninguém vê e enche aquela casa com a Tua *paz*.",
+    "E dá a quem partiu o descanso eterno junto de *Ti*.",
+    "Cuida da minha família e abençoa o meu trabalho neste *dia*.",
+    "Nossa Senhora, mãe que conheceu a dor, fica perto de quem está *sofrendo*.",
+    "Em nome de Jesus, eu Te entrego esta manhã. *Amém*."
+  ],
+  "referencia": {
+    "linha": 2,
+    "texto": "Mateus 5,4"
+  },
+  "cenas": [
+    "sunrise mountains",
+    "sun rays clouds",
+    "person standing ocean sunset",
+    "family hug sunset",
+    "candle light",
+    "sunset clouds",
+    "person walking road sunrise",
+    "virgin mary statue",
+    "sunrise ocean",
+    "hands holding sunset"
+  ],
+  "cta": [
+    "Envie este bom dia para quem vai passar o *primeiro Natal* sem alguém",
+    "Às vezes uma oração é o abraço que falta"
+  ],
+  "cta_falado": "Envie este bom dia agora para alguém que vai passar o primeiro Natal sem quem ama.",
+  "cta_tipo": "enviar",
+  "legenda": "Bom dia, Deus 🙏 Quinta-feira, 17 de dezembro\n\nFaltam 8 dias para o Natal. Para muita gente, este vai ser o primeiro Natal sem alguém que ama. Pense em uma pessoa assim e envie este bom dia para ela agora: às vezes uma oração é o abraço que falta. Escreva AMÉM se rezou comigo.\n\n#bomdia #bomdiadeus #quintafeira #17dedezembro #advento #natal #oracao #candeiadiaria #catolico",
+  "slot": "bomdia",
+  "data": "2026-12-17",
+  "teste": "T6-bom-dia-saudade"
+}

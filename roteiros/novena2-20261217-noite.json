@@ -1,0 +1,48 @@
+{
+  "id": "novena2-20261217-noite",
+  "serie": "Novena de Natal — dia 2 de 9",
+  "tema": "nossa_senhora",
+  "trilha_tema": "noite",
+  "fundo": "videos",
+  "voz": "feminina",
+  "formato": "oracao",
+  "estilo": "poppins",
+  "layout": "baixo",
+  "linhas": [
+    "Dia 2 da Novena de Natal: reze comigo e aprenda com Maria a dizer *sim*.",
+    "Um anjo lhe trouxe uma notícia que mudou toda a sua *vida*.",
+    "E ela respondeu: faça-se em mim segundo a Tua *palavra*.",
+    "Senhor, há coisas que eu não entendo e não consigo *controlar*.",
+    "Dá-me a confiança de Maria para Te dizer *sim* mesmo assim.",
+    "Ave Maria, cheia de graça, o Senhor é *convosco*.",
+    "Bendita sois vós entre as mulheres, e bendito é o fruto do vosso ventre, *Jesus*.",
+    "Santa Maria, Mãe de Deus, rogai por nós, *pecadores*,",
+    "agora e na hora de nossa morte. *Amém*."
+  ],
+  "referencia": {
+    "linha": 2,
+    "texto": "Lucas 1,38"
+  },
+  "cenas": [
+    "candle flame dark",
+    "sun rays clouds",
+    "virgin mary statue",
+    "storm clouds light",
+    "praying hands light",
+    "rosary hands",
+    "church interior light",
+    "white roses",
+    "starry sky mountains",
+    "night sky stars"
+  ],
+  "cta": [
+    "Envie para alguém que espera uma *resposta* de Deus",
+    "Amanhã: dia 3 de 9"
+  ],
+  "cta_falado": "Envie para alguém que está esperando uma resposta de Deus. Amanhã é o dia 3.",
+  "cta_tipo": "enviar",
+  "legenda": "Novena de Natal 🕯️ Dia 2 de 9\n\nMaria não entendia tudo, mas disse sim a Deus. Hoje pedimos essa confiança para o que não conseguimos controlar. Envie para alguém que está esperando uma resposta de Deus e escreva AMÉM. Amanhã, às 20:30, o dia 3.\n\n#novenadenatal #novena #advento #natal #nossasenhora #avemaria #oração #catolico #candeiadiaria",
+  "slot": "noite",
+  "data": "2026-12-17",
+  "teste": "T5-novena-de-natal-noite"
+}
