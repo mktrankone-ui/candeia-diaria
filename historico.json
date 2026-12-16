@@ -1896,5 +1896,43 @@
   "duracao": 57.7,
   "horario_publicacao": "2026-12-16 20:30",
   "metricool_id": 469440078
+ },
+ {
+  "id": "bomdia-20261217",
+  "data": "2026-12-17",
+  "slot": "bomdia",
+  "serie": "Quinta-feira",
+  "formato": "bom_dia",
+  "tema": "amanhecer",
+  "referencia": "Mateus 5,4",
+  "fundo": "videos",
+  "estilo": "classico",
+  "layout": "centro",
+  "trilha": "New Dawn (Uplifting)",
+  "voz": "masculina",
+  "cta_tipo": "enviar",
+  "duracao": 56.0,
+  "horario_publicacao": "2026-12-17 06:30",
+  "metricool_id": 471120169,
+  "teste": "T6-bom-dia-saudade"
+ },
+ {
+  "id": "novena2-20261217-noite",
+  "data": "2026-12-17",
+  "slot": "noite",
+  "serie": "Novena de Natal — dia 2 de 9",
+  "formato": "oracao",
+  "tema": "nossa_senhora",
+  "referencia": "Lucas 1,38",
+  "fundo": "videos",
+  "estilo": "poppins",
+  "layout": "baixo",
+  "trilha": "Drifting Off (Calm)",
+  "voz": "feminina",
+  "cta_tipo": "enviar",
+  "duracao": 52.4,
+  "horario_publicacao": "2026-12-17 20:30",
+  "metricool_id": 471129757,
+  "teste": "T5-novena-de-natal-noite"
  }
 ]
