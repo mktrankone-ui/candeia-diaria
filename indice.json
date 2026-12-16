@@ -1726,5 +1726,41 @@
   "cta_tipo": "enviar",
   "formato": "oracao",
   "motor_voz": "edge"
+ },
+ "bomdia-20261217": {
+  "arquivo": "bomdia-20261217.mp4",
+  "url": "https://raw.githubusercontent.com/mktrankone-ui/candeia-diaria/videos/bomdia-20261217.mp4",
+  "serie": "Quinta-feira",
+  "legenda": "Bom dia, Deus 🙏 Quinta-feira, 17 de dezembro\n\nFaltam 8 dias para o Natal. Para muita gente, este vai ser o primeiro Natal sem alguém que ama. Pense em uma pessoa assim e envie este bom dia para ela agora: às vezes uma oração é o abraço que falta. Escreva AMÉM se rezou comigo.\n\n#bomdia #bomdiadeus #quintafeira #17dedezembro #advento #natal #oracao #candeiadiaria #catolico",
+  "duracao": 56.0,
+  "fundo": "videos",
+  "trilha": {
+   "id": 117,
+   "titulo": "New Dawn (Uplifting)",
+   "url": "https://media.snipsound.com/audio/rf_cin02b_new_dawn_uplifting.mp3"
+  },
+  "voz": "pt-BR-AntonioNeural",
+  "tipo_voz": "masculina",
+  "cta_tipo": "enviar",
+  "formato": "bom_dia",
+  "motor_voz": "edge"
+ },
+ "novena2-20261217-noite": {
+  "arquivo": "novena2-20261217-noite.mp4",
+  "url": "https://raw.githubusercontent.com/mktrankone-ui/candeia-diaria/videos/novena2-20261217-noite.mp4",
+  "serie": "Novena de Natal — dia 2 de 9",
+  "legenda": "Novena de Natal 🕯️ Dia 2 de 9\n\nMaria não entendia tudo, mas disse sim a Deus. Hoje pedimos essa confiança para o que não conseguimos controlar. Envie para alguém que está esperando uma resposta de Deus e escreva AMÉM. Amanhã, às 20:30, o dia 3.\n\n#novenadenatal #novena #advento #natal #nossasenhora #avemaria #oração #catolico #candeiadiaria",
+  "duracao": 52.4,
+  "fundo": "videos",
+  "trilha": {
+   "id": 466,
+   "titulo": "Night Light (Calm)",
+   "url": "https://media.snipsound.com/audio/rf_med02b_2_night_light_calm.mp3"
+  },
+  "voz": "pt-BR-ThalitaMultilingualNeural",
+  "tipo_voz": "feminina",
+  "cta_tipo": "enviar",
+  "formato": "oracao",
+  "motor_voz": "edge"
  }
 }

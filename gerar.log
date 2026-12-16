@@ -1,32 +1,66 @@
-== bomdia-20261216
-ok 0 mother child sunset 76889 | family, parent, mother, father, child, son, smile, laughter, affection, bonding, happiness, togetherness, outdoor, forest, sitting, portrait, candid, nature, playful, family-life, colorful-clothing
-ok 1 sunrise ocean 143754 | ocean, sunrise, morning, sea, wave, rocky-shore, coastline, surf, sunlight, reflection, horizon, cloud, sky, seascape, nature, dawn, golden-hour, tranquil, tide, headland
-ok 2 sunrise ocean 322964 | sunrise, seagull, bird, silhouette, ocean, sea, rock, tetrapod, nature, wild, calm, peace, tranquil, golden hour, coast, sky, dawn, morning, beautiful, horizon
-ok 3 sunrise field 111465 | morning, fog, sunrise, nature, landscape, grass, meadow, shrub, summer, dawn, mist, countryside, golden-hour, sunlight, tranquil, rural, field, haze, warm-color, grassland, tree
-ok 4 woman walking field sunset 221151 | woman, walking, coastal-road, back-view, sea, coastline, sunset, golden-hour, sunlight, road, asphalt, hill, hillside, nature, scenery, travel, dress, silhouette, tranquility, freedom, summery
-ok 5 morning mist lake 233610 | lake, boat, dock, fog, mist, dawn, sunrise, morning, forest, tree, water, reflection, ripple, duck, nature, landscape, tranquil, Belgium, blue, pink
-ok 6 sunrise sky clouds 249183 | fog, fog bank, sea of clouds, sunrise, sun, sunlight, sky, blue sky, horizon, mountain, forest, treetop, landscape, nature, morning, mist, cloud, dawn, fog inversion, calm, sunbeam
-ok 7 morning mist lake 19831 | sunrise, dawn, lake, water, reflection, mist, fog, tree, silhouette, orange, landscape, nature, morning, sunlight, horizon, tranquil, calm, shoreline, woodland, scenic, golden-hour, outdoors
-ok 8 sunrise sky clouds 328740 | sunrise, sea of clouds, fog, Alps, mountain range, Switzerland, landscape, nature, dawn, cloud, sky, time-lapse, orange sky, pink sky, horizon, morning, scenic, weather, mountain, panorama
-ok 9 family walking beach sunset 227062 | seagull, gull, seabird, bird, wildlife, shore, beach, coastline, ocean, wave, water, seaweed, sand, sunset, evening, standing, walking, red-beak, white-plumage, nature
+== bomdia-20261217
+ok 0 sunrise field 129082 | mist, fog, sunrise, dawn, farmland, field, agriculture, rural, aerial, drone, truck, road, tree, woodland, Netherlands, Drenthe, morning, sunbeam, landscape, countryside
+ok 1 morning mist lake 50746 | forest, pine, pine tree, lake, pond, water, reflection, mist, fog, sunrise, morning, woodland, nature, landscape, tranquil, grass, reed, sunlight, evergreen, camera pan
+ok 2 person standing ocean sunset 220835 | sunset, sea, ocean, wave, beach, horizon, sun, twilight, dusk, paddleboard, paddleboarding, silhouette, person, sailboat, boat, reflection, shoreline, orange-sky, calm, coastal, evening
+ok 3 sun rays forest 141865 | forest, sun, fog, forest walk, trees, sunbeams, time lapse
+ok 4 candle light 198282 | lake, lantern, candle, Christmas, Advent, Austria, Wolfgangsee, St Wolfgang, reflection, water, dusk, night, winter, mountain, illumination, floating-installation, landscape, red, golden-light, calm
+ok 5 sunset clouds 2148 | orange, clouds, sunset, clouds sky, natural, fluffy, heavy clouds
+ok 6 person walking road sunrise 76621 | man, adult, road, walking, walk, people
+ok 7 sun rays forest 18535 | aerial view, forest, morning sun, landscape, sunrise, pinwheel, nature, scenic, sunlight, morning, sun, drone, trees
+ok 8 sunrise ocean 201078 | sea, ocean, wave, sunset, sun, water, sunlight, coastline, beach, sunrise, reflection, surface, rocks, rocky, shining, golden hour
+ok 9 morning mist lake 177097 | morning, fog, lake, reflection, sunrise, dawn, landscape, nature, aerial, drone, heathland, tree, water, mist, sky, orange, calm, Netherlands, Dwingelderveld, national park
 AVISO: narração pelo edge-tts (não oficial). Cadastre AZURE_SPEECH_KEY antes de monetizar.
 trilha 117 New Dawn (Uplifting)
-[vost#0:0/rawvideo @ 0x62779cf85280] Error submitting a packet to the muxer: Broken pipe
+[vost#0:0/rawvideo @ 0x5c755381b640] Error submitting a packet to the muxer: Broken pipe
     Last message repeated 1 times
-[out#0/rawvideo @ 0x62779cf70200] Error muxing a packet
-[out#0/rawvideo @ 0x62779cf70200] Task finished with error code: -32 (Broken pipe)
-[out#0/rawvideo @ 0x62779cf70200] Terminating thread with return code -32 (Broken pipe)
-[vost#0:0/rawvideo @ 0x6339120479c0] Error submitting a packet to the muxer: Broken pipe
+[out#0/rawvideo @ 0x5c75537a1480] Error muxing a packet
+[out#0/rawvideo @ 0x5c75537a1480] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x5c75537a1480] Terminating thread with return code -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x5a28cd6ad500] Error submitting a packet to the muxer: Broken pipe
     Last message repeated 1 times
-[out#0/rawvideo @ 0x633911f922c0] Error muxing a packet
-[out#0/rawvideo @ 0x633911f922c0] Task finished with error code: -32 (Broken pipe)
-[out#0/rawvideo @ 0x633911f922c0] Terminating thread with return code -32 (Broken pipe)
-ok bomdia-20261216 (56.0s, fundo=videos, voz=pt-BR-ThalitaMultilingualNeural)
-1 vídeo(s) gerado(s)
-[vost#0:0/rawvideo @ 0x652b96e03dc0] Error submitting a packet to the muxer: Broken pipe
+[out#0/rawvideo @ 0x5a28cd650700] Error muxing a packet
+[out#0/rawvideo @ 0x5a28cd650700] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x5a28cd650700] Terminating thread with return code -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x575728958880] Error submitting a packet to the muxer: Broken pipe
     Last message repeated 1 times
-[out#0/rawvideo @ 0x652b96e03a40] Error muxing a packet
-[out#0/rawvideo @ 0x652b96e03a40] Task finished with error code: -32 (Broken pipe)
-[out#0/rawvideo @ 0x652b96e03a40] Terminating thread with return code -32 (Broken pipe)
-[out#0/rawvideo @ 0x652b96e03a40] Error writing trailer: Broken pipe
-[out#0/rawvideo @ 0x652b96e03a40] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x575728890540] Error muxing a packet
+[out#0/rawvideo @ 0x575728890540] Task finished with error code: -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x64b4f90c5ec0] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x64b4f90c5b40] Error muxing a packet
+[out#0/rawvideo @ 0x64b4f90c5b40] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x64b4f90c5b40] Terminating thread with return code -32 (Broken pipe)
+ok bomdia-20261217 (56.0s, fundo=videos, voz=pt-BR-AntonioNeural)
+== novena2-20261217-noite
+ok 0 candle flame dark 139153 | new year, celebration, candle, flame, cupcake, birthday, festive, flicker, red, gold, black background, dark, glowing, decoration, holiday, close-up, anniversary, year, numeral, two thousand twenty-three, baked good
+ok 1 virgin mary 381640 | Sorrento, Italy, chapel, church, shrine, facade, architecture, Catholic, Christianity, Virgin Mary, Jesus Christ, religious art, mosaic, exterior, pink, pine tree, blue sky, gate, sacred, travel, outdoor, religious
+ok 2 our lady statue 213967 | Montenegro, Bay of Kotor, Perast, Our Lady of the Rocks, islet, church, chapel, island, Adriatic Sea, boat, motorboat, boat wake, sea, mountain, coastline, aerial view, drone, landscape, tourism, travel
+ok 3 our lady statue 198896 | justice, Lady Justice, statue, scales of justice, law, legal system, balance, judge, lawyer, justice symbol, blindfold, sword, book, law book, library, bronze, close-up, fairness, equality, judiciary
+AVISO: narração pelo edge-tts (não oficial). Cadastre AZURE_SPEECH_KEY antes de monetizar.
+trilha 466 Night Light (Calm)
+[vost#0:0/rawvideo @ 0x61af644bd5c0] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x61af64414b80] Error muxing a packet
+[out#0/rawvideo @ 0x61af64414b80] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x61af64414b80] Terminating thread with return code -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x5a912e1fa880] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x5a912e1f8f40] Error muxing a packet
+[out#0/rawvideo @ 0x5a912e1f8f40] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x5a912e1f8f40] Terminating thread with return code -32 (Broken pipe)
+ok novena2-20261217-noite (52.4s, fundo=videos, voz=pt-BR-ThalitaMultilingualNeural)
+2 vídeo(s) gerado(s)
+[vost#0:0/rawvideo @ 0x55def349a780] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x55def349a400] Error muxing a packet
+[out#0/rawvideo @ 0x55def349a400] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x55def349a400] Terminating thread with return code -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x622c6f82ea00] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x622c6f7b8c80] Error muxing a packet
+[out#0/rawvideo @ 0x622c6f7b8c80] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x622c6f7b8c80] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x55def349a400] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x55def349a400] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x622c6f7b8c80] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x622c6f7b8c80] Error closing file: Broken pipe
