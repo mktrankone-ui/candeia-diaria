@@ -1,66 +1,28 @@
-== bomdia-20261217
-ok 0 sunrise field 129082 | mist, fog, sunrise, dawn, farmland, field, agriculture, rural, aerial, drone, truck, road, tree, woodland, Netherlands, Drenthe, morning, sunbeam, landscape, countryside
-ok 1 morning mist lake 50746 | forest, pine, pine tree, lake, pond, water, reflection, mist, fog, sunrise, morning, woodland, nature, landscape, tranquil, grass, reed, sunlight, evergreen, camera pan
-ok 2 person standing ocean sunset 220835 | sunset, sea, ocean, wave, beach, horizon, sun, twilight, dusk, paddleboard, paddleboarding, silhouette, person, sailboat, boat, reflection, shoreline, orange-sky, calm, coastal, evening
-ok 3 sun rays forest 141865 | forest, sun, fog, forest walk, trees, sunbeams, time lapse
-ok 4 candle light 198282 | lake, lantern, candle, Christmas, Advent, Austria, Wolfgangsee, St Wolfgang, reflection, water, dusk, night, winter, mountain, illumination, floating-installation, landscape, red, golden-light, calm
-ok 5 sunset clouds 2148 | orange, clouds, sunset, clouds sky, natural, fluffy, heavy clouds
-ok 6 person walking road sunrise 76621 | man, adult, road, walking, walk, people
-ok 7 sun rays forest 18535 | aerial view, forest, morning sun, landscape, sunrise, pinwheel, nature, scenic, sunlight, morning, sun, drone, trees
-ok 8 sunrise ocean 201078 | sea, ocean, wave, sunset, sun, water, sunlight, coastline, beach, sunrise, reflection, surface, rocks, rocky, shining, golden hour
-ok 9 morning mist lake 177097 | morning, fog, lake, reflection, sunrise, dawn, landscape, nature, aerial, drone, heathland, tree, water, mist, sky, orange, calm, Netherlands, Dwingelderveld, national park
-AVISO: narração pelo edge-tts (não oficial). Cadastre AZURE_SPEECH_KEY antes de monetizar.
-trilha 117 New Dawn (Uplifting)
-[vost#0:0/rawvideo @ 0x5c755381b640] Error submitting a packet to the muxer: Broken pipe
-    Last message repeated 1 times
-[out#0/rawvideo @ 0x5c75537a1480] Error muxing a packet
-[out#0/rawvideo @ 0x5c75537a1480] Task finished with error code: -32 (Broken pipe)
-[out#0/rawvideo @ 0x5c75537a1480] Terminating thread with return code -32 (Broken pipe)
-[vost#0:0/rawvideo @ 0x5a28cd6ad500] Error submitting a packet to the muxer: Broken pipe
-    Last message repeated 1 times
-[out#0/rawvideo @ 0x5a28cd650700] Error muxing a packet
-[out#0/rawvideo @ 0x5a28cd650700] Task finished with error code: -32 (Broken pipe)
-[out#0/rawvideo @ 0x5a28cd650700] Terminating thread with return code -32 (Broken pipe)
-[vost#0:0/rawvideo @ 0x575728958880] Error submitting a packet to the muxer: Broken pipe
-    Last message repeated 1 times
-[out#0/rawvideo @ 0x575728890540] Error muxing a packet
-[out#0/rawvideo @ 0x575728890540] Task finished with error code: -32 (Broken pipe)
-[vost#0:0/rawvideo @ 0x64b4f90c5ec0] Error submitting a packet to the muxer: Broken pipe
-    Last message repeated 1 times
-[out#0/rawvideo @ 0x64b4f90c5b40] Error muxing a packet
-[out#0/rawvideo @ 0x64b4f90c5b40] Task finished with error code: -32 (Broken pipe)
-[out#0/rawvideo @ 0x64b4f90c5b40] Terminating thread with return code -32 (Broken pipe)
-ok bomdia-20261217 (56.0s, fundo=videos, voz=pt-BR-AntonioNeural)
 == novena2-20261217-noite
-ok 0 candle flame dark 139153 | new year, celebration, candle, flame, cupcake, birthday, festive, flicker, red, gold, black background, dark, glowing, decoration, holiday, close-up, anniversary, year, numeral, two thousand twenty-three, baked good
-ok 1 virgin mary 381640 | Sorrento, Italy, chapel, church, shrine, facade, architecture, Catholic, Christianity, Virgin Mary, Jesus Christ, religious art, mosaic, exterior, pink, pine tree, blue sky, gate, sacred, travel, outdoor, religious
-ok 2 our lady statue 213967 | Montenegro, Bay of Kotor, Perast, Our Lady of the Rocks, islet, church, chapel, island, Adriatic Sea, boat, motorboat, boat wake, sea, mountain, coastline, aerial view, drone, landscape, tourism, travel
-ok 3 our lady statue 198896 | justice, Lady Justice, statue, scales of justice, law, legal system, balance, judge, lawyer, justice symbol, blindfold, sword, book, law book, library, bronze, close-up, fairness, equality, judiciary
+ok 0 candle light 142711 | candle, flame, candlelight, glass, reflection, Christmas, Advent, holiday, festive, warm, glowing, wax, pillar-candle, decoration, cozy, bokeh, evening, light, close-up, indoors
 AVISO: narração pelo edge-tts (não oficial). Cadastre AZURE_SPEECH_KEY antes de monetizar.
-trilha 466 Night Light (Calm)
-[vost#0:0/rawvideo @ 0x61af644bd5c0] Error submitting a packet to the muxer: Broken pipe
+trilha 465 Drifting Off (Calm)
+[vost#0:0/rawvideo @ 0x5a1022069700] Error submitting a packet to the muxer: Broken pipe
     Last message repeated 1 times
-[out#0/rawvideo @ 0x61af64414b80] Error muxing a packet
-[out#0/rawvideo @ 0x61af64414b80] Task finished with error code: -32 (Broken pipe)
-[out#0/rawvideo @ 0x61af64414b80] Terminating thread with return code -32 (Broken pipe)
-[vost#0:0/rawvideo @ 0x5a912e1fa880] Error submitting a packet to the muxer: Broken pipe
+[out#0/rawvideo @ 0x5a1022069d40] Error muxing a packet
+[out#0/rawvideo @ 0x5a1022069d40] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x5a1022069d40] Terminating thread with return code -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x6539a6c57700] Error submitting a packet to the muxer: Broken pipe
     Last message repeated 1 times
-[out#0/rawvideo @ 0x5a912e1f8f40] Error muxing a packet
-[out#0/rawvideo @ 0x5a912e1f8f40] Task finished with error code: -32 (Broken pipe)
-[out#0/rawvideo @ 0x5a912e1f8f40] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x6539a6c57d40] Error muxing a packet
+[out#0/rawvideo @ 0x6539a6c57d40] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x6539a6c57d40] Terminating thread with return code -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x5b5d5f3b7700] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x5b5d5f3b7d40] Error muxing a packet
+[out#0/rawvideo @ 0x5b5d5f3b7d40] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x5b5d5f3b7d40] Terminating thread with return code -32 (Broken pipe)
 ok novena2-20261217-noite (52.4s, fundo=videos, voz=pt-BR-ThalitaMultilingualNeural)
-2 vídeo(s) gerado(s)
-[vost#0:0/rawvideo @ 0x55def349a780] Error submitting a packet to the muxer: Broken pipe
+1 vídeo(s) gerado(s)
+[vost#0:0/rawvideo @ 0x640f409fb700] Error submitting a packet to the muxer: Broken pipe
     Last message repeated 1 times
-[out#0/rawvideo @ 0x55def349a400] Error muxing a packet
-[out#0/rawvideo @ 0x55def349a400] Task finished with error code: -32 (Broken pipe)
-[out#0/rawvideo @ 0x55def349a400] Terminating thread with return code -32 (Broken pipe)
-[vost#0:0/rawvideo @ 0x622c6f82ea00] Error submitting a packet to the muxer: Broken pipe
-    Last message repeated 1 times
-[out#0/rawvideo @ 0x622c6f7b8c80] Error muxing a packet
-[out#0/rawvideo @ 0x622c6f7b8c80] Task finished with error code: -32 (Broken pipe)
-[out#0/rawvideo @ 0x622c6f7b8c80] Terminating thread with return code -32 (Broken pipe)
-[out#0/rawvideo @ 0x55def349a400] Error writing trailer: Broken pipe
-[out#0/rawvideo @ 0x55def349a400] Error closing file: Broken pipe
-[out#0/rawvideo @ 0x622c6f7b8c80] Error writing trailer: Broken pipe
-[out#0/rawvideo @ 0x622c6f7b8c80] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x640f409fbd40] Error muxing a packet
+[out#0/rawvideo @ 0x640f409fbd40] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x640f409fbd40] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x640f409fbd40] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x640f409fbd40] Error closing file: Broken pipe
