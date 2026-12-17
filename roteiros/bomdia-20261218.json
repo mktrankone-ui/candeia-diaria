@@ -1,0 +1,47 @@
+{
+  "id": "bomdia-20261218",
+  "serie": "Sexta-feira",
+  "tema": "amanhecer",
+  "trilha_tema": "amanhecer",
+  "fundo": "videos",
+  "voz": "feminina",
+  "formato": "bom_dia",
+  "estilo": "classico",
+  "layout": "baixo",
+  "rodape": "Bom dia!",
+  "linhas": [
+    "Deus, hoje é sexta-feira, 18 de dezembro, dia de Nossa Senhora do *Ó*, a Mãe que espera.",
+    "Faltam 7 dias para o Natal, e Maria já carrega Jesus no *ventre*.",
+    "Obrigada, Senhor, por este novo dia e por tudo o que ainda vai *nascer*.",
+    "Maria acreditou na Tua promessa, e por isso foi chamada *feliz*.",
+    "Abençoa as gestantes e todas as mães que esperam um filho *chegar*.",
+    "Abençoa também quem está esperando uma resposta Tua com o coração *apertado*.",
+    "Cuida da minha família e do meu trabalho nesta *sexta-feira*.",
+    "Nossa Senhora do Ó, guardai a minha esperança no vosso *coração*.",
+    "Em nome de Jesus, eu Te entrego este dia. *Amém*."
+  ],
+  "referencia": {"linha": 3, "texto": "Lucas 1,45"},
+  "cenas": [
+    "sunrise sky clouds",
+    "virgin mary statue",
+    "golden hour meadow",
+    "sun rays clouds",
+    "mother child sunset",
+    "woman praying nature",
+    "family walking field",
+    "white roses",
+    "sunrise ocean",
+    "church candles"
+  ],
+  "cta": [
+    "Envie este bom dia para uma *gestante* ou para uma mãe que você ama",
+    "Nossa Senhora do Ó, rogai por nós"
+  ],
+  "cta_falado": "Envie este bom dia agora para uma gestante ou para uma mãe que você ama.",
+  "cta_tipo": "enviar",
+  "legenda": "Bom dia, Deus 🙏 Sexta-feira, 18 de dezembro\n\nHoje é dia de Nossa Senhora do Ó, a Senhora da Expectação, a Mãe que espera Jesus nascer. Faltam 7 dias para o Natal. Envie este bom dia para uma gestante ou para uma mãe que você ama, e escreva nos comentários: Nossa Senhora do Ó, rogai por nós.\n\n#bomdia #bomdiadeus #sextafeira #18dedezembro #nossasenhoradoo #nossasenhora #advento #oracao #candeiadiaria #catolico",
+  "slot": "bomdia",
+  "data": "2026-12-18",
+  "teste": "T6-bom-dia-saudade",
+  "fontes": ["https://en.wikipedia.org/wiki/Expectation_of_the_Blessed_Virgin_Mary", "https://www.calendarr.com/portugal/dia-de-nossa-senhora-do-o/"]
+}
