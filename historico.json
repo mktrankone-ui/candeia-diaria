@@ -1934,5 +1934,47 @@
   "horario_publicacao": "2026-12-17 20:30",
   "metricool_id": 471129757,
   "teste": "T5-novena-de-natal-noite"
+ },
+ {
+  "id": "bomdia-20261218",
+  "data": "2026-12-18",
+  "slot": "bomdia",
+  "serie": "Sexta-feira",
+  "formato": "bom_dia",
+  "tema": "amanhecer",
+  "referencia": "Lucas 1,45",
+  "fundo": "videos",
+  "estilo": "classico",
+  "layout": "baixo",
+  "trilha": "New Dawn (Hopeful)",
+  "voz": "feminina",
+  "cta_tipo": "enviar",
+  "duracao": 55.4,
+  "horario_publicacao": "2026-12-18 06:30",
+  "metricool_id": 472841863,
+  "teste": "T6-bom-dia-saudade",
+  "fontes": [
+   "https://en.wikipedia.org/wiki/Expectation_of_the_Blessed_Virgin_Mary",
+   "https://www.calendarr.com/portugal/dia-de-nossa-senhora-do-o/"
+  ]
+ },
+ {
+  "id": "novena3-20261218-noite",
+  "data": "2026-12-18",
+  "slot": "noite",
+  "serie": "Novena de Natal — dia 3 de 9",
+  "formato": "oracao",
+  "tema": "fe",
+  "referencia": "Mateus 1,20",
+  "fundo": "videos",
+  "estilo": "montserrat",
+  "layout": "baixo",
+  "trilha": "Night Light (Sleepy)",
+  "voz": "masculina",
+  "cta_tipo": "enviar",
+  "duracao": 55.2,
+  "horario_publicacao": "2026-12-18 20:30",
+  "metricool_id": 472863964,
+  "teste": "T5-novena-de-natal-noite"
  }
 ]
