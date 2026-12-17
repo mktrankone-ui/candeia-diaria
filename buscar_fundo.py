@@ -63,6 +63,8 @@ PROIBIDAS = {
     "fruit", "abstract", "digital", "technology", "brain", "intelligence", "artificial", "cyber", "futuristic",
     "fantasy", "particles", "network", "data", "city", "skyline", "skyscraper", "skyscrapers", "building",
     "buildings", "urban", "street", "traffic", "honeymoon", "lovers", "kiss", "wedding dress", "graffiti", "bride", "wedding", "fish", "fishing", "angler", "grapes", "vermicelli", "loaves", "romance", "landmark", "text", "lettering", "sign", "logo", "advertisement", "cartoon", "illustration", "3d", "render", "green screen", "greenscreen", "chroma key", "chroma", "isolated",
+    "crystal ball", "divination", "fortune", "tarot", "occult", "witch", "witchcraft", "astrology", "zodiac", "smudge",
+    "mysticism", "esoteric", "magic", "spell", "gemstone", "monkey", "baboon", "primate", "gelada",
     "tea", "teacup", "still life", "vase", "kissing", "newly wed", "engaged", "zoo", "captivity", "camel", "pylon", "power-line",
 }
 # Palavras genéricas da busca que não servem para confirmar se a mídia tem a ver com o termo.
