@@ -19,18 +19,21 @@
     "Santa Maria, Mãe de Deus, rogai por nós, *pecadores*,",
     "agora e na hora de nossa morte. *Amém*."
   ],
-  "referencia": {"linha": 2, "texto": "Mateus 1,20"},
+  "referencia": {
+    "linha": 2,
+    "texto": "Mateus 1,20"
+  },
   "cenas": [
     "candle light dark",
-    "man thinking nature",
-    "night sky stars",
+    "lonely road sunset",
+    "moon clouds night",
     "path forest light",
     "family walking field",
-    "praying hands rosary",
-    "virgin mary statue",
-    "church candles",
-    "moon clouds night",
-    "starry sky mountains"
+    "rosary hands",
+    "praying hands light",
+    "cathedral light",
+    "sunbeam dark clouds",
+    "milky way"
   ],
   "cta": [
     "Envie para um pai que anda *preocupado* com a família",

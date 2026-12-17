@@ -20,16 +20,19 @@
     "Nossa Senhora do Ó, guardai a minha esperança no vosso *coração*.",
     "Em nome de Jesus, eu Te entrego este dia. *Amém*."
   ],
-  "referencia": {"linha": 3, "texto": "Lucas 1,45"},
+  "referencia": {
+    "linha": 3,
+    "texto": "Lucas 1,45"
+  },
   "cenas": [
     "sunrise sky clouds",
-    "virgin mary statue",
+    "our lady statue",
     "golden hour meadow",
     "sun rays clouds",
     "mother child sunset",
     "woman praying nature",
-    "family walking field",
-    "white roses",
+    "family walking beach sunset",
+    "praying hands rosary",
     "sunrise ocean",
     "church candles"
   ],
@@ -43,5 +46,8 @@
   "slot": "bomdia",
   "data": "2026-12-18",
   "teste": "T6-bom-dia-saudade",
-  "fontes": ["https://en.wikipedia.org/wiki/Expectation_of_the_Blessed_Virgin_Mary", "https://www.calendarr.com/portugal/dia-de-nossa-senhora-do-o/"]
+  "fontes": [
+    "https://en.wikipedia.org/wiki/Expectation_of_the_Blessed_Virgin_Mary",
+    "https://www.calendarr.com/portugal/dia-de-nossa-senhora-do-o/"
+  ]
 }
