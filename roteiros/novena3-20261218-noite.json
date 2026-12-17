@@ -1,7 +1,7 @@
 {
   "id": "novena3-20261218-noite",
   "serie": "Novena de Natal — dia 3 de 9",
-  "tema": "noite",
+  "tema": "fe",
   "trilha_tema": "noite",
   "fundo": "videos",
   "voz": "masculina",
@@ -24,16 +24,16 @@
     "texto": "Mateus 1,20"
   },
   "cenas": [
-    "candle light dark",
+    "candle flame",
     "lonely road sunset",
-    "moon clouds night",
-    "path forest light",
-    "family walking field",
-    "rosary hands",
-    "praying hands light",
-    "cathedral light",
-    "sunbeam dark clouds",
-    "milky way"
+    "night sky stars",
+    "forest path sunlight",
+    "family hug sunset",
+    "rosary",
+    "praying hands",
+    "church candles",
+    "sun rays clouds",
+    "starry sky"
   ],
   "cta": [
     "Envie para um pai que anda *preocupado* com a família",
