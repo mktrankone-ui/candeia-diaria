@@ -1,39 +1,41 @@
 == novena3-20261218-noite
-ok 0 candle flame 159686 | crystal ball, candle, tealight, flame, crystal, gemstone, mineral, stone, incense, smudge stick, altar, meditation, spirituality, divination, fortune telling, ritual, relaxation, warm light, reflection, mysticism
-ok 1 lonely road sunset 6718 | winter, forest, snow, road, aerial, drone, landscape, sunset, twilight, conifer, hill, wilderness, nature, sky, winter-landscape, coniferous-forest, snow-covered, winding-road, tranquility, winter-sunset
-ok 2 cross sunset 23341 | cross, beach, memorial, stone, altar, Christian, religion, faith, prayer, worship, ocean, sea, sunset, dusk, twilight, sand, coast, tree, silhouette, horizon, peaceful, coastal
-ok 3 forest path sunlight 66308 | winter, snow, forest, snowy-forest-trail, trail, tree, conifer, deciduous-tree, sunlight, sunbeam, backlight, footprint, woodland, nature, landscape, outdoors, cold, tranquil, tracking-shot, snow-covered
-ok 4 cross sunset 151593 | chapel, Reifenberg Chapel, church, cross, sunset, dusk, drone, aerial view, countryside, landscape, Germany, Rhineland-Palatinate, Southwest Palatinate, tree, pathway, silhouette, religious, Christian, architecture, evening
-ok 6 praying hands 171043 | man, prayer, praying, faith, spirituality, religion, devotion, meditation, contemplation, hope, clasped hands, closed eyes, upward gaze, profile, close-up, outdoors, coast, palm tree, white shirt, tropical landscape
-ok 8 sun rays clouds 223459 | sunset, boat, sea, ocean, dusk, twilight, sky, water, clouds, beach, horizon, sun, silhouette, nature, landscape, waves, evening, peaceful, scenic, calm
-ok 9 starry sky 1072 | night, star, starry sky, hut, cabin, aurora, polar light, landscape, rocky shore, rock, tide pool, reflection, water, sky, astronomy, nightscape, time-lapse, cloud, horizon, wilderness, yellow glow
+ok 0 candle light 13589 | candle, flame, wick, wax, burning, light, glow, white, bokeh, reflection, tabletop, close-up, minimalism, warm, tranquil, ambiance, decoration, spirituality, fire, night
+ok 1 lonely road sunset 8661 | aerial, drone, winter, snow, road, winding road, forest, conifer, rural, landscape, sunset, mountain, countryside, scenic, travel, twilight, nature, golden hour, snow-covered, rolling hills
+ok 3 forest path sunlight 178711 | forest, woodland, tree, forest-path, dirt-path, sunlight, sunbeam, lens-flare, shadow, green, nature, summer, golden-hour, tranquil, scenic, deciduous-forest, backlight, Netherlands, Drenthe, outdoor
+ok 8 sun rays clouds 206272 | beach, sunset, sky, sea, dusk, ocean, sun, twilight, horizon, water, silhouette, seascape, scenic, boat, clouds, orange, nature, peaceful, tranquil, evening
+ok 9 starry sky 239190 | mountain, mountain range, Japanese Alps, Hotaka, night, starry sky, cloud, cloud layer, summit, rocky, landscape, wilderness, Japan, alpine, twilight, nightscape, dramatic, nature, high altitude, time-lapse
 AVISO: narração pelo edge-tts (não oficial). Cadastre AZURE_SPEECH_KEY antes de monetizar.
-trilha 96 Floating Light (Peaceful)
-[vost#0:0/rawvideo @ 0x5ecd80407bc0] Error submitting a packet to the muxer: Broken pipe
+trilha 464 Night Light (Sleepy)
+[vost#0:0/rawvideo @ 0x55e0f9fd5b40] Error submitting a packet to the muxer: Broken pipe
     Last message repeated 1 times
-[out#0/rawvideo @ 0x5ecd80380d00] Error muxing a packet
-[out#0/rawvideo @ 0x5ecd80380d00] Task finished with error code: -32 (Broken pipe)
-[out#0/rawvideo @ 0x5ecd80380d00] Terminating thread with return code -32 (Broken pipe)
-[vost#0:0/rawvideo @ 0x6066e97f5600] Error submitting a packet to the muxer: Broken pipe
+[out#0/rawvideo @ 0x55e0fa0c6700] Error muxing a packet
+[out#0/rawvideo @ 0x55e0fa0c6700] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x55e0fa0c6700] Terminating thread with return code -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x55f67430fcc0] Error submitting a packet to the muxer: Broken pipe
     Last message repeated 1 times
-[out#0/rawvideo @ 0x6066e97f5280] Error muxing a packet
-[out#0/rawvideo @ 0x6066e97f5280] Task finished with error code: -32 (Broken pipe)
-[out#0/rawvideo @ 0x6066e97f5280] Terminating thread with return code -32 (Broken pipe)
-[vost#0:0/rawvideo @ 0x5e4735790cc0] Error submitting a packet to the muxer: Broken pipe
+[out#0/rawvideo @ 0x55f67430f940] Error muxing a packet
+[out#0/rawvideo @ 0x55f67430f940] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x55f67430f940] Terminating thread with return code -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x5612030d8580] Error submitting a packet to the muxer: Broken pipe
     Last message repeated 1 times
-[out#0/rawvideo @ 0x5e4735790940] Error muxing a packet
-[out#0/rawvideo @ 0x5e4735790940] Task finished with error code: -32 (Broken pipe)
-[vost#0:0/rawvideo @ 0x61d8b47947c0] Error submitting a packet to the muxer: Broken pipe
+[out#0/rawvideo @ 0x5612030d8200] Error muxing a packet
+[out#0/rawvideo @ 0x5612030d8200] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x5612030d8200] Terminating thread with return code -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x56032cfe1480] Error submitting a packet to the muxer: Broken pipe
     Last message repeated 1 times
-[out#0/rawvideo @ 0x61d8b47a4f00] Error muxing a packet
-[out#0/rawvideo @ 0x61d8b47a4f00] Task finished with error code: -32 (Broken pipe)
-[out#0/rawvideo @ 0x61d8b47a4f00] Terminating thread with return code -32 (Broken pipe)
-ok novena3-20261218-noite (55.3s, fundo=videos, voz=pt-BR-AntonioNeural)
+[out#0/rawvideo @ 0x56032cfe1100] Error muxing a packet
+[out#0/rawvideo @ 0x56032cfe1100] Task finished with error code: -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x562208759cc0] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x562208759940] Error muxing a packet
+[out#0/rawvideo @ 0x562208759940] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x562208759940] Terminating thread with return code -32 (Broken pipe)
+ok novena3-20261218-noite (55.2s, fundo=videos, voz=pt-BR-AntonioNeural)
 1 vídeo(s) gerado(s)
-[vost#0:0/rawvideo @ 0x63def00f07c0] Error submitting a packet to the muxer: Broken pipe
+[vost#0:0/rawvideo @ 0x55bff4058580] Error submitting a packet to the muxer: Broken pipe
     Last message repeated 1 times
-[out#0/rawvideo @ 0x63def008ae80] Error muxing a packet
-[out#0/rawvideo @ 0x63def008ae80] Task finished with error code: -32 (Broken pipe)
-[out#0/rawvideo @ 0x63def008ae80] Terminating thread with return code -32 (Broken pipe)
-[out#0/rawvideo @ 0x63def008ae80] Error writing trailer: Broken pipe
-[out#0/rawvideo @ 0x63def008ae80] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x55bff4058200] Error muxing a packet
+[out#0/rawvideo @ 0x55bff4058200] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x55bff4058200] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x55bff4058200] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x55bff4058200] Error closing file: Broken pipe
