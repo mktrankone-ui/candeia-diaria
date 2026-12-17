@@ -1762,5 +1762,41 @@
   "cta_tipo": "enviar",
   "formato": "oracao",
   "motor_voz": "edge"
+ },
+ "bomdia-20261218": {
+  "arquivo": "bomdia-20261218.mp4",
+  "url": "https://raw.githubusercontent.com/mktrankone-ui/candeia-diaria/videos/bomdia-20261218.mp4",
+  "serie": "Sexta-feira",
+  "legenda": "Bom dia, Deus 🙏 Sexta-feira, 18 de dezembro\n\nHoje é dia de Nossa Senhora do Ó, a Senhora da Expectação, a Mãe que espera Jesus nascer. Faltam 7 dias para o Natal. Envie este bom dia para uma gestante ou para uma mãe que você ama, e escreva nos comentários: Nossa Senhora do Ó, rogai por nós.\n\n#bomdia #bomdiadeus #sextafeira #18dedezembro #nossasenhoradoo #nossasenhora #advento #oracao #candeiadiaria #catolico",
+  "duracao": 55.4,
+  "fundo": "videos",
+  "trilha": {
+   "id": 117,
+   "titulo": "New Dawn (Uplifting)",
+   "url": "https://media.snipsound.com/audio/rf_cin02b_new_dawn_uplifting.mp3"
+  },
+  "voz": "pt-BR-ThalitaMultilingualNeural",
+  "tipo_voz": "feminina",
+  "cta_tipo": "enviar",
+  "formato": "bom_dia",
+  "motor_voz": "edge"
+ },
+ "novena3-20261218-noite": {
+  "arquivo": "novena3-20261218-noite.mp4",
+  "url": "https://raw.githubusercontent.com/mktrankone-ui/candeia-diaria/videos/novena3-20261218-noite.mp4",
+  "serie": "Novena de Natal — dia 3 de 9",
+  "legenda": "Novena de Natal 🕯️ Dia 3 de 9\n\nJosé não entendia tudo, mas acordou e fez o que Deus pediu. Hoje rezamos com ele pela nossa família e pelos pais que carregam preocupações em silêncio. Envie para um pai que você ama e escreva AMÉM. Amanhã, às 20:30, o dia 4.\n\n#novenadenatal #novena #saojose #advento #natal #avemaria #oração #catolico #candeiadiaria",
+  "duracao": 55.3,
+  "fundo": "videos",
+  "trilha": {
+   "id": 464,
+   "titulo": "Night Light (Sleepy)",
+   "url": "https://media.snipsound.com/audio/rf_med02a_2_night_light_sleepy.mp3"
+  },
+  "voz": "pt-BR-AntonioNeural",
+  "tipo_voz": "masculina",
+  "cta_tipo": "enviar",
+  "formato": "oracao",
+  "motor_voz": "edge"
  }
 }
