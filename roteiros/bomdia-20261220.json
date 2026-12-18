@@ -1,0 +1,47 @@
+{
+  "id": "bomdia-20261220",
+  "serie": "Domingo",
+  "tema": "amanhecer",
+  "trilha_tema": "amanhecer",
+  "fundo": "videos",
+  "voz": "masculina",
+  "formato": "bom_dia",
+  "estilo": "classico",
+  "layout": "baixo",
+  "rodape": "Bom dia!",
+  "linhas": [
+    "Deus, hoje é domingo, 20 de dezembro: quarto domingo do *Advento*.",
+    "A última vela da coroa se acende, e faltam só 5 dias para o *Natal*.",
+    "Para sempre eu quero cantar o Teu *amor*.",
+    "Prepara a minha casa para receber o Teu *Filho*.",
+    "Que a minha família chegue ao Natal mais *unida*.",
+    "Abençoa a missa deste domingo e quem vai estar à minha *mesa*.",
+    "Maria, que esperou Jesus com amor, ensina-me a *esperar*.",
+    "Em nome de Jesus, eu Te entrego este domingo. *Amém*."
+  ],
+  "referencia": {
+    "linha": 2,
+    "texto": "Salmo 89(88),2"
+  },
+  "cenas": [
+    "sunrise mountains",
+    "candle flame dark",
+    "sun rays clouds",
+    "light through window",
+    "family walking beach sunset",
+    "church interior light",
+    "virgin mary statue",
+    "sunrise cross",
+    "family hug sunset"
+  ],
+  "cta": [
+    "Envie para quem vai passar o *Natal* com você",
+    "Faltam só 5 dias"
+  ],
+  "cta_falado": "Envie este bom dia para quem vai passar o Natal com você.",
+  "cta_tipo": "enviar",
+  "legenda": "Bom dia, Deus 🙏 Domingo, 20 de dezembro\n\nHoje é o quarto domingo do Advento: a última vela da coroa se acende e faltam só 5 dias para o Natal. Envie este bom dia para quem vai passar o Natal com você e escreva AMÉM se rezou comigo.\n\n#bomdia #bomdiadeus #domingo #20dedezembro #advento #coroadoadvento #natal #oracao #candeiadiaria #catolico",
+  "slot": "bomdia",
+  "data": "2026-12-20",
+  "teste": "T6-bom-dia-saudade"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "bomdia-20261219",
+  "serie": "Sábado",
+  "tema": "amanhecer",
+  "trilha_tema": "amanhecer",
+  "fundo": "videos",
+  "voz": "feminina",
+  "formato": "bom_dia",
+  "estilo": "classico",
+  "layout": "centro",
+  "rodape": "Bom dia!",
+  "linhas": [
+    "Deus, sábado, 19 de dezembro, dia de Nossa Senhora: lembro de quem me ensinou a *rezar*.",
+    "Faltam 6 dias para o Natal, e o meu coração Te *agradece*.",
+    "Obrigada pela fé que chegou até mim pelas mãos de quem me *ama*.",
+    "Abençoa a avó, a mãe ou o pai que rezou por mim em *silêncio*.",
+    "Se essa pessoa está longe, cuida dela por mim *hoje*.",
+    "Abençoa a minha casa, o meu trabalho e cada passo deste *sábado*.",
+    "Nossa Senhora, passa à frente de cada um da minha *família*.",
+    "Em nome de Jesus, eu Te entrego este dia. *Amém*."
+  ],
+  "referencia": {
+    "linha": 2,
+    "texto": "2 Timóteo 1,5"
+  },
+  "cenas": [
+    "sunrise mountains",
+    "golden hour meadow",
+    "rosary hands",
+    "elderly woman praying",
+    "person standing ocean sunset",
+    "family walking field",
+    "virgin mary statue",
+    "sunrise cross",
+    "family hug sunset"
+  ],
+  "cta": [
+    "Envie este bom dia para quem te ensinou a *rezar*",
+    "Essa pessoa vai sorrir ao receber"
+  ],
+  "cta_falado": "Envie este bom dia agora para quem te ensinou a rezar.",
+  "cta_tipo": "enviar",
+  "legenda": "Bom dia, Deus 🙏 Sábado, 19 de dezembro\n\nSábado é dia de Nossa Senhora, e faltam 6 dias para o Natal. Quem te ensinou a rezar? A avó, a mãe, o pai, uma madrinha… Envie este bom dia para essa pessoa agora e escreva AMÉM se rezou comigo.\n\n#bomdia #bomdiadeus #sabado #19dedezembro #nossasenhora #advento #natal #oracao #candeiadiaria #catolico",
+  "slot": "bomdia",
+  "data": "2026-12-19",
+  "teste": "T6-bom-dia-saudade"
+}

@@ -1,0 +1,48 @@
+{
+  "id": "novena4-20261219-noite",
+  "serie": "Novena de Natal — dia 4 de 9",
+  "tema": "nossa_senhora",
+  "trilha_tema": "noite",
+  "fundo": "videos",
+  "voz": "masculina",
+  "formato": "oracao",
+  "estilo": "poppins",
+  "layout": "centro",
+  "linhas": [
+    "Dia 4 da Novena de Natal: reze comigo com Maria, que foi *visitar* Isabel.",
+    "Grávida, ela subiu as montanhas para cuidar de quem *precisava*.",
+    "Senhor, faz de mim alguém que chega para *ajudar*.",
+    "Lembra-me de quem está sozinho, esperando uma *visita*.",
+    "Que nestes dias eu leve Jesus para dentro de cada *casa*.",
+    "Ave Maria, cheia de graça, o Senhor é *convosco*.",
+    "Bendita sois vós entre as mulheres, e bendito é o fruto do vosso ventre, *Jesus*.",
+    "Santa Maria, Mãe de Deus, rogai por nós, pecadores, agora e na hora da nossa *morte*.",
+    "Por Cristo, nosso Senhor, *amém*."
+  ],
+  "referencia": {
+    "linha": 1,
+    "texto": "Lucas 1,39"
+  },
+  "cenas": [
+    "mountain path sunrise",
+    "woman walking mountain",
+    "hands holding",
+    "elderly hands",
+    "family hug sunset",
+    "virgin mary statue",
+    "rosary hands",
+    "church candles",
+    "candle light dark",
+    "night sky stars"
+  ],
+  "cta": [
+    "Envie para alguém que precisa de uma *visita* sua",
+    "Amanhã, 20:30: dia 5 e a quarta vela"
+  ],
+  "cta_falado": "Envie esta novena para alguém que você precisa visitar antes do Natal. Amanhã é o dia cinco.",
+  "cta_tipo": "enviar",
+  "legenda": "Novena de Natal 🕯️ Dia 4 de 9\n\nMaria, grávida, subiu as montanhas para cuidar de Isabel. Hoje pedimos um coração que vai ao encontro de quem está sozinho. Envie para alguém que precisa de uma visita sua antes do Natal e escreva AMÉM. Amanhã, às 20:30, o dia 5 e a quarta vela do Advento.\n\n#novenadenatal #novena #advento #natal #nossasenhora #avemaria #oração #catolico #candeiadiaria",
+  "slot": "noite",
+  "data": "2026-12-19",
+  "teste": "T5-novena-de-natal-noite"
+}

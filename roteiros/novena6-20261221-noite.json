@@ -1,0 +1,48 @@
+{
+  "id": "novena6-20261221-noite",
+  "serie": "Novena de Natal — dia 6 de 9",
+  "tema": "noite",
+  "trilha_tema": "noite",
+  "fundo": "videos",
+  "voz": "feminina",
+  "formato": "oracao",
+  "estilo": "poppins",
+  "layout": "baixo",
+  "linhas": [
+    "Dia 6 da Novena de Natal: reze comigo por quem não tem onde *ficar*.",
+    "Em Belém, não havia lugar para eles na *hospedaria*.",
+    "Senhor, abre espaço no meu coração para Te *receber*.",
+    "Cuida de quem vai passar este Natal sem casa ou longe da *família*.",
+    "E me dá mãos abertas para *acolher*.",
+    "Ave Maria, cheia de graça, o Senhor é *convosco*.",
+    "Bendita sois vós entre as mulheres, e bendito é o fruto do vosso ventre, *Jesus*.",
+    "Santa Maria, Mãe de Deus, rogai por nós, pecadores, agora e na hora da nossa *morte*.",
+    "Por Cristo, nosso Senhor, *amém*."
+  ],
+  "referencia": {
+    "linha": 1,
+    "texto": "Lucas 2,7"
+  },
+  "cenas": [
+    "candle light dark",
+    "night lake moon",
+    "light through window",
+    "lonely road sunset",
+    "hands holding",
+    "virgin mary statue",
+    "rosary hands",
+    "church candles",
+    "starry sky mountains",
+    "candle flame dark"
+  ],
+  "cta": [
+    "Envie para quem sempre abre a *porta* para você",
+    "Amanhã, 20:30: dia 7"
+  ],
+  "cta_falado": "Envie esta novena para quem sempre abre a porta da casa para você. Amanhã é o dia sete.",
+  "cta_tipo": "enviar",
+  "legenda": "Novena de Natal 🕯️ Dia 6 de 9\n\nEm Belém não havia lugar para eles. Hoje rezamos por quem vai passar o Natal sem casa ou longe da família, e pedimos um coração que acolhe. Envie para quem sempre abre a porta da casa para você e escreva AMÉM. Amanhã, às 20:30, o dia 7.\n\n#novenadenatal #novena #advento #natal #belem #avemaria #oração #catolico #candeiadiaria",
+  "slot": "noite",
+  "data": "2026-12-21",
+  "teste": "T5-novena-de-natal-noite"
+}

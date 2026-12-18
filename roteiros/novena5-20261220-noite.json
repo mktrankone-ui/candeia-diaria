@@ -1,0 +1,48 @@
+{
+  "id": "novena5-20261220-noite",
+  "serie": "Novena de Natal — dia 5 de 9",
+  "tema": "noite",
+  "trilha_tema": "noite",
+  "fundo": "videos",
+  "voz": "feminina",
+  "formato": "oracao",
+  "estilo": "montserrat",
+  "layout": "centro",
+  "linhas": [
+    "Dia 5 da Novena de Natal: acenda comigo a *quarta* vela do Advento.",
+    "Agora a coroa está completa, e o Natal está *chegando*.",
+    "Senhor, Tu escolheste nascer na pequena *Belém*.",
+    "Olha para o que em mim é pequeno e *cansado*.",
+    "Que esta luz entre onde ainda está *escuro*.",
+    "Ave Maria, cheia de graça, o Senhor é *convosco*.",
+    "Bendita sois vós entre as mulheres, e bendito é o fruto do vosso ventre, *Jesus*.",
+    "Santa Maria, Mãe de Deus, rogai por nós, pecadores, agora e na hora da nossa *morte*.",
+    "Vem, Senhor Jesus. *Amém*."
+  ],
+  "referencia": {
+    "linha": 2,
+    "texto": "Miqueias 5,1"
+  },
+  "cenas": [
+    "candle flame dark",
+    "church candles",
+    "starry sky mountains",
+    "man thinking nature",
+    "sunbeam dark clouds",
+    "virgin mary statue",
+    "rosary hands",
+    "praying hands light",
+    "candle light",
+    "night sky stars"
+  ],
+  "cta": [
+    "Envie esta vela para quem precisa de *luz*",
+    "Amanhã, 20:30: dia 6"
+  ],
+  "cta_falado": "Envie esta vela para alguém que precisa de luz e volte amanhã para o dia seis.",
+  "cta_tipo": "enviar",
+  "legenda": "Novena de Natal 🕯️ Dia 5 de 9 • 4º Domingo do Advento\n\nHoje se acende a quarta vela: a coroa está completa. Jesus escolheu nascer na pequena Belém, e entra também no que em nós é pequeno e cansado. Envie esta vela para alguém que precisa de luz e escreva AMÉM se acendeu comigo. Amanhã, às 20:30, o dia 6.\n\n#novenadenatal #novena #advento #coroadoadvento #natal #avemaria #oração #catolico #candeiadiaria",
+  "slot": "noite",
+  "data": "2026-12-20",
+  "teste": "T5-novena-de-natal-noite"
+}

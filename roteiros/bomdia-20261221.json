@@ -1,0 +1,47 @@
+{
+  "id": "bomdia-20261221",
+  "serie": "Segunda-feira",
+  "tema": "amanhecer",
+  "trilha_tema": "amanhecer",
+  "fundo": "videos",
+  "voz": "masculina",
+  "formato": "bom_dia",
+  "estilo": "classico",
+  "layout": "centro",
+  "rodape": "Bom dia!",
+  "linhas": [
+    "Deus, segunda, 21 de dezembro: faltam 4 dias para o Natal e eu penso em quem se *afastou*.",
+    "Obrigado por mais uma manhã e por mais uma *chance*.",
+    "Há alguém de quem eu sinto falta, e o orgulho ficou no *meio*.",
+    "Dá-me coragem para dar o primeiro *passo*.",
+    "Ensina-me a perdoar como Tu me *perdoas*.",
+    "Abençoa o meu trabalho e a minha casa nesta *semana* de Natal.",
+    "Nossa Senhora, ajuda a juntar de novo o que se *quebrou*.",
+    "Em nome de Jesus, eu Te entrego este dia. *Amém*."
+  ],
+  "referencia": {
+    "linha": 4,
+    "texto": "Colossenses 3,13"
+  },
+  "cenas": [
+    "sunrise ocean",
+    "sunrise field",
+    "man thinking nature",
+    "person walking road sunrise",
+    "sun rays clouds",
+    "golden hour meadow",
+    "virgin mary statue",
+    "friends hug",
+    "sunrise mountains"
+  ],
+  "cta": [
+    "Envie este bom dia para quem você sente *falta*",
+    "Pode ser o primeiro passo"
+  ],
+  "cta_falado": "Envie este bom dia para essa pessoa de quem você sente falta. Pode ser o primeiro passo.",
+  "cta_tipo": "enviar",
+  "legenda": "Bom dia, Deus 🙏 Segunda-feira, 21 de dezembro\n\nFaltam 4 dias para o Natal. Tem alguém de quem você se afastou e sente falta? Envie este bom dia para essa pessoa: pode ser o primeiro passo. Escreva AMÉM se rezou comigo.\n\n#bomdia #bomdiadeus #segundafeira #21dedezembro #advento #natal #perdao #oracao #candeiadiaria #catolico",
+  "slot": "bomdia",
+  "data": "2026-12-21",
+  "teste": "T6-bom-dia-saudade"
+}
