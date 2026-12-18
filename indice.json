@@ -1798,5 +1798,113 @@
   "cta_tipo": "enviar",
   "formato": "oracao",
   "motor_voz": "edge"
+ },
+ "bomdia-20261219": {
+  "arquivo": "bomdia-20261219.mp4",
+  "url": "https://raw.githubusercontent.com/mktrankone-ui/candeia-diaria/videos/bomdia-20261219.mp4",
+  "serie": "Sábado",
+  "legenda": "Bom dia, Deus 🙏 Sábado, 19 de dezembro\n\nSábado é dia de Nossa Senhora, e faltam 6 dias para o Natal. Quem te ensinou a rezar? A avó, a mãe, o pai, uma madrinha… Envie este bom dia para essa pessoa agora e escreva AMÉM se rezou comigo.\n\n#bomdia #bomdiadeus #sabado #19dedezembro #nossasenhora #advento #natal #oracao #candeiadiaria #catolico",
+  "duracao": 44.4,
+  "fundo": "videos",
+  "trilha": {
+   "id": 119,
+   "titulo": "New Dawn (Inspiring)",
+   "url": "https://media.snipsound.com/audio/rf_cin02c_new_dawn_inspiring.mp3"
+  },
+  "voz": "pt-BR-ThalitaMultilingualNeural",
+  "tipo_voz": "feminina",
+  "cta_tipo": "enviar",
+  "formato": "bom_dia",
+  "motor_voz": "edge"
+ },
+ "bomdia-20261220": {
+  "arquivo": "bomdia-20261220.mp4",
+  "url": "https://raw.githubusercontent.com/mktrankone-ui/candeia-diaria/videos/bomdia-20261220.mp4",
+  "serie": "Domingo",
+  "legenda": "Bom dia, Deus 🙏 Domingo, 20 de dezembro\n\nHoje é o quarto domingo do Advento: a última vela da coroa se acende e faltam só 5 dias para o Natal. Envie este bom dia para quem vai passar o Natal com você e escreva AMÉM se rezou comigo.\n\n#bomdia #bomdiadeus #domingo #20dedezembro #advento #coroadoadvento #natal #oracao #candeiadiaria #catolico",
+  "duracao": 41.8,
+  "fundo": "videos",
+  "trilha": {
+   "id": 119,
+   "titulo": "New Dawn (Inspiring)",
+   "url": "https://media.snipsound.com/audio/rf_cin02c_new_dawn_inspiring.mp3"
+  },
+  "voz": "pt-BR-AntonioNeural",
+  "tipo_voz": "masculina",
+  "cta_tipo": "enviar",
+  "formato": "bom_dia",
+  "motor_voz": "edge"
+ },
+ "bomdia-20261221": {
+  "arquivo": "bomdia-20261221.mp4",
+  "url": "https://raw.githubusercontent.com/mktrankone-ui/candeia-diaria/videos/bomdia-20261221.mp4",
+  "serie": "Segunda-feira",
+  "legenda": "Bom dia, Deus 🙏 Segunda-feira, 21 de dezembro\n\nFaltam 4 dias para o Natal. Tem alguém de quem você se afastou e sente falta? Envie este bom dia para essa pessoa: pode ser o primeiro passo. Escreva AMÉM se rezou comigo.\n\n#bomdia #bomdiadeus #segundafeira #21dedezembro #advento #natal #perdao #oracao #candeiadiaria #catolico",
+  "duracao": 46.1,
+  "fundo": "videos",
+  "trilha": {
+   "id": 114,
+   "titulo": "Horizon Line (Hopeful)",
+   "url": "https://media.snipsound.com/audio/rf_cin02a_2_horizon_line_hopeful.mp3"
+  },
+  "voz": "pt-BR-AntonioNeural",
+  "tipo_voz": "masculina",
+  "cta_tipo": "enviar",
+  "formato": "bom_dia",
+  "motor_voz": "edge"
+ },
+ "novena4-20261219-noite": {
+  "arquivo": "novena4-20261219-noite.mp4",
+  "url": "https://raw.githubusercontent.com/mktrankone-ui/candeia-diaria/videos/novena4-20261219-noite.mp4",
+  "serie": "Novena de Natal — dia 4 de 9",
+  "legenda": "Novena de Natal 🕯️ Dia 4 de 9\n\nMaria, grávida, subiu as montanhas para cuidar de Isabel. Hoje pedimos um coração que vai ao encontro de quem está sozinho. Envie para alguém que precisa de uma visita sua antes do Natal e escreva AMÉM. Amanhã, às 20:30, o dia 5 e a quarta vela do Advento.\n\n#novenadenatal #novena #advento #natal #nossasenhora #avemaria #oração #catolico #candeiadiaria",
+  "duracao": 55.7,
+  "fundo": "videos",
+  "trilha": {
+   "id": 465,
+   "titulo": "Drifting Off (Calm)",
+   "url": "https://media.snipsound.com/audio/rf_med02b_drifting_off_calm.mp3"
+  },
+  "voz": "pt-BR-AntonioNeural",
+  "tipo_voz": "masculina",
+  "cta_tipo": "enviar",
+  "formato": "oracao",
+  "motor_voz": "edge"
+ },
+ "novena5-20261220-noite": {
+  "arquivo": "novena5-20261220-noite.mp4",
+  "url": "https://raw.githubusercontent.com/mktrankone-ui/candeia-diaria/videos/novena5-20261220-noite.mp4",
+  "serie": "Novena de Natal — dia 5 de 9",
+  "legenda": "Novena de Natal 🕯️ Dia 5 de 9 • 4º Domingo do Advento\n\nHoje se acende a quarta vela: a coroa está completa. Jesus escolheu nascer na pequena Belém, e entra também no que em nós é pequeno e cansado. Envie esta vela para alguém que precisa de luz e escreva AMÉM se acendeu comigo. Amanhã, às 20:30, o dia 6.\n\n#novenadenatal #novena #advento #coroadoadvento #natal #avemaria #oração #catolico #candeiadiaria",
+  "duracao": 47.2,
+  "fundo": "videos",
+  "trilha": {
+   "id": 96,
+   "titulo": "Floating Light (Peaceful)",
+   "url": "https://media.snipsound.com/audio/rf_amb01a_floating_light_peaceful.mp3"
+  },
+  "voz": "pt-BR-ThalitaMultilingualNeural",
+  "tipo_voz": "feminina",
+  "cta_tipo": "enviar",
+  "formato": "oracao",
+  "motor_voz": "edge"
+ },
+ "novena6-20261221-noite": {
+  "arquivo": "novena6-20261221-noite.mp4",
+  "url": "https://raw.githubusercontent.com/mktrankone-ui/candeia-diaria/videos/novena6-20261221-noite.mp4",
+  "serie": "Novena de Natal — dia 6 de 9",
+  "legenda": "Novena de Natal 🕯️ Dia 6 de 9\n\nEm Belém não havia lugar para eles. Hoje rezamos por quem vai passar o Natal sem casa ou longe da família, e pedimos um coração que acolhe. Envie para quem sempre abre a porta da casa para você e escreva AMÉM. Amanhã, às 20:30, o dia 7.\n\n#novenadenatal #novena #advento #natal #belem #avemaria #oração #catolico #candeiadiaria",
+  "duracao": 49.9,
+  "fundo": "videos",
+  "trilha": {
+   "id": 464,
+   "titulo": "Night Light (Sleepy)",
+   "url": "https://media.snipsound.com/audio/rf_med02a_2_night_light_sleepy.mp3"
+  },
+  "voz": "pt-BR-ThalitaMultilingualNeural",
+  "tipo_voz": "feminina",
+  "cta_tipo": "enviar",
+  "formato": "oracao",
+  "motor_voz": "edge"
  }
 }
