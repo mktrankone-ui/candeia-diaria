@@ -19,23 +19,31 @@
     "Abençoa a minha família, o meu serviço e os meus *caminhos*.",
     "Santa Francisca Cabrini, rogai por nós. Em nome de Jesus, *amém*."
   ],
-  "referencia": {"linha": 2, "texto": "Salmo 121(120),8"},
+  "referencia": {
+    "linha": 2,
+    "texto": "Salmo 121(120),8"
+  },
   "cenas": [
-    "sunrise mountains",
-    "golden hour meadow",
     "road mountains sunrise",
+    "golden hour meadow",
+    "morning mist lake",
     "church interior light",
     "person walking road sunrise",
-    "candle light",
-    "family walking field",
+    "sunrise sky clouds",
+    "path forest light",
     "sunrise cross",
     "family hug sunset"
   ],
-  "cta": ["Envie para quem vai *viajar* neste Natal", "ou para quem mora longe de você"],
+  "cta": [
+    "Envie para quem vai *viajar* neste Natal",
+    "ou para quem mora longe de você"
+  ],
   "cta_falado": "Envie este bom dia para quem vai viajar neste Natal, ou para quem mora longe de você.",
   "cta_tipo": "enviar",
   "legenda": "Bom dia, Deus 🙏 Terça-feira, 22 de dezembro\n\nFaltam 3 dias para o Natal, e muita gente está na estrada para rever a família. Hoje é dia de Santa Francisca Cabrini, padroeira dos migrantes. Envie este bom dia para quem vai viajar ou para quem mora longe de você e escreva AMÉM se rezou comigo.\n\n#bomdia #bomdiadeus #tercafeira #22dedezembro #santafranciscacabrini #advento #natal #oracao #candeiadiaria #catolico",
-  "fontes": ["https://www.vaticannews.va/en/saints/12/22.html"],
+  "fontes": [
+    "https://www.vaticannews.va/en/saints/12/22.html"
+  ],
   "slot": "bomdia",
   "data": "2026-12-22"
 }
