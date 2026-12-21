@@ -1,0 +1,42 @@
+{
+  "id": "novena7-20261222-noite",
+  "serie": "Novena de Natal — dia 7 de 9",
+  "tema": "noite",
+  "trilha_tema": "noite",
+  "fundo": "videos",
+  "voz": "masculina",
+  "formato": "oracao",
+  "estilo": "montserrat",
+  "layout": "baixo",
+  "linhas": [
+    "Dia 7 da Novena de Natal: reze comigo por quem trabalha enquanto os outros *dormem*.",
+    "Os pastores passavam a noite acordados, cuidando do *rebanho*.",
+    "Foi a eles que o anjo anunciou primeiro uma grande *alegria*.",
+    "Senhor, visita quem vai passar o Natal *trabalhando*.",
+    "Dá força a quem cuida dos doentes e a quem vigia na *madrugada*.",
+    "Ave Maria, cheia de graça, o Senhor é *convosco*.",
+    "Bendita sois vós entre as mulheres, e bendito é o fruto do vosso ventre, *Jesus*.",
+    "Santa Maria, Mãe de Deus, rogai por nós, pecadores, agora e na hora da nossa *morte*.",
+    "Por Cristo, nosso Senhor, *amém*."
+  ],
+  "referencia": {"linha": 2, "texto": "Lucas 2,10"},
+  "cenas": [
+    "night sky stars",
+    "sheep field sunset",
+    "sun rays clouds",
+    "candle light dark",
+    "hands holding",
+    "virgin mary statue",
+    "rosary hands",
+    "church candles",
+    "moon clouds night",
+    "starry sky mountains"
+  ],
+  "cta": ["Envie para quem vai *trabalhar* no Natal", "Amanhã, 20:30: dia 8"],
+  "cta_falado": "Envie esta novena para alguém que vai trabalhar neste Natal. Amanhã é o dia oito.",
+  "cta_tipo": "enviar",
+  "legenda": "Novena de Natal 🕯️ Dia 7 de 9\n\nOs pastores estavam trabalhando de noite quando receberam a notícia do nascimento de Jesus. Hoje rezamos por quem vai passar o Natal de plantão: enfermeiros, vigias, motoristas e tantos outros. Envie para alguém que vai trabalhar no Natal e escreva AMÉM. Amanhã, às 20:30, o dia 8.\n\n#novenadenatal #novena #advento #natal #pastores #avemaria #oração #catolico #candeiadiaria",
+  "slot": "noite",
+  "data": "2026-12-22",
+  "teste": "T5-novena-de-natal-noite"
+}

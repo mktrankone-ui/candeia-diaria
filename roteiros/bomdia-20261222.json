@@ -1,0 +1,41 @@
+{
+  "id": "bomdia-20261222",
+  "serie": "Terça-feira",
+  "tema": "amanhecer",
+  "trilha_tema": "amanhecer",
+  "fundo": "videos",
+  "voz": "feminina",
+  "formato": "bom_dia",
+  "estilo": "classico",
+  "layout": "baixo",
+  "rodape": "Bom dia!",
+  "linhas": [
+    "Deus, terça, 22 de dezembro: faltam 3 dias para o Natal e eu rezo por quem está na *estrada*.",
+    "Obrigada por este novo dia e por quem está voltando para *casa*.",
+    "Guarda a saída e a chegada de cada pessoa que eu *amo*.",
+    "Hoje a Igreja lembra Santa Francisca Cabrini, padroeira dos *migrantes*.",
+    "Por ela, eu Te peço por quem foi viver longe em busca de *trabalho*.",
+    "Que ninguém se sinta esquecido nesta semana de *Natal*.",
+    "Abençoa a minha família, o meu serviço e os meus *caminhos*.",
+    "Santa Francisca Cabrini, rogai por nós. Em nome de Jesus, *amém*."
+  ],
+  "referencia": {"linha": 2, "texto": "Salmo 121(120),8"},
+  "cenas": [
+    "sunrise mountains",
+    "golden hour meadow",
+    "road mountains sunrise",
+    "church interior light",
+    "person walking road sunrise",
+    "candle light",
+    "family walking field",
+    "sunrise cross",
+    "family hug sunset"
+  ],
+  "cta": ["Envie para quem vai *viajar* neste Natal", "ou para quem mora longe de você"],
+  "cta_falado": "Envie este bom dia para quem vai viajar neste Natal, ou para quem mora longe de você.",
+  "cta_tipo": "enviar",
+  "legenda": "Bom dia, Deus 🙏 Terça-feira, 22 de dezembro\n\nFaltam 3 dias para o Natal, e muita gente está na estrada para rever a família. Hoje é dia de Santa Francisca Cabrini, padroeira dos migrantes. Envie este bom dia para quem vai viajar ou para quem mora longe de você e escreva AMÉM se rezou comigo.\n\n#bomdia #bomdiadeus #tercafeira #22dedezembro #santafranciscacabrini #advento #natal #oracao #candeiadiaria #catolico",
+  "fontes": ["https://www.vaticannews.va/en/saints/12/22.html"],
+  "slot": "bomdia",
+  "data": "2026-12-22"
+}
