@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-14",
+ "atualizado_em": "2026-12-21",
  "horarios": {
   "bomdia": "06:30 do próprio dia",
   "noite": "20:30",
@@ -113,7 +113,12 @@
   "Noite no TK por formato (acumulado): terço mediana 213 (5), oração temática 183 (9, vela do Advento 354/178/184), tradicional 147 (15), história 144 (5). Pesos: terço 1,0→1,2; oração 1,0→1,2; história 0,7→0,5. A história de 07/12 (Bernadette) saiu com 77 s, contra a regra de até 50 s; a de 50 s (Loreto 10/12) fez 144, também abaixo da noite.",
   "IG: 10/12 bom dia teve 7 views (alcance 5), 12/12 Guadalupe 2 views (alcance 2) e Loreto 16 — mesmo padrão do 27/11 (alcance 4). Já são 4 Reels quase sem entrega. Fernando precisa abrir esses Reels no app e o Status da conta.",
   "Concorrência 14/12: TikTok segue bloqueando a leitura dos perfis e das tags (3ª semana) e não há Chrome do Fernando na execução. Sinal de busca: o TikTok tem páginas de tag como 'o que fazer quando esquecer um dia da novena' e '1º dia da novena com a família' — novena dia a dia é hábito de busca e de retorno. Novena de Natal (16 a 24/12) é tradição forte no Brasil (Santuário de Aparecida publica um dia por dia).",
-  "Calendário 14–21/12: 16/12 começa a Novena de Natal (até 24/12); 17/12 começam as antífonas do Ó; 18/12 N. Sra. do Ó (Expectação do Parto); 20/12 4º Domingo do Advento (4ª vela, fecha a série 'Acenda a vela comigo'); 24/12 véspera e 25/12 Natal (especiais: o padrão diz que festa grande popular passa de 500)."
+  "Calendário 14–21/12: 16/12 começa a Novena de Natal (até 24/12); 17/12 começam as antífonas do Ó; 18/12 N. Sra. do Ó (Expectação do Parto); 20/12 4º Domingo do Advento (4ª vela, fecha a série 'Acenda a vela comigo'); 24/12 véspera e 25/12 Natal (especiais: o padrão diz que festa grande popular passa de 500).",
+  "21/12 (8ª análise): SEM DADOS. O Metricool devolveu zero linhas para TikTok e Instagram da marca 7738266 (período todo e últimos 7 dias) e a marca não aparece mais em getBrandSettings (só 'syvensistemas'). Pesos, horários e 'evitar' ficam como em 14/12: nada foi mudado por falta de números.",
+  "21/12: publicação parada desde 18/12 20:30. Erro nas duas redes: 'You have reached your Metricool account limit'. Não saíram: novena dias 3, 4 e 5 e bom dias de 19, 20 e 21/12. Último publicado: bom dia de 18/12. Provável queda para o plano Free (1 marca ativa, a mais antiga; até 20 posts por mês; as outras ficam ocultas, não apagadas, segundo a ajuda do Metricool). Não dá para confirmar o plano daqui.",
+  "Produção diária, enquanto isso: antes de gerar e agendar, conferir se a marca 7738266 voltou em getBrandSettings e se os posts recentes em getScheduledPosts estão PUBLISHED e não ERROR. Agendamento aceito não garante publicação. Se continuar parado, avisar o Fernando. Na volta, seguir do dia atual: não publicar em lote os bom dias vencidos nem os dias atrasados da novena.",
+  "Concorrência 21/12: 4ª semana sem números (TikTok bloqueia a leitura automática; sem o Chrome do Fernando). Só sinal de busca: existem páginas de tag do TikTok 'Bom Dia 25 Natal', 'Frases De Bom Dia Na Véspera De Natal' e 'Feliz Natal Menino Jesus Bom Dia' — combina com bom dia de Natal com a data na 1ª frase (T7).",
+  "Calendário 22/12–01/01: 24/12 (qui) véspera e dia 9 da novena; 25/12 (sex) Natal; 27/12 (dom) Sagrada Família; 31/12 (qui) último dia do ano; 01/01 (sex) Santa Maria, Mãe de Deus."
  ],
  "pesos_voz": {
   "feminina": 1.2,
@@ -177,19 +182,30 @@
    "id": "T5-novena-de-natal-noite",
    "inicio": "2026-12-16",
    "fim": "2026-12-24",
-   "status": "ativo",
+   "status": "interrompido (publicação parada desde 18/12 20:30); retomar no dia corrente se voltar até 24/12",
    "o_que": "Na noite (20:30) de 16 a 24/12, série 'Novena de Natal — dia X de 9' (formato 'oracao', 45–55 s): 1ª frase falada e capa com 'Dia X da Novena de Natal: reze comigo' + o tema do dia (ex.: esperar com Maria, José, os pastores, a manjedoura); 1 pedido curto rezado e uma Ave-Maria; fechamento com envio para uma pessoa concreta e convite para voltar amanhã ('amanhã é o dia X+1'). Voz feminina em pelo menos 6 dos 9, fundo vídeos. Texto próprio (não copiar a novena de Aparecida nem de outros). Em 20/12 a vela do Advento entra no dia 5 da novena em vez de vídeo separado. Nada de 'se não rezar todos os dias…'.",
    "por_que": "Tradicional solta na noite falhou (T3, mediana 137,5). As noites que passaram de 180 foram da série da vela do Advento (354, 178, 184) e o terço (mediana 213): conteúdo em sequência dá motivo para voltar e seguir. Seguidores vêm de share + continuidade (22/11, 29/11, 08/12). A Novena de Natal é a tradição de dezembro mais forte no Brasil e tem busca no TikTok.",
-   "como_medir": "Em 21/12 (dias 1 a 5) e em 28/12 (completa): mediana de views TK das noites da novena (meta >=180; noite está em 147), shares (meta mediana >=2; noite está em ~0–1) e seguidores/dia de 16 a 21/12 (meta >=3,5; semana 07–13/12 foi 3,3)."
+   "como_medir": "Em 21/12 (dias 1 a 5) e em 28/12 (completa): mediana de views TK das noites da novena (meta >=180; noite está em 147), shares (meta mediana >=2; noite está em ~0–1) e seguidores/dia de 16 a 21/12 (meta >=3,5; semana 07–13/12 foi 3,3).",
+   "resultado": "SEM MEDIÇÃO em 21/12: só os dias 1 e 2 foram publicados (16 e 17/12) e o Metricool não devolveu números. Dias 3, 4 e 5 não saíram. Medir em 28/12 apenas os publicados."
   },
   {
    "id": "T6-bom-dia-saudade",
    "inicio": "2026-12-15",
    "fim": "2026-12-21",
-   "status": "ativo",
+   "status": "interrompido, aguardando dados",
    "o_que": "Nos bom dias sem festa grande popular (15, 16, 17, 19 e 21/12), a 1ª frase falada junta data + contagem curta + uma pessoa afetiva concreta ('Deus, hoje é terça, 15 de dezembro. Faltam 10 dias para o Natal e eu penso em quem eu amo e está longe'). Variar o destinatário: saudade, quem está longe, quem vai passar o primeiro Natal sem alguém, a mãe/avó. CTA falado: 'envie este bom dia para essa pessoa agora'. Voz feminina + fundo vídeos em pelo menos 4 dos 7 bom dias. Nos dias de festa popular (18/12 N. Sra. do Ó; 20/12 4º Domingo do Advento) o nome da festa vem na 1ª frase, como no T1.",
    "por_que": "Os bom dias com 478+ views são festa popular OU marco + pessoa afetiva concreta; o da saudade (10/12, 478, fem + vídeos) foi o único dos 3 da contagem que passou de 400. Fem + vídeos tem mediana 260 no bom dia (10 vídeos) contra ~190–200 nas outras combinações.",
-   "como_medir": "Em 21/12: mediana de views TK dos bom dias da semana (meta >=220; esta semana 167) e quantos passam de 500 (meta >=1). Comparar os bom dias de saudade com os de festa e fem+vídeos com o resto."
+   "como_medir": "Em 21/12: mediana de views TK dos bom dias da semana (meta >=220; esta semana 167) e quantos passam de 500 (meta >=1). Comparar os bom dias de saudade com os de festa e fem+vídeos com o resto.",
+   "resultado": "SEM MEDIÇÃO em 21/12: publicados os bom dias de 15, 16, 17 e 18/12; 19, 20 e 21/12 não saíram. Avaliar os 4 publicados em 28/12, se os dados voltarem."
+  },
+  {
+   "id": "T7-natal-especial",
+   "inicio": "2026-12-24",
+   "fim": "2026-12-25",
+   "status": "ativo, depende de a publicação voltar",
+   "o_que": "Dois especiais nos horários normais: 24/12 20:30 (dia 9 da novena, véspera de Natal) e 25/12 06:30 (bom dia de Natal). Nome da festa e data na 1ª frase falada e na capa ('Deus, hoje é 25 de dezembro: é Natal'), 43–55 s, voz feminina + fundo vídeos, envio para uma pessoa concreta (quem está longe ou de quem sente saudade) e uma jaculatória curta para comentar.",
+   "por_que": "Hipótese da análise de 14/12: os 5 vídeos do TK acima de 500 views são bom dias de festa ou devoção popular (Imaculada 770, Santa Luzia 622, Cristo Rei 615, Todos os Santos 605, Sábado de N. Sra. 504). Natal é a festa mais popular do ano. Não vem de dados novos.",
+   "como_medir": "Em 28/12: views TK de cada um (meta >500), shares (meta >=15) e seguidores ganhos em 24–26/12 contra 3,3/dia (semana 07–13/12). Ler com cuidado: o perfil terá passado dias sem postar."
   }
  ]
 }
