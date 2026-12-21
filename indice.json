@@ -1906,5 +1906,41 @@
   "cta_tipo": "enviar",
   "formato": "oracao",
   "motor_voz": "edge"
+ },
+ "bomdia-20261222": {
+  "arquivo": "bomdia-20261222.mp4",
+  "url": "https://raw.githubusercontent.com/mktrankone-ui/candeia-diaria/videos/bomdia-20261222.mp4",
+  "serie": "Terça-feira",
+  "legenda": "Bom dia, Deus 🙏 Terça-feira, 22 de dezembro\n\nFaltam 3 dias para o Natal, e muita gente está na estrada para rever a família. Hoje é dia de Santa Francisca Cabrini, padroeira dos migrantes. Envie este bom dia para quem vai viajar ou para quem mora longe de você e escreva AMÉM se rezou comigo.\n\n#bomdia #bomdiadeus #tercafeira #22dedezembro #santafranciscacabrini #advento #natal #oracao #candeiadiaria #catolico",
+  "duracao": 48.6,
+  "fundo": "videos",
+  "trilha": {
+   "id": 119,
+   "titulo": "New Dawn (Inspiring)",
+   "url": "https://media.snipsound.com/audio/rf_cin02c_new_dawn_inspiring.mp3"
+  },
+  "voz": "pt-BR-ThalitaMultilingualNeural",
+  "tipo_voz": "feminina",
+  "cta_tipo": "enviar",
+  "formato": "bom_dia",
+  "motor_voz": "edge"
+ },
+ "novena7-20261222-noite": {
+  "arquivo": "novena7-20261222-noite.mp4",
+  "url": "https://raw.githubusercontent.com/mktrankone-ui/candeia-diaria/videos/novena7-20261222-noite.mp4",
+  "serie": "Novena de Natal — dia 7 de 9",
+  "legenda": "Novena de Natal 🕯️ Dia 7 de 9\n\nOs pastores estavam trabalhando de noite quando receberam a notícia do nascimento de Jesus. Hoje rezamos por quem vai passar o Natal de plantão: enfermeiros, vigias, motoristas e tantos outros. Envie para alguém que vai trabalhar no Natal e escreva AMÉM. Amanhã, às 20:30, o dia 8.\n\n#novenadenatal #novena #advento #natal #pastores #avemaria #oração #catolico #candeiadiaria",
+  "duracao": 55.6,
+  "fundo": "videos",
+  "trilha": {
+   "id": 465,
+   "titulo": "Drifting Off (Calm)",
+   "url": "https://media.snipsound.com/audio/rf_med02b_drifting_off_calm.mp3"
+  },
+  "voz": "pt-BR-AntonioNeural",
+  "tipo_voz": "masculina",
+  "cta_tipo": "enviar",
+  "formato": "oracao",
+  "motor_voz": "edge"
  }
 }
