@@ -1,0 +1,43 @@
+{
+  "id": "bomdia-20261223",
+  "serie": "Quarta-feira",
+  "tema": "familia",
+  "trilha_tema": "amanhecer",
+  "fundo": "videos",
+  "voz": "masculina",
+  "formato": "bom_dia",
+  "estilo": "classico",
+  "layout": "centro",
+  "rodape": "Bom dia!",
+  "linhas": [
+    "Deus, quarta, 23 de dezembro: faltam 2 dias para o Natal e eu penso em quem prepara a *casa*.",
+    "Obrigado por este novo dia e pelas mãos que cuidam da minha *família*.",
+    "Abençoa a mãe e a avó que já estão preparando tudo para a *ceia*.",
+    "Hoje o Evangelho conta a alegria de Isabel quando nasceu o pequeno *João*.",
+    "A mão do Senhor estava com aquele menino, e está com a minha casa *também*.",
+    "Dá paciência a quem está cansado com a correria destes *dias*.",
+    "Que nesta semana sobre tempo para o que importa: estarmos *juntos*.",
+    "Nossa Senhora, prepara o meu coração para receber o *Menino*.",
+    "Em nome de Jesus, *amém*."
+  ],
+  "referencia": {"linha": 4, "texto": "Lucas 1,66"},
+  "cenas": [
+    "sunrise sky clouds",
+    "family walking field",
+    "mother child sunset",
+    "sun rays forest",
+    "golden hour meadow",
+    "morning mist lake",
+    "family hug sunset",
+    "virgin mary statue",
+    "sunrise cross",
+    "family walking beach sunset"
+  ],
+  "cta": ["Envie para a *mãe* ou a avó", "que está preparando o Natal"],
+  "cta_falado": "Envie este bom dia para a mãe ou a avó que está preparando o Natal da sua família.",
+  "cta_tipo": "enviar",
+  "legenda": "Bom dia, Deus 🙏 Quarta-feira, 23 de dezembro\n\nFaltam 2 dias para o Natal, e alguém na sua família já está cuidando de tudo para a ceia. Envie este bom dia para essa mãe ou avó, com um obrigado, e escreva AMÉM se rezou comigo.\n\n#bomdia #bomdiadeus #quartafeira #23dedezembro #advento #natal #familia #oracao #candeiadiaria #catolico",
+  "slot": "bomdia",
+  "data": "2026-12-23",
+  "teste": "T6-bom-dia-saudade"
+}
