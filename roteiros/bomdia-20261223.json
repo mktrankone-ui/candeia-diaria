@@ -20,12 +20,15 @@
     "Nossa Senhora, prepara o meu coração para receber o *Menino*.",
     "Em nome de Jesus, *amém*."
   ],
-  "referencia": {"linha": 4, "texto": "Lucas 1,66"},
+  "referencia": {
+    "linha": 4,
+    "texto": "Lucas 1,66"
+  },
   "cenas": [
     "sunrise sky clouds",
     "family walking field",
-    "mother child sunset",
-    "sun rays forest",
+    "hands holding sunset",
+    "church interior light",
     "golden hour meadow",
     "morning mist lake",
     "family hug sunset",
@@ -33,7 +36,10 @@
     "sunrise cross",
     "family walking beach sunset"
   ],
-  "cta": ["Envie para a *mãe* ou a avó", "que está preparando o Natal"],
+  "cta": [
+    "Envie para a *mãe* ou a avó",
+    "que está preparando o Natal"
+  ],
   "cta_falado": "Envie este bom dia para a mãe ou a avó que está preparando o Natal da sua família.",
   "cta_tipo": "enviar",
   "legenda": "Bom dia, Deus 🙏 Quarta-feira, 23 de dezembro\n\nFaltam 2 dias para o Natal, e alguém na sua família já está cuidando de tudo para a ceia. Envie este bom dia para essa mãe ou avó, com um obrigado, e escreva AMÉM se rezou comigo.\n\n#bomdia #bomdiadeus #quartafeira #23dedezembro #advento #natal #familia #oracao #candeiadiaria #catolico",
