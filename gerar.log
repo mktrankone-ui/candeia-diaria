@@ -1,59 +1,29 @@
 == bomdia-20261223
-ok 0 family walking beach sunset 197559 | sunset, beach, sea, wave, shoreline, sand, rock, mountain, cloud, sky, reflection, couple, walking, silhouette, coast, landscape, nature, golden hour, Lanzarote, Canary Islands, Spain
-ok 1 family walking field 116264 | mother, child, poppy, field, walking, carrying, motherhood, family, countryside, wildflower, red, summer, back-view, sunhat, white-dress, blonde, nature, outdoors, bonding, peaceful
-ok 2 mother child sunset 297860 | mother, child, family, beach, walking, hand-holding, coastline, sand, cliff, sea, barefoot, shoreline, parenthood, togetherness, outdoors, leisure, family-bonding, woman, boy, girl
-ok 3 sun rays forest 143485 | clouds, sunset, fog, sun, forest, fir forest
-ok 4 golden hour meadow 148061 | sunrise, mist, fog, nature, landscape, Netherlands, Drenthe, Dwingelderveld, dawn, golden-hour, heathland, meadow, grassland, tree, woodland, sunlight, rural, morning, drone, aerial, sunbeam, orange-glow
-ok 5 morning mist lake 136029 | aerial, drone, wetland, marsh, fog, mist, forest, tree, sunrise, dawn, morning, landscape, nature, water, lake, woodland, Netherlands, Drenthe, meadow, tranquility
-ok 6 family walking beach sunset 236326 | sunset, ocean, coast, wave, beach, sun, sunlight, reflection, golden-hour, silhouette, person, walking, shoreline, sand, horizon, seascape, surf, golden, calm, evening
-ok 7 father son nature 236242 | autumn, family, father, daughter, son, child, boy, girl, maple leaf, foliage, leaf, park, outdoor, portrait, smile, togetherness, childhood, nature, golden, holding
-ok 8 family walking beach sunset 180676 | penguin, African penguin, beach, shoreline, sand, ocean, wildlife, nature, seabird, bird, group, waddle, walking, sunset, golden hour, sunlight, shadow, coastal, wild animal, warm light
-ok 9 family walking beach sunset 200480 | man, silhouette, walking, beach, sunset, sea, wave, shoreline, reflection, horizon, sky, sand, golden-hour, backlight, evening, tranquil, coast, ocean, Spain, Lanzarote, Canary Islands
+ok 0 family walking beach sunset 3640930 | beach, shoreline, sand, sea, ocean, sunset, dusk, sky, wave, footprint, dress, girl, child, barefoot, walking, summer, vacation, coast, seaside, tranquil
+ok 1 family walking field 911287 | child, boy, girl, friendship, togetherness, hand-in-hand, walking, sibling, childhood, rear-view, road, path, outdoor, summer, casual, family, bond, support, pair, holding-hands
+ok 2 mother child sunset 10531389 | family, mother, child, forest, woodland, nature, outdoor, trail, adventure, exploration, hiking, lantern, hat, autumn, sunlight, tree, foliage, walking, together, portrait
+ok 3 sun rays forest 7329112 | woman, bicycle, meadow, wildflower, forest, forest edge, nature, summer, outdoors, sun hat, blue dress, countryside, cycling, leisure, travel, greenery, white flower, landscape, freedom, portrait
+ok 4 golden hour meadow 2445467 | silhouette, woman, sunset, sun, meadow, grass, field, sky, backlit, evening, golden-hour, outdoor, summer, dress, sunflower, nature, balance, freedom, shadow, twilight
+ok 5 morning mist lake 7661735 | forest, woodland, tree, conifer, pine, spruce, sunlight, sunbeam, backlit, silhouette, mist, fog, morning, dawn, nature, landscape, wilderness, tranquil, golden, shadow
+ok 6 family hug sunset 6190455 | boy, child, sibling, brother, embrace, hug, affection, family, childhood, portrait, close-up, black-and-white, monochrome, cap, flat-cap, patterned-shirt, sweater, tenderness, candid, vintage-style
+ok 7 virgin mary statue 5113673 | statue, Virgin Mary, infant Jesus, Madonna, religious sculpture, Catholicism, Christianity, grotto, stone wall, shrine, crown, Sacred Heart, devotion, prayer, faith, sacred art, outdoors, foliage, white robe, gold detail
+ok 8 sunrise cross 2421060 | church, chapel, bell-tower, dome, cross, orthodox, greek, greece, santorini, architecture, religion, christianity, faith, sunset, sunrise, sunlight, sea, coast, white, blue-sky
+ok 9 family walking beach sunset 2571601 | silhouette, beach, seascape, sunset, dusk, ocean, wave, reflection, shoreline, water, sky, cloud, twilight, person, walking, calm, evening, horizon, blue, pink
 AVISO: narração pelo edge-tts (não oficial). Cadastre AZURE_SPEECH_KEY antes de monetizar.
 trilha 117 New Dawn (Uplifting)
-[vost#0:0/rawvideo @ 0x563a28259380] Error submitting a packet to the muxer: Broken pipe
-    Last message repeated 1 times
-[out#0/rawvideo @ 0x563a28259000] Error muxing a packet
-[out#0/rawvideo @ 0x563a28259000] Task finished with error code: -32 (Broken pipe)
-[out#0/rawvideo @ 0x563a28259000] Terminating thread with return code -32 (Broken pipe)
-[vost#0:0/rawvideo @ 0x556cdfba6380] Error submitting a packet to the muxer: Broken pipe
-    Last message repeated 1 times
-[out#0/rawvideo @ 0x556cdfb17740] Error muxing a packet
-[out#0/rawvideo @ 0x556cdfb17740] Task finished with error code: -32 (Broken pipe)
-[vost#0:0/rawvideo @ 0x561f598f6f40] Error submitting a packet to the muxer: Broken pipe
-    Last message repeated 1 times
-[out#0/rawvideo @ 0x561f598f6bc0] Error muxing a packet
-[out#0/rawvideo @ 0x561f598f6bc0] Task finished with error code: -32 (Broken pipe)
-[out#0/rawvideo @ 0x561f598f6bc0] Terminating thread with return code -32 (Broken pipe)
-ok bomdia-20261223 (53.0s, fundo=videos, voz=pt-BR-AntonioNeural)
+ok bomdia-20261223 (53.0s, fundo=fotos, voz=pt-BR-AntonioNeural)
 == novena8-20261223-noite
-ok 1 desert dunes sunset 378187 | maranjab, iran, aran bidgol, isfahan, sand dunes, dune landscape, sandscape, wilderness, scenic view, horizon, sky, arid land, natural beauty, travel, adventure, remote, serenity, 4k, desert, sunset
-ok 4 lonely road sunset 128297 | sunset, aerial, drone, landscape, wetland, meadow, grassland, pond, water, road, path, horizon, sunlight, cloud, tree, rural, summer, golden-hour, flight, dusk
+ok 0 milky way 5185088 | milky way, stars, space, galaxy, night, universe, star, cosmos, dark, astronomy, constellation, galaxies, nature, infinity, milkyway, mystical, horseshoe bend, arizona, usa, destination, astrophotography, mood, earth, travel, places, gray galaxy, gray night, gray universe, gray dark, galaxy, milkyway, milkyway, milkyway, milkyway, milkyway
+ok 1 desert dunes sunset 2764802 | desert, sand, dune, sand-dune, ripple, texture, arid, dry, sunset, sunrise, golden, sunlight, shadow, wilderness, remote, landscape, nature, hot, horizon, scenic
+ok 2 night sky stars 8978419 | man, running, silhouette, northern lights, aurora, aurora borealis, colorful, night, stars
+ok 3 milky way 5410078 | starry sky, flower meadow, night, milky way, flower wallpaper, landscape, universe, flowers, meadow, flower background, beautiful flowers, nature, galaxy, astronomy, space, earth, long exposure
+ok 4 lonely road sunset 738303 | girl, child, toddler, lion-cub, cub, animal, portrait, outdoor, sunset, road, dress, sneaker, standing, cute, sad, worried, companionship, childhood, evening, landscape
+ok 5 night lake moon 1061473 | moon, full-moon, moonrise, night, twilight, lake, reflection, water, forest, tree-line, silhouette, sky, blue, landscape, nature, calm, serene, evening, shoreline, outdoor
+ok 6 virgin mary statue 5903370 | mother mary, statue, madonna, religion, sculpture, christianity, figure, virgin, believe, faith, prayer, woman, jesus, christian, sky, catholic, nature, christ, holy, pray, light, maria, art installation, stone sculpture
+ok 7 candle light dark 2293924 | candle, flame, light, wax, wick, burning, glow, fire, darkness, illumination, warm, orange, yellow, closeup, minimal, meditation, prayer, spiritual, memorial, night
+ok 8 candle light dark 2255805 | candle, flame, wax, wick, light, glow, burning, devotional, religion, spiritual, prayer, vigil, ceremony, worship, holy-week, easter, dark, closeup, indoors, yellow
+ok 9 moon clouds night 5360162 | moon, night, heaven, moonlight, night sky, dark
 AVISO: narração pelo edge-tts (não oficial). Cadastre AZURE_SPEECH_KEY antes de monetizar.
-trilha 96 Floating Light (Peaceful)
-[vost#0:0/rawvideo @ 0x55c151bd6b00] Error submitting a packet to the muxer: Broken pipe
-    Last message repeated 1 times
-[out#0/rawvideo @ 0x55c151bd6780] Error muxing a packet
-[out#0/rawvideo @ 0x55c151bd6780] Task finished with error code: -32 (Broken pipe)
-[out#0/rawvideo @ 0x55c151bd6780] Terminating thread with return code -32 (Broken pipe)
-[vost#0:0/rawvideo @ 0x55f096bb4b00] Error submitting a packet to the muxer: Broken pipe
-    Last message repeated 1 times
-[out#0/rawvideo @ 0x55f096bb4780] Error muxing a packet
-[out#0/rawvideo @ 0x55f096bb4780] Task finished with error code: -32 (Broken pipe)
-[out#0/rawvideo @ 0x55f096bb4780] Terminating thread with return code -32 (Broken pipe)
-[vost#0:0/rawvideo @ 0x55be86607b00] ok novena8-20261223-noite (52.8s, fundo=videos, voz=pt-BR-ThalitaMultilingualNeural)
+trilha 466 Night Light (Calm)
+ok novena8-20261223-noite (52.8s, fundo=fotos, voz=pt-BR-ThalitaMultilingualNeural)
 2 vídeo(s) gerado(s)
-[vost#0:0/rawvideo @ 0x55dc0d367e40] Error submitting a packet to the muxer: Broken pipe
-    Last message repeated 1 times
-[out#0/rawvideo @ 0x55dc0d368140] Error muxing a packet
-[out#0/rawvideo @ 0x55dc0d368140] Task finished with error code: -32 (Broken pipe)
-[vost#0:0/rawvideo @ 0x556249282d80] Error submitting a packet to the muxer: Broken pipe
-    Last message repeated 1 times
-[out#0/rawvideo @ 0x55624928fd00] Error muxing a packet
-[out#0/rawvideo @ 0x55624928fd00] Task finished with error code: -32 (Broken pipe)
-[out#0/rawvideo @ 0x55624928fd00] Terminating thread with return code -32 (Broken pipe)
-[out#0/rawvideo @ 0x55dc0d368140] Terminating thread with return code -32 (Broken pipe)
-[out#0/rawvideo @ 0x55624928fd00] Error writing trailer: Broken pipe
-[out#0/rawvideo @ 0x55624928fd00] Error closing file: Broken pipe
-[out#0/rawvideo @ 0x55dc0d368140] Error writing trailer: Broken pipe
-[out#0/rawvideo @ 0x55dc0d368140] Error closing file: Broken pipe
