@@ -2127,5 +2127,43 @@
   "horario_publicacao": "2026-12-22 20:30",
   "metricool_id": 478510274,
   "teste": "T5-novena-de-natal-noite"
+ },
+ {
+  "id": "bomdia-20261223",
+  "data": "2026-12-23",
+  "slot": "bomdia",
+  "serie": "Quarta-feira",
+  "formato": "bom_dia",
+  "tema": "familia",
+  "referencia": "Lucas 1,66",
+  "fundo": "fotos",
+  "estilo": "classico",
+  "layout": "centro",
+  "trilha": "Horizon Line (Hopeful)",
+  "voz": "masculina",
+  "cta_tipo": "enviar",
+  "duracao": 53.0,
+  "horario_publicacao": "2026-12-23 06:30",
+  "metricool_id": 480463114,
+  "teste": "T6-bom-dia-saudade"
+ },
+ {
+  "id": "novena8-20261223-noite",
+  "data": "2026-12-23",
+  "slot": "noite",
+  "serie": "Novena de Natal — dia 8 de 9",
+  "formato": "oracao",
+  "tema": "noite",
+  "referencia": "Mateus 2,10",
+  "fundo": "fotos",
+  "estilo": "poppins",
+  "layout": "centro",
+  "trilha": "Night Light (Sleepy)",
+  "voz": "feminina",
+  "cta_tipo": "enviar",
+  "duracao": 52.8,
+  "horario_publicacao": "2026-12-23 20:30",
+  "metricool_id": 480463164,
+  "teste": "T5-novena-de-natal-noite"
  }
 ]
