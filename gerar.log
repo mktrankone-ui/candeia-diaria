@@ -1,40 +1,59 @@
-== bomdia-20261222
-ok 0 road mountains sunrise 65096 | desert, sunrise, morning, Dead Sea, Israel, dawn, sun, horizon, landscape, hill, mountain, rock, shrub, arid, wilderness, dirt road, valley, golden hour, scenic, road, sand
-ok 1 golden hour meadow 178724 | sunset, tree, oak tree, silhouette, meadow, heathland, heather, grassland, landscape, golden hour, sunlight, evening, dusk, rural, nature, horizon, warm light, Netherlands, Drenthe, summer, camera pan
-ok 2 morning mist lake 53893 | pine forest, lake, mist, morning, sunrise, reflection, water, pine tree, conifer, wetland, shore, landscape, nature, dawn, fog, serene, wilderness, golden light, evergreen, branch, stillness, woodland
-ok 3 sun rays forest 145151 | winter, snow, sun, sunlight, sunbeam, evergreen, conifer, forest, snow-covered, frost, branch, blue sky, snowfall, landscape, nature, cold, sparkle, sun flare, winter forest, serenity
-ok 4 person walking road sunrise 129251 | woman, desert, road, walking, aerial view, sand, sand dune, highway, travel, solitude, landscape, arid, wilderness, asphalt, horizon, adventure, heat, empty, Middle East, footprint
-ok 5 sun rays forest 142695 | sunset, conifer-forest, sun, cloud, cloudscape, twilight, dusk, timelapse, silhouette, forest, sky, evening, nature, landscape, golden, orange, dramatic, weather, horizon, sunbeam
-ok 6 path forest light 365740 | forest, nature, landscape, woods, trees, green, trail, path, road, tall, shadows, light, peaceful, quiet, outdoors, sunlight, spring, serenity, tranquil, scenic
-ok 7 sunrise field 147618 | aerial, drone, farmland, field, landscape, Netherlands, Drenthe, sunrise, morning, winter, countryside, road, cloud, sky, agriculture, horizon, flight, tree, farm, green
-ok 8 sunrise ocean 262916 | sunrise, beach, dawn, ocean, sea, sun, sky, horizon, wave, reflection, sand, shoreline, seascape, nature, tranquil, orange, pink, golden light, water, coastal
+== bomdia-20261223
+ok 0 family walking beach sunset 197559 | sunset, beach, sea, wave, shoreline, sand, rock, mountain, cloud, sky, reflection, couple, walking, silhouette, coast, landscape, nature, golden hour, Lanzarote, Canary Islands, Spain
+ok 1 family walking field 116264 | mother, child, poppy, field, walking, carrying, motherhood, family, countryside, wildflower, red, summer, back-view, sunhat, white-dress, blonde, nature, outdoors, bonding, peaceful
+ok 2 mother child sunset 297860 | mother, child, family, beach, walking, hand-holding, coastline, sand, cliff, sea, barefoot, shoreline, parenthood, togetherness, outdoors, leisure, family-bonding, woman, boy, girl
+ok 3 sun rays forest 143485 | clouds, sunset, fog, sun, forest, fir forest
+ok 4 golden hour meadow 148061 | sunrise, mist, fog, nature, landscape, Netherlands, Drenthe, Dwingelderveld, dawn, golden-hour, heathland, meadow, grassland, tree, woodland, sunlight, rural, morning, drone, aerial, sunbeam, orange-glow
+ok 5 morning mist lake 136029 | aerial, drone, wetland, marsh, fog, mist, forest, tree, sunrise, dawn, morning, landscape, nature, water, lake, woodland, Netherlands, Drenthe, meadow, tranquility
+ok 6 family walking beach sunset 236326 | sunset, ocean, coast, wave, beach, sun, sunlight, reflection, golden-hour, silhouette, person, walking, shoreline, sand, horizon, seascape, surf, golden, calm, evening
+ok 7 father son nature 236242 | autumn, family, father, daughter, son, child, boy, girl, maple leaf, foliage, leaf, park, outdoor, portrait, smile, togetherness, childhood, nature, golden, holding
+ok 8 family walking beach sunset 180676 | penguin, African penguin, beach, shoreline, sand, ocean, wildlife, nature, seabird, bird, group, waddle, walking, sunset, golden hour, sunlight, shadow, coastal, wild animal, warm light
+ok 9 family walking beach sunset 200480 | man, silhouette, walking, beach, sunset, sea, wave, shoreline, reflection, horizon, sky, sand, golden-hour, backlight, evening, tranquil, coast, ocean, Spain, Lanzarote, Canary Islands
 AVISO: narração pelo edge-tts (não oficial). Cadastre AZURE_SPEECH_KEY antes de monetizar.
-trilha 114 Horizon Line (Hopeful)
-[vost#0:0/rawvideo @ 0x56150a35d340] Error submitting a packet to the muxer: Broken pipe
+trilha 117 New Dawn (Uplifting)
+[vost#0:0/rawvideo @ 0x563a28259380] Error submitting a packet to the muxer: Broken pipe
     Last message repeated 1 times
-[out#0/rawvideo @ 0x56150a2ab600] Error muxing a packet
-[out#0/rawvideo @ 0x56150a2ab600] Task finished with error code: -32 (Broken pipe)
-[out#0/rawvideo @ 0x56150a2ab600] Terminating thread with return code -32 (Broken pipe)
-ok bomdia-20261222 (48.6s, fundo=videos, voz=pt-BR-ThalitaMultilingualNeural)
-== novena7-20261222-noite
-ok 0 night sky stars 5074659 | stars, starry sky, night, heaven, astrophotography, night sky, constellations, starry sky, starry sky, starry sky, starry sky, starry sky, night sky, night sky
-ok 1 sheep field 4183486 | woman, female, girl, smile girl, sheep, field, dress
-ok 2 moon clouds night 722052 | moon, moonlight, night, sky, cloud, tree, branch, silhouette, forest, woodland, dark, spooky, mystery, eerie, winter, bare, lunar, backlit, outdoor, nature
-ok 3 candle light dark 400905 | candle, match, flame, fire, light, wax, wick, ignite, burning, tealight, dark, glow, warm, closeup, finger, hand, spark, black-background, illumination, meditation
-ok 4 hands holding 4599725 | baby, infant, hand, adult hand, parent, caregiver, touch, bond, affection, love, tenderness, family, newborn, small hand, holding hands, close-up, warm light, comfort, trust, connection
-ok 5 virgin mary statue 198235 | madonna, virgin-mary, mary, infant-jesus, christ-child, religious, christian, catholic, statue, sculpture, icon, saint, holy, sacred, devotion, church, halo, wooden, golden, mother-and-child
-ok 6 milky way 7328554 | milky way, lake, nature, night, stars, night sky, sky, rocks, seascape, ocean, sea, beach
-ok 7 church candles 4139211 | candle, candles, candlelight, flame, lantern, glass, holder, votive, tealight, glow, warm, dark, religion, faith, prayer, memorial, hope, christian, church, reflection
-ok 8 moon clouds night 7105626 | moon, half-moon, first-quarter, lunar, satellite, sky, blue, cloud, mist, haze, night, moonlight, space, celestial, astronomy, vertical, background, wallpaper, copy-space, minimal
-ok 9 night sky stars 4984303 | night, stars, landscape, starry sky, universe, milky way, heaven, galaxy, astronomy, space, cosmos, dark, nature, pine trees
+[out#0/rawvideo @ 0x563a28259000] Error muxing a packet
+[out#0/rawvideo @ 0x563a28259000] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x563a28259000] Terminating thread with return code -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x556cdfba6380] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x556cdfb17740] Error muxing a packet
+[out#0/rawvideo @ 0x556cdfb17740] Task finished with error code: -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x561f598f6f40] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x561f598f6bc0] Error muxing a packet
+[out#0/rawvideo @ 0x561f598f6bc0] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x561f598f6bc0] Terminating thread with return code -32 (Broken pipe)
+ok bomdia-20261223 (53.0s, fundo=videos, voz=pt-BR-AntonioNeural)
+== novena8-20261223-noite
+ok 1 desert dunes sunset 378187 | maranjab, iran, aran bidgol, isfahan, sand dunes, dune landscape, sandscape, wilderness, scenic view, horizon, sky, arid land, natural beauty, travel, adventure, remote, serenity, 4k, desert, sunset
+ok 4 lonely road sunset 128297 | sunset, aerial, drone, landscape, wetland, meadow, grassland, pond, water, road, path, horizon, sunlight, cloud, tree, rural, summer, golden-hour, flight, dusk
 AVISO: narração pelo edge-tts (não oficial). Cadastre AZURE_SPEECH_KEY antes de monetizar.
-trilha 465 Drifting Off (Calm)
-ok novena7-20261222-noite (55.6s, fundo=fotos, voz=pt-BR-AntonioNeural)
+trilha 96 Floating Light (Peaceful)
+[vost#0:0/rawvideo @ 0x55c151bd6b00] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x55c151bd6780] Error muxing a packet
+[out#0/rawvideo @ 0x55c151bd6780] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x55c151bd6780] Terminating thread with return code -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x55f096bb4b00] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x55f096bb4780] Error muxing a packet
+[out#0/rawvideo @ 0x55f096bb4780] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x55f096bb4780] Terminating thread with return code -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x55be86607b00] ok novena8-20261223-noite (52.8s, fundo=videos, voz=pt-BR-ThalitaMultilingualNeural)
 2 vídeo(s) gerado(s)
-[vost#0:0/rawvideo @ 0x5645eb816340] Error submitting a packet to the muxer: Broken pipe
+[vost#0:0/rawvideo @ 0x55dc0d367e40] Error submitting a packet to the muxer: Broken pipe
     Last message repeated 1 times
-[out#0/rawvideo @ 0x5645eb815fc0] Error muxing a packet
-[out#0/rawvideo @ 0x5645eb815fc0] Task finished with error code: -32 (Broken pipe)
-[out#0/rawvideo @ 0x5645eb815fc0] Terminating thread with return code -32 (Broken pipe)
-[out#0/rawvideo @ 0x5645eb815fc0] Error writing trailer: Broken pipe
-[out#0/rawvideo @ 0x5645eb815fc0] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x55dc0d368140] Error muxing a packet
+[out#0/rawvideo @ 0x55dc0d368140] Task finished with error code: -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x556249282d80] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x55624928fd00] Error muxing a packet
+[out#0/rawvideo @ 0x55624928fd00] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x55624928fd00] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x55dc0d368140] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x55624928fd00] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x55624928fd00] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x55dc0d368140] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x55dc0d368140] Error closing file: Broken pipe

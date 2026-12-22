@@ -1942,5 +1942,41 @@
   "cta_tipo": "enviar",
   "formato": "oracao",
   "motor_voz": "edge"
+ },
+ "bomdia-20261223": {
+  "arquivo": "bomdia-20261223.mp4",
+  "url": "https://raw.githubusercontent.com/mktrankone-ui/candeia-diaria/videos/bomdia-20261223.mp4",
+  "serie": "Quarta-feira",
+  "legenda": "Bom dia, Deus 🙏 Quarta-feira, 23 de dezembro\n\nFaltam 2 dias para o Natal, e alguém na sua família já está cuidando de tudo para a ceia. Envie este bom dia para essa mãe ou avó, com um obrigado, e escreva AMÉM se rezou comigo.\n\n#bomdia #bomdiadeus #quartafeira #23dedezembro #advento #natal #familia #oracao #candeiadiaria #catolico",
+  "duracao": 53.0,
+  "fundo": "videos",
+  "trilha": {
+   "id": 117,
+   "titulo": "New Dawn (Uplifting)",
+   "url": "https://media.snipsound.com/audio/rf_cin02b_new_dawn_uplifting.mp3"
+  },
+  "voz": "pt-BR-AntonioNeural",
+  "tipo_voz": "masculina",
+  "cta_tipo": "enviar",
+  "formato": "bom_dia",
+  "motor_voz": "edge"
+ },
+ "novena8-20261223-noite": {
+  "arquivo": "novena8-20261223-noite.mp4",
+  "url": "https://raw.githubusercontent.com/mktrankone-ui/candeia-diaria/videos/novena8-20261223-noite.mp4",
+  "serie": "Novena de Natal — dia 8 de 9",
+  "legenda": "Novena de Natal 🕯️ Dia 8 de 9\n\nOs Magos atravessaram desertos seguindo uma estrela até encontrar Jesus. Hoje rezamos por quem se afastou da fé: filhos, amigos, gente que a gente ama. Envie para alguém que você gostaria de ver na Missa de Natal e escreva AMÉM. Amanhã, às 20:30, o dia 9, na véspera do Natal.\n\n#novenadenatal #novena #advento #natal #reismagos #avemaria #oração #catolico #candeiadiaria",
+  "duracao": 52.8,
+  "fundo": "videos",
+  "trilha": {
+   "id": 96,
+   "titulo": "Floating Light (Peaceful)",
+   "url": "https://media.snipsound.com/audio/rf_amb01a_floating_light_peaceful.mp3"
+  },
+  "voz": "pt-BR-ThalitaMultilingualNeural",
+  "tipo_voz": "feminina",
+  "cta_tipo": "enviar",
+  "formato": "oracao",
+  "motor_voz": "edge"
  }
 }
