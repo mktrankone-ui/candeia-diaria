@@ -1,41 +1,57 @@
 == bomdia-20261224
-ok 0 golden hour meadow 122250 | tree, branch, leaf, canopy, meadow, grass, field, countryside, landscape, nature, sunlight, golden-hour, backlight, silhouette, shadow, pasture, horizon, evening, tranquility, rural, scenic, woodland
-ok 1 golden hour meadow 137428 | chamois, young chamois, mammal, herbivore, wildlife, mountain, Vosges, France, meadow, grass, grazing, sunrise, golden hour, nature, wild animal, side profile, alert, fur, alpine, dawn, golden brown
-ok 2 sun rays forest 264468 | clouds, sky, sunset, sun, sunlight, rays, golden, blue, orange, horizon, dusk, twilight, colorful, vibrant, scenic, natural, outdoors, beautiful, tranquil, atmospheric
-ok 3 person walking road sunrise 220350 | man, silhouette, walking, sunrise, fog, mist, meadow, path, grass, tree, landscape, outdoors, morning, backlight, nature, solitude, countryside, sunlight, dawn, tranquil
-ok 4 family walking field 149605 | man, walking, walker, solitude, forest, meadow, field, tree, woodland, autumn, dry-leaf, countryside, landscape, nature, outdoors, sunlight, wide-shot, distant, rural, journey
-ok 5 lonely road sunset 103409 | road, winding-road, sunset, mountain, alpine-scenery, countryside, landscape, sky, cloud, golden-hour, field, meadow, forest, tree, asphalt, curve, horizon, orange, evening, scenic-drive
-ok 6 golden hour meadow 119781 | wetland, marsh, cottongrass, reed, water, sunset, golden-hour, meadow, forest, tree, landscape, nature, reflection, tranquil, backlight, panorama, slow-pan, grass, sky, wilderness
-ok 7 golden hour meadow 136660 | silver grass, sunset, dusk, autumn, landscape, wind, meadow, golden hour, backlight, sun, sky, cloud, nature, grass, plant, swaying, power line, utility pole, bird, countryside
-ok 8 golden hour meadow 148677 | loosestrife, wildflower, flower, meadow, field, summer, nature, pink, purple, flower-spike, bloom, grass, sunlight, golden-hour, bokeh, close-up, plant, botanical, outdoors, tranquil
-ok 9 mother child sunset 361057 | elephant, baby elephant, wildlife, nature, africa, animal, sunset, etosha, namibia, mammal, wild, savannah, young, mother and child, natural habitat, landscape, trees, outdoors, sunlight, walking
+ok 0 golden hour meadow 123207 | forest, tree, pine tree, woodland, meadow, sunlight, sunbeam, lens flare, golden hour, green, grass, nature, landscape, countryside, summer, camera movement, tracking shot, sun, deciduous tree, clearing
+ok 1 sunrise ocean 262918 | sunrise, dawn, nature, sun, sky, ocean, waves, horizon, morning, serene, calm, water, reflection, clouds, coastline, sea, early, daybreak, golden, tranquil
+ok 2 sun rays forest 366356 | trees, sunlight, nature, park, sun rays, calm, meditation, peaceful, branches, old fortress, greenery, landscape, outdoors, serenity, scenic, tranquil, forest, shade, path, daylight
+ok 3 person walking road sunrise 109271 | hiking, walking, man, alone, nature, forest, fog, mist, morning, early, sunrise, peaceful, path, dirt, tree, sky, landscape, serene, solitude, journey
+ok 4 couple walking sunset 44289 | sunset, beach, ocean, cloud, sky, twilight, shoreline, sand, wave, reflection, person, walking, silhouette, seascape, dusk, evening, horizon, orange, blue, calm
+ok 5 lonely road sunset 132570 | trees, forest, Madagascar, Africa, nature, landscape, baobabs, sunset, dusty, road, safari, view, travel, adventure, African, bark, branches, outdoor, scenic, sunset
+ok 6 golden hour meadow 130186 | sunrise, tree, fog, field, forest, meadow, drone, aerial view, countryside, nature, morning, dawn, mist, sunlight, golden hour, landscape, rural, horizon, tranquil, Netherlands, Drenthe
+ok 7 sunrise field 129079 | sunrise, mist, fog, countryside, field, woodland, tree, aerial-view, drone, dawn, morning, sunlight, landscape, rural, Netherlands, Drenthe, agriculture, horizon, cloud, tranquil
+ok 8 sun rays forest 333819 | Netherlands, Drenthe, winter, snow, frost, cow, cattle, grazing, meadow, pasture, countryside, landscape, low sun, sun, forest, mist, cold, white, livestock, walking
+ok 9 person arms open sunrise 154573 | snow-covered road, winter, forest, sunrise, dawn, tree, frost, woodland, landscape, nature, scenic, forward motion, point of view, tracking shot, snow, Netherlands, Drenthe, Dwingelderveld, national park, tranquil, cold, open landscape
 AVISO: narração pelo edge-tts (não oficial). Cadastre AZURE_SPEECH_KEY antes de monetizar.
-trilha 117 New Dawn (Uplifting)
-[vost#0:0/rawvideo @ 0x557682f44680] Error submitting a packet to the muxer: Broken pipe
+trilha 119 New Dawn (Inspiring)
+[vost#0:0/rawvideo @ 0x55a87dcfee00] Error submitting a packet to the muxer: Broken pipe
     Last message repeated 1 times
-[out#0/rawvideo @ 0x557682f54ec0] Error muxing a packet
-[out#0/rawvideo @ 0x557682f54ec0] Task finished with error code: -32 (Broken pipe)
-[out#0/rawvideo @ 0x557682f54ec0] Terminating thread with return code -32 (Broken pipe)
-[vost#0:0/rawvideo @ 0x55caac663d40] Error submitting a packet to the muxer: Broken pipe
-    Last message repeated 1 times
-[out#0/rawvideo @ 0x55caac605800] Error muxing a packet
-[out#0/rawvideo @ 0x55caac605800] Task finished with error code: -32 (Broken pipe)
-[out#0/rawvideo @ 0x55caac605800] Terminating thread with return code -32 (Broken pipe)
-[vost#0:0/rawvideo @ 0x555f22cd7000] Error submitting a packet to the muxer: Broken pipe
-    Last message repeated 1 times
-[out#0/rawvideo @ 0x555f22ce2740] Error muxing a packet
-[out#0/rawvideo @ 0x555f22ce2740] Task finished with error code: -32 (Broken pipe)
-[out#0/rawvideo @ 0x555f22ce2740] Terminating thread with return code -32 (Broken pipe)
-ok bomdia-20261224 (53.1s, fundo=videos, voz=pt-BR-AntonioNeural)
+[out#0/rawvideo @ 0x55a87dcfea80] Error muxing a packet
+[out#0/rawvideo @ 0x55a87dcfea80] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x55a87dcfea80] Terminating thread with return code -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x5618bfdd4e00] ok bomdia-20261224 (53.1s, fundo=videos, voz=pt-BR-AntonioNeural)
 == novena9-20261224-noite
+ok 4 couple hug sunset 301635 | couple, silhouette, sunset, romantic, embrace, outdoors, evening, love, intimacy, balcony, sky, peaceful, connection, dusk, tenderness, warmth, scenic, affection, together, twilight
+ok 8 cathedral light 42472 | church, religion, god, light, holy, trinity, jesus, cathedral, europe, catholic, architecture, faith, gothic, prayer, pew, altar, christianity, cross, christian, historical
 AVISO: narração pelo edge-tts (não oficial). Cadastre AZURE_SPEECH_KEY antes de monetizar.
-trilha 466 Night Light (Calm)
-ok novena9-20261224-noite (56.8s, fundo=procedural, voz=pt-BR-ThalitaMultilingualNeural)
-2 vídeo(s) gerado(s)
-[vost#0:0/rawvideo @ 0x561c2f7fc000] Error submitting a packet to the muxer: Broken pipe
+trilha 464 Night Light (Sleepy)
+[vost#0:0/rawvideo @ 0x55a0077f6580] Error submitting a packet to the muxer: Broken pipe
     Last message repeated 1 times
-[out#0/rawvideo @ 0x561c2f7fbc80] Error muxing a packet
-[out#0/rawvideo @ 0x561c2f7fbc80] Task finished with error code: -32 (Broken pipe)
-[out#0/rawvideo @ 0x561c2f7fbc80] Terminating thread with return code -32 (Broken pipe)
-[out#0/rawvideo @ 0x561c2f7fbc80] Error writing trailer: Broken pipe
-[out#0/rawvideo @ 0x561c2f7fbc80] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x55a0077f6200] Error muxing a packet
+[out#0/rawvideo @ 0x55a0077f6200] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x55a0077f6200] Terminating thread with return code -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x564e230d1280] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x564e23153300] Error muxing a packet
+[out#0/rawvideo @ 0x564e23153300] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x564e23153300] Terminating thread with return code -32 (Broken pipe)
+ok novena9-20261224-noite (56.8s, fundo=videos, voz=pt-BR-ThalitaMultilingualNeural)
+2 vídeo(s) gerado(s)
+[vost#0:0/rawvideo @ 0x5580a7bbdfc0] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x5580a7b9ac80] Error muxing a packet
+[out#0/rawvideo @ 0x5580a7b9ac80] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x5580a7b9ac80] Terminating thread with return code -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x56183bece280] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x56183bf50300] Error muxing a packet
+[out#0/rawvideo @ 0x56183bf50300] Task finished with error code: -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x55a832056580] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x55a832056200] Error muxing a packet
+[out#0/rawvideo @ 0x55a832056200] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x55a832056200] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x56183bf50300] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x56183bf50300] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x56183bf50300] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x55a832056200] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x55a832056200] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x5580a7b9ac80] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x5580a7b9ac80] Error closing file: Broken pipe

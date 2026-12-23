@@ -1987,9 +1987,9 @@
   "duracao": 53.1,
   "fundo": "videos",
   "trilha": {
-   "id": 117,
-   "titulo": "New Dawn (Uplifting)",
-   "url": "https://media.snipsound.com/audio/rf_cin02b_new_dawn_uplifting.mp3"
+   "id": 119,
+   "titulo": "New Dawn (Inspiring)",
+   "url": "https://media.snipsound.com/audio/rf_cin02c_new_dawn_inspiring.mp3"
   },
   "voz": "pt-BR-AntonioNeural",
   "tipo_voz": "masculina",
@@ -2003,11 +2003,11 @@
   "serie": "Novena de Natal — dia 9 de 9",
   "legenda": "Novena de Natal 🕯️ Dia 9 de 9 — véspera de Natal\n\nChegamos ao último dia da novena. Esta noite Jesus nasce, e há lugar para Ele em cada casa que abre a porta. Envie para alguém que você queria abraçar hoje e escreva nos comentários: Vem, Menino Jesus 🙏\n\nFeliz e santo Natal!\n\n#novenadenatal #vesperadenatal #natal #meninojesus #avemaria #oração #catolico #candeiadiaria",
   "duracao": 56.8,
-  "fundo": "procedural",
+  "fundo": "videos",
   "trilha": {
-   "id": 466,
-   "titulo": "Night Light (Calm)",
-   "url": "https://media.snipsound.com/audio/rf_med02b_2_night_light_calm.mp3"
+   "id": 464,
+   "titulo": "Night Light (Sleepy)",
+   "url": "https://media.snipsound.com/audio/rf_med02a_2_night_light_sleepy.mp3"
   },
   "voz": "pt-BR-ThalitaMultilingualNeural",
   "tipo_voz": "feminina",
