@@ -118,7 +118,8 @@
   "21/12: publicação parada desde 18/12 20:30. Erro nas duas redes: 'You have reached your Metricool account limit'. Não saíram: novena dias 3, 4 e 5 e bom dias de 19, 20 e 21/12. Último publicado: bom dia de 18/12. Provável queda para o plano Free (1 marca ativa, a mais antiga; até 20 posts por mês; as outras ficam ocultas, não apagadas, segundo a ajuda do Metricool). Não dá para confirmar o plano daqui.",
   "Produção diária, enquanto isso: antes de gerar e agendar, conferir se a marca 7738266 voltou em getBrandSettings e se os posts recentes em getScheduledPosts estão PUBLISHED e não ERROR. Agendamento aceito não garante publicação. Se continuar parado, avisar o Fernando. Na volta, seguir do dia atual: não publicar em lote os bom dias vencidos nem os dias atrasados da novena.",
   "Concorrência 21/12: 4ª semana sem números (TikTok bloqueia a leitura automática; sem o Chrome do Fernando). Só sinal de busca: existem páginas de tag do TikTok 'Bom Dia 25 Natal', 'Frases De Bom Dia Na Véspera De Natal' e 'Feliz Natal Menino Jesus Bom Dia' — combina com bom dia de Natal com a data na 1ª frase (T7).",
-  "Calendário 22/12–01/01: 24/12 (qui) véspera e dia 9 da novena; 25/12 (sex) Natal; 27/12 (dom) Sagrada Família; 31/12 (qui) último dia do ano; 01/01 (sex) Santa Maria, Mãe de Deus."
+  "Calendário 22/12–01/01: 24/12 (qui) véspera e dia 9 da novena; 25/12 (sex) Natal; 27/12 (dom) Sagrada Família; 31/12 (qui) último dia do ano; 01/01 (sex) Santa Maria, Mãe de Deus.",
+  "23/12: Metricool ainda com 'You have reached your Metricool account limit': os bom dias de 22 e 23/12 e a novena dia 7 (22/12) deram ERROR nas duas redes. Os vídeos de 24/12 (bom dia e novena dia 9) foram agendados mesmo assim; o Fernando precisa resolver o limite/plano do Metricool para voltar a publicar."
  ],
  "pesos_voz": {
   "feminina": 1.2,

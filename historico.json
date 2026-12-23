@@ -2165,5 +2165,42 @@
   "horario_publicacao": "2026-12-23 20:30",
   "metricool_id": 480463164,
   "teste": "T5-novena-de-natal-noite"
+ },
+ {
+  "id": "bomdia-20261224",
+  "data": "2026-12-24",
+  "slot": "bomdia",
+  "serie": "Quinta-feira",
+  "formato": "bom_dia",
+  "tema": "amanhecer",
+  "referencia": "Lucas 1,78",
+  "fundo": "videos",
+  "estilo": "classico",
+  "layout": "baixo",
+  "trilha": "New Dawn (Inspiring)",
+  "voz": "masculina",
+  "cta_tipo": "enviar",
+  "duracao": 53.1,
+  "horario_publicacao": "2026-12-24 06:30",
+  "metricool_id": 482376749
+ },
+ {
+  "id": "novena9-20261224-noite",
+  "data": "2026-12-24",
+  "slot": "noite",
+  "serie": "Novena de Natal — dia 9 de 9",
+  "formato": "oracao",
+  "tema": "noite",
+  "referencia": "Isaías 9,5",
+  "fundo": "videos",
+  "estilo": "montserrat",
+  "layout": "centro",
+  "trilha": "Night Light (Sleepy)",
+  "voz": "feminina",
+  "cta_tipo": "enviar",
+  "duracao": 56.8,
+  "horario_publicacao": "2026-12-24 20:30",
+  "metricool_id": 482376780,
+  "teste": "T7-natal-especial"
  }
 ]
