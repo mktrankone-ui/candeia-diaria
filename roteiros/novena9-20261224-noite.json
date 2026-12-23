@@ -1,0 +1,48 @@
+{
+  "id": "novena9-20261224-noite",
+  "serie": "Novena de Natal — dia 9 de 9",
+  "tema": "noite",
+  "trilha_tema": "noite",
+  "fundo": "videos",
+  "voz": "feminina",
+  "formato": "oracao",
+  "estilo": "montserrat",
+  "layout": "centro",
+  "linhas": [
+    "Hoje é 24 de dezembro, véspera de Natal: reze comigo o último dia da *novena*.",
+    "Esperamos nove dias, e nesta noite Jesus vem morar no meio de *nós*.",
+    "Um menino nasceu para nós, um filho nos foi *dado*.",
+    "Menino Jesus, encontra lugar no meu coração e na minha *casa*.",
+    "Abraça quem vai passar esta noite com saudade de *alguém*.",
+    "Ave Maria, cheia de graça, o Senhor é *convosco*.",
+    "Bendita sois vós entre as mulheres, e bendito é o fruto do vosso ventre, *Jesus*.",
+    "Santa Maria, Mãe de Deus, rogai por nós, pecadores, agora e na hora da nossa *morte*.",
+    "Vem, Menino Jesus, nasce em nós nesta noite *santa*. Amém."
+  ],
+  "referencia": {
+    "linha": 2,
+    "texto": "Isaías 9,5"
+  },
+  "cenas": [
+    "night sky stars",
+    "candle light dark",
+    "starry sky mountains",
+    "church candles",
+    "family hug sunset",
+    "virgin mary statue",
+    "rosary hands",
+    "praying hands light",
+    "church interior light",
+    "moon clouds night"
+  ],
+  "cta": [
+    "Envie para quem você queria *abraçar* hoje",
+    "e escreva: Vem, Menino Jesus"
+  ],
+  "cta_falado": "Envie esta novena para quem você queria abraçar nesta noite, e escreva nos comentários: vem, Menino Jesus.",
+  "cta_tipo": "enviar",
+  "legenda": "Novena de Natal 🕯️ Dia 9 de 9 — véspera de Natal\n\nChegamos ao último dia da novena. Esta noite Jesus nasce, e há lugar para Ele em cada casa que abre a porta. Envie para alguém que você queria abraçar hoje e escreva nos comentários: Vem, Menino Jesus 🙏\n\nFeliz e santo Natal!\n\n#novenadenatal #vesperadenatal #natal #meninojesus #avemaria #oração #catolico #candeiadiaria",
+  "slot": "noite",
+  "data": "2026-12-24",
+  "teste": "T7-natal-especial"
+}

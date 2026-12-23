@@ -1,0 +1,48 @@
+{
+  "id": "bomdia-20261224",
+  "serie": "Quinta-feira",
+  "tema": "amanhecer",
+  "trilha_tema": "amanhecer",
+  "fundo": "videos",
+  "voz": "masculina",
+  "formato": "bom_dia",
+  "estilo": "classico",
+  "layout": "baixo",
+  "rodape": "Bom dia!",
+  "linhas": [
+    "Deus, hoje é quinta-feira, 24 de dezembro, véspera de *Natal*, e eu acordo agradecido.",
+    "Obrigado por mais este dia de espera e de *esperança*.",
+    "Como o sol que nasce do alto, vem visitar a minha *casa*.",
+    "Entrego a Ti a correria de hoje, as compras, a ceia e as *viagens*.",
+    "Que não falte paciência e que sobre *carinho* entre nós.",
+    "Lembra-Te de quem vai passar esta noite sozinho ou com *saudade*.",
+    "Abençoa a minha família e cada pessoa que vai estar *comigo*.",
+    "Nossa Senhora, que esperou Jesus com amor, prepara o meu *coração*.",
+    "Em nome de Jesus, *amém*."
+  ],
+  "referencia": {
+    "linha": 2,
+    "texto": "Lucas 1,78"
+  },
+  "cenas": [
+    "sunrise sky clouds",
+    "golden hour meadow",
+    "sun rays forest",
+    "person walking road sunrise",
+    "family walking field",
+    "lonely road sunset",
+    "family hug sunset",
+    "virgin mary statue",
+    "sunrise cross",
+    "mother child sunset"
+  ],
+  "cta": [
+    "Envie para quem vai passar o Natal *longe*",
+    "e diga que você lembrou dela hoje"
+  ],
+  "cta_falado": "Envie este bom dia para alguém que vai passar o Natal longe de você, e diga que lembrou dessa pessoa hoje.",
+  "cta_tipo": "enviar",
+  "legenda": "Bom dia, Deus 🙏 Quinta-feira, 24 de dezembro\n\nÉ véspera de Natal! No meio da correria de hoje, lembre de quem vai passar esta noite longe ou com saudade. Envie este bom dia para essa pessoa e escreva AMÉM se rezou comigo.\n\n#bomdia #bomdiadeus #quintafeira #24dedezembro #vesperadenatal #natal #oracao #candeiadiaria #catolico",
+  "slot": "bomdia",
+  "data": "2026-12-24"
+}
