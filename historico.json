@@ -2202,5 +2202,47 @@
   "horario_publicacao": "2026-12-24 20:30",
   "metricool_id": 482376780,
   "teste": "T7-natal-especial"
+ },
+ {
+  "id": "bomdia-20261225",
+  "data": "2026-12-25",
+  "slot": "bomdia",
+  "serie": "Sexta-feira",
+  "formato": "bom_dia",
+  "tema": "amanhecer",
+  "referencia": "Lucas 2,11",
+  "fundo": "videos",
+  "estilo": "classico",
+  "layout": "centro",
+  "trilha": "Horizon Line (Hopeful)",
+  "voz": "feminina",
+  "cta_tipo": "enviar",
+  "duracao": 54.9,
+  "horario_publicacao": "2026-12-25 06:30",
+  "metricool_id": 484196582
+ },
+ {
+  "id": "presepio-20261225-noite",
+  "data": "2026-12-25",
+  "slot": "noite",
+  "serie": "Histórias de Natal: o primeiro presépio",
+  "formato": "historia",
+  "tema": "fe",
+  "referencia": "Lucas 2,12",
+  "fundo": "fotos",
+  "estilo": "poppins",
+  "layout": "baixo",
+  "trilha": "Inner Calm (Peaceful)",
+  "voz": "masculina",
+  "cta_tipo": "enviar",
+  "duracao": 46.7,
+  "horario_publicacao": "2026-12-25 20:30",
+  "metricool_id": 484196610,
+  "historia": "São Francisco de Assis e o primeiro presépio (Greccio, 1223)",
+  "fontes": [
+   "https://www.vaticannews.va/pt/igreja/news/2023-12/800-anos-presepio.html",
+   "https://www.vatican.va/content/francesco/pt/apost_letters/documents/papa-francesco-lettera-ap_20191201_admirabile-signum.html",
+   "https://opusdei.org/pt-br/article/o-presepio-de-greccio-escola-de-sobriedade-e-de-alegria/"
+  ]
  }
 ]
