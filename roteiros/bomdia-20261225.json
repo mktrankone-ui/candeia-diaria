@@ -1,0 +1,48 @@
+{
+  "id": "bomdia-20261225",
+  "serie": "Sexta-feira",
+  "tema": "amanhecer",
+  "trilha_tema": "amanhecer",
+  "fundo": "videos",
+  "voz": "feminina",
+  "formato": "bom_dia",
+  "estilo": "classico",
+  "layout": "centro",
+  "rodape": "Bom dia!",
+  "linhas": [
+    "Deus, hoje é sexta-feira, 25 de dezembro, é *Natal*, e o meu coração se alegra.",
+    "Nesta noite nasceu para nós o *Salvador*, o Menino de Belém.",
+    "Obrigada porque Tu quiseste vir morar no meio da nossa *casa*.",
+    "Entra na minha família, nos abraços e até nas *saudades* de hoje.",
+    "Lembra-Te de quem está longe e de quem vai sentir falta de *alguém* à mesa.",
+    "Que a paz do presépio chegue a cada *coração* que eu amo.",
+    "Abençoa as crianças, os avós e quem trabalha neste dia *santo*.",
+    "Maria e José, ensinai-me a acolher Jesus com *simplicidade*.",
+    "Menino Jesus, nasce hoje em mim. Em nome de Jesus, *amém*."
+  ],
+  "referencia": {
+    "linha": 1,
+    "texto": "Lucas 2,11"
+  },
+  "cenas": [
+    "sunrise sky clouds",
+    "sun rays clouds",
+    "family walking field",
+    "family hug sunset",
+    "person standing ocean sunset",
+    "light through trees",
+    "mother child sunset",
+    "virgin mary statue",
+    "sunrise cross",
+    "person arms open sunrise"
+  ],
+  "cta": [
+    "Envie este bom dia de Natal para quem está *longe*",
+    "e escreva: Glória a Deus nas alturas"
+  ],
+  "cta_falado": "Envie este bom dia de Natal para alguém que está longe de você, e escreva nos comentários: Glória a Deus nas alturas.",
+  "cta_tipo": "enviar",
+  "legenda": "Bom dia, Deus 🙏 Sexta-feira, 25 de dezembro: é Natal!\n\nHoje nasceu para nós o Salvador. Envie este bom dia de Natal para alguém que está longe de você e escreva nos comentários: Glória a Deus nas alturas 🙌\n\nFeliz e santo Natal!\n\n#bomdia #bomdiadeus #sextafeira #25dedezembro #natal #feliznatal #meninojesus #oracao #candeiadiaria #catolico",
+  "slot": "bomdia",
+  "data": "2026-12-25"
+}

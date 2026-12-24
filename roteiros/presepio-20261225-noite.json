@@ -1,0 +1,54 @@
+{
+  "id": "presepio-20261225-noite",
+  "serie": "Histórias de Natal: o primeiro presépio",
+  "tema": "fe",
+  "trilha_tema": "paz",
+  "fundo": "fotos",
+  "voz": "masculina",
+  "formato": "historia",
+  "estilo": "poppins",
+  "layout": "baixo",
+  "linhas": [
+    "Você sabe quem montou o primeiro *presépio* da história?",
+    "Foi São Francisco de Assis, no Natal de 1223, na aldeia italiana de *Greccio*.",
+    "Ele queria ver com os próprios olhos como Jesus nasceu *pobre*.",
+    "Pediu a um amigo uma manjedoura com feno, um boi e um *burro*.",
+    "Não havia estátuas: era uma gruta de verdade, numa noite *fria*.",
+    "O povo subiu o monte com velas e tochas, e a noite ficou *clara*.",
+    "Ali, junto da manjedoura, foi celebrada a *Missa* de Natal.",
+    "Francisco cantou o Evangelho e falou com ternura do Menino de *Belém*.",
+    "Desde então, cada presépio lembra que Deus se fez *pequeno* por nós.",
+    "São Francisco de Assis, rogai por nós. *Amém*."
+  ],
+  "referencia": {
+    "linha": 3,
+    "texto": "Lucas 2,12"
+  },
+  "fontes": [
+    "https://www.vaticannews.va/pt/igreja/news/2023-12/800-anos-presepio.html",
+    "https://www.vatican.va/content/francesco/pt/apost_letters/documents/papa-francesco-lettera-ap_20191201_admirabile-signum.html",
+    "https://opusdei.org/pt-br/article/o-presepio-de-greccio-escola-de-sobriedade-e-de-alegria/"
+  ],
+  "cenas": [
+    "church candles",
+    "chapel mountains",
+    "path forest light",
+    "donkey field",
+    "fog forest",
+    "candle light dark",
+    "church altar",
+    "cathedral light",
+    "starry sky mountains",
+    "praying hands light",
+    "candle light"
+  ],
+  "cta": [
+    "Envie para quem monta o *presépio* com você",
+    "Feliz e santo Natal"
+  ],
+  "cta_falado": "Envie esta história para quem monta o presépio com você.",
+  "cta_tipo": "enviar",
+  "legenda": "Histórias de Natal 🕯️ O primeiro presépio\n\nNo Natal de 1223, em Greccio, São Francisco de Assis quis ver como Jesus nasceu pobre: uma gruta, feno, um boi e um burro, e a Missa celebrada junto da manjedoura. Envie para quem monta o presépio com você e escreva AMÉM. Na sua casa tem presépio?\n\n#presepio #natal #saofranciscodeassis #greccio #meninojesus #santos #catolico #igrejacatolica #candeiadiaria",
+  "slot": "noite",
+  "data": "2026-12-25"
+}
