@@ -2023,9 +2023,9 @@
   "duracao": 54.9,
   "fundo": "videos",
   "trilha": {
-   "id": 117,
-   "titulo": "New Dawn (Uplifting)",
-   "url": "https://media.snipsound.com/audio/rf_cin02b_new_dawn_uplifting.mp3"
+   "id": 114,
+   "titulo": "Horizon Line (Hopeful)",
+   "url": "https://media.snipsound.com/audio/rf_cin02a_2_horizon_line_hopeful.mp3"
   },
   "voz": "pt-BR-ThalitaMultilingualNeural",
   "tipo_voz": "feminina",
@@ -2038,12 +2038,12 @@
   "url": "https://raw.githubusercontent.com/mktrankone-ui/candeia-diaria/videos/presepio-20261225-noite.mp4",
   "serie": "Histórias de Natal: o primeiro presépio",
   "legenda": "Histórias de Natal 🕯️ O primeiro presépio\n\nNo Natal de 1223, em Greccio, São Francisco de Assis quis ver como Jesus nasceu pobre: uma gruta, feno, um boi e um burro, e a Missa celebrada junto da manjedoura. Envie para quem monta o presépio com você e escreva AMÉM. Na sua casa tem presépio?\n\n#presepio #natal #saofranciscodeassis #greccio #meninojesus #santos #catolico #igrejacatolica #candeiadiaria",
-  "duracao": 57.6,
+  "duracao": 46.7,
   "fundo": "fotos",
   "trilha": {
-   "id": 96,
-   "titulo": "Floating Light (Peaceful)",
-   "url": "https://media.snipsound.com/audio/rf_amb01a_floating_light_peaceful.mp3"
+   "id": 457,
+   "titulo": "Inner Calm (Peaceful)",
+   "url": "https://media.snipsound.com/audio/rf_med01a_inner_calm_peaceful.mp3"
   },
   "voz": "pt-BR-AntonioNeural",
   "tipo_voz": "masculina",
