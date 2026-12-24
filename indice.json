@@ -2014,5 +2014,41 @@
   "cta_tipo": "enviar",
   "formato": "oracao",
   "motor_voz": "edge"
+ },
+ "bomdia-20261225": {
+  "arquivo": "bomdia-20261225.mp4",
+  "url": "https://raw.githubusercontent.com/mktrankone-ui/candeia-diaria/videos/bomdia-20261225.mp4",
+  "serie": "Sexta-feira",
+  "legenda": "Bom dia, Deus 🙏 Sexta-feira, 25 de dezembro: é Natal!\n\nHoje nasceu para nós o Salvador. Envie este bom dia de Natal para alguém que está longe de você e escreva nos comentários: Glória a Deus nas alturas 🙌\n\nFeliz e santo Natal!\n\n#bomdia #bomdiadeus #sextafeira #25dedezembro #natal #feliznatal #meninojesus #oracao #candeiadiaria #catolico",
+  "duracao": 54.9,
+  "fundo": "videos",
+  "trilha": {
+   "id": 117,
+   "titulo": "New Dawn (Uplifting)",
+   "url": "https://media.snipsound.com/audio/rf_cin02b_new_dawn_uplifting.mp3"
+  },
+  "voz": "pt-BR-ThalitaMultilingualNeural",
+  "tipo_voz": "feminina",
+  "cta_tipo": "enviar",
+  "formato": "bom_dia",
+  "motor_voz": "edge"
+ },
+ "presepio-20261225-noite": {
+  "arquivo": "presepio-20261225-noite.mp4",
+  "url": "https://raw.githubusercontent.com/mktrankone-ui/candeia-diaria/videos/presepio-20261225-noite.mp4",
+  "serie": "Histórias de Natal: o primeiro presépio",
+  "legenda": "Histórias de Natal 🕯️ O primeiro presépio\n\nNo Natal de 1223, em Greccio, São Francisco de Assis quis ver como Jesus nasceu pobre: uma gruta, feno, um boi e um burro, e a Missa celebrada junto da manjedoura. Envie para quem monta o presépio com você e escreva AMÉM. Na sua casa tem presépio?\n\n#presepio #natal #saofranciscodeassis #greccio #meninojesus #santos #catolico #igrejacatolica #candeiadiaria",
+  "duracao": 57.6,
+  "fundo": "fotos",
+  "trilha": {
+   "id": 96,
+   "titulo": "Floating Light (Peaceful)",
+   "url": "https://media.snipsound.com/audio/rf_amb01a_floating_light_peaceful.mp3"
+  },
+  "voz": "pt-BR-AntonioNeural",
+  "tipo_voz": "masculina",
+  "cta_tipo": "enviar",
+  "formato": "historia",
+  "motor_voz": "edge"
  }
 }

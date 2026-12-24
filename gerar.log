@@ -1,57 +1,123 @@
-== bomdia-20261224
-ok 0 golden hour meadow 123207 | forest, tree, pine tree, woodland, meadow, sunlight, sunbeam, lens flare, golden hour, green, grass, nature, landscape, countryside, summer, camera movement, tracking shot, sun, deciduous tree, clearing
-ok 1 sunrise ocean 262918 | sunrise, dawn, nature, sun, sky, ocean, waves, horizon, morning, serene, calm, water, reflection, clouds, coastline, sea, early, daybreak, golden, tranquil
-ok 2 sun rays forest 366356 | trees, sunlight, nature, park, sun rays, calm, meditation, peaceful, branches, old fortress, greenery, landscape, outdoors, serenity, scenic, tranquil, forest, shade, path, daylight
-ok 3 person walking road sunrise 109271 | hiking, walking, man, alone, nature, forest, fog, mist, morning, early, sunrise, peaceful, path, dirt, tree, sky, landscape, serene, solitude, journey
-ok 4 couple walking sunset 44289 | sunset, beach, ocean, cloud, sky, twilight, shoreline, sand, wave, reflection, person, walking, silhouette, seascape, dusk, evening, horizon, orange, blue, calm
-ok 5 lonely road sunset 132570 | trees, forest, Madagascar, Africa, nature, landscape, baobabs, sunset, dusty, road, safari, view, travel, adventure, African, bark, branches, outdoor, scenic, sunset
-ok 6 golden hour meadow 130186 | sunrise, tree, fog, field, forest, meadow, drone, aerial view, countryside, nature, morning, dawn, mist, sunlight, golden hour, landscape, rural, horizon, tranquil, Netherlands, Drenthe
-ok 7 sunrise field 129079 | sunrise, mist, fog, countryside, field, woodland, tree, aerial-view, drone, dawn, morning, sunlight, landscape, rural, Netherlands, Drenthe, agriculture, horizon, cloud, tranquil
-ok 8 sun rays forest 333819 | Netherlands, Drenthe, winter, snow, frost, cow, cattle, grazing, meadow, pasture, countryside, landscape, low sun, sun, forest, mist, cold, white, livestock, walking
-ok 9 person arms open sunrise 154573 | snow-covered road, winter, forest, sunrise, dawn, tree, frost, woodland, landscape, nature, scenic, forward motion, point of view, tracking shot, snow, Netherlands, Drenthe, Dwingelderveld, national park, tranquil, cold, open landscape
+== bomdia-20261225
+ok 0 sunrise sky clouds 1756 | sea, beach, sunrise, colors, orange, mood, North-Sea, calm, horizon, nature, scenic, landscape, reflection, waves, sky, tranquility, dawn, coastline, ocean, clouds
+ok 1 sun rays clouds 8451 | sunset, sky, clouds, evening, dusk, darkness, cloud formation, natural, blue, moody, atmosphere, weather, summer, sun, yellow, reddish, orange, twilight, peaceful, serene
+ok 2 family walking field 119066 | lioness, lion, wildlife, mammal, predator, walking, savanna, grassland, Africa, lion group, feline, green, nature, wilderness, habitat, acacia, tree, field, side-view, daylight
+ok 3 sunrise sky clouds 209004 | beach, sea, sunset, sunrise, sky, beautiful, waves, sand, reflection, orange, clouds, serene, ocean, horizon, water, peaceful, glow, dusk, dawn, nature
+ok 4 person standing ocean sunset 60457 | beach, sunset, silhouette, person, rock, rocky-shore, ocean, wave, coastline, horizon, orange-sky, cloud, group, standing, seascape, coastal-landscape, evening, Newport, Rhode Island, United States
+ok 5 light through trees 235064 | forest, tree, conifer, pine, evergreen, sunlight, sunbeam, lens flare, backlight, woodland, branch, tree trunk, shadow, nature, outdoors, scenic, tranquil, sunlight through trees, slow motion, green
+ok 6 golden hour meadow 122249 | sunset, tree, forest, meadow, countryside, landscape, nature, golden hour, sunlight, backlight, sky, horizon, grassland, field, woodland, tranquility, evening, silhouette, wide shot, static shot, green
+ok 7 golden hour meadow 171879 | dry grass, grass, wild grass, seed head, meadow, sunset, sunlight, backlight, breeze, swaying, nature, field, golden hour, evening, silhouette, warm light, outdoors, plant, close-up, tranquil
+ok 8 golden hour meadow 178721 | sunset, meadow, oak tree, countryside, landscape, golden hour, sunlight, silhouette, tree canopy, grass, evening, nature, calm, scenic, rural, cloud, orange sky, Netherlands, Drenthe, slow pan
+ok 9 sunrise ocean 348471 | sunrise, calm, rock, sea, sunset, beach, light, tranquil, stone, ocean, serene, calmness, sunlight, smooth, peaceful, shore, vibrant, sun, illumination, warmth
 AVISO: narração pelo edge-tts (não oficial). Cadastre AZURE_SPEECH_KEY antes de monetizar.
-trilha 119 New Dawn (Inspiring)
-[vost#0:0/rawvideo @ 0x55a87dcfee00] Error submitting a packet to the muxer: Broken pipe
+trilha 117 New Dawn (Uplifting)
+[vost#0:0/rawvideo @ 0x561d808ca0c0] Error submitting a packet to the muxer: Broken pipe
     Last message repeated 1 times
-[out#0/rawvideo @ 0x55a87dcfea80] Error muxing a packet
-[out#0/rawvideo @ 0x55a87dcfea80] Task finished with error code: -32 (Broken pipe)
-[out#0/rawvideo @ 0x55a87dcfea80] Terminating thread with return code -32 (Broken pipe)
-[vost#0:0/rawvideo @ 0x5618bfdd4e00] ok bomdia-20261224 (53.1s, fundo=videos, voz=pt-BR-AntonioNeural)
-== novena9-20261224-noite
-ok 4 couple hug sunset 301635 | couple, silhouette, sunset, romantic, embrace, outdoors, evening, love, intimacy, balcony, sky, peaceful, connection, dusk, tenderness, warmth, scenic, affection, together, twilight
-ok 8 cathedral light 42472 | church, religion, god, light, holy, trinity, jesus, cathedral, europe, catholic, architecture, faith, gothic, prayer, pew, altar, christianity, cross, christian, historical
+[out#0/rawvideo @ 0x561d808c01c0] Error muxing a packet
+[out#0/rawvideo @ 0x561d808c01c0] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x561d808c01c0] Terminating thread with return code -32 (Broken pipe)
+[vost#0:0/rawvideo @ 0x56162f74a140] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x56162f7071c0] Error muxing a packet
+[out#0/rawvideo @ 0x56162f7071c0] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x56162f7071c0] Terminating thread with return code -32 (Broken pipe)
+ok bomdia-20261225 (54.9s, fundo=videos, voz=pt-BR-ThalitaMultilingualNeural)
+== presepio-20261225-noite
+ok 0 church interior light 845484 | candle, flame, church, prayer, worship, religion, orthodox, faith, spiritual, devotion, ritual, sanctuary, interior, bokeh, golden, light, burning, wax, memorial, peace
+ok 1 cross hill sky 4435921 | church, snow, winter, village, hill, Luxembourg, Kautenbach, church tower, spire, cross, railway, overhead wire, railway track, valley, forest, roof, landscape, religion, cold, snowy landscape
+download falhou 5966160 HTTP Error 429: Too Many Requests
+download falhou 8097876 HTTP Error 429: Too Many Requests
+download falhou 5039459 HTTP Error 429: Too Many Requests
+download falhou 4526661 HTTP Error 429: Too Many Requests
+download falhou 6948694 HTTP Error 429: Too Many Requests
+download falhou 7456919 HTTP Error 429: Too Many Requests
+download falhou 5291792 HTTP Error 429: Too Many Requests
+download falhou 6937687 HTTP Error 429: Too Many Requests
+download falhou 7302715 HTTP Error 429: Too Many Requests
+download falhou 4725379 HTTP Error 429: Too Many Requests
+download falhou 6918240 HTTP Error 429: Too Many Requests
+download falhou 7202040 HTTP Error 429: Too Many Requests
+download falhou 8357208 HTTP Error 429: Too Many Requests
+download falhou 5032474 HTTP Error 429: Too Many Requests
+download falhou 7524771 HTTP Error 429: Too Many Requests
+download falhou 7666546 HTTP Error 429: Too Many Requests
+download falhou 2663814 HTTP Error 429: Too Many Requests
+download falhou 7543513 HTTP Error 429: Too Many Requests
+download falhou 4878716 HTTP Error 429: Too Many Requests
+download falhou 4530025 HTTP Error 429: Too Many Requests
+download falhou 4714148 HTTP Error 429: Too Many Requests
+download falhou 5170532 HTTP Error 429: Too Many Requests
+download falhou 211078 HTTP Error 429: Too Many Requests
+ok 2 path forest light 7822163 | hiking, path, walker, forest, nature, alone, course
+download falhou 8018130 HTTP Error 429: Too Many Requests
+download falhou 8015357 HTTP Error 429: Too Many Requests
+download falhou 4538172 HTTP Error 429: Too Many Requests
+download falhou 2931671 HTTP Error 429: Too Many Requests
+download falhou 80097 HTTP Error 429: Too Many Requests
+download falhou 80099 HTTP Error 429: Too Many Requests
+download falhou 55405 HTTP Error 429: Too Many Requests
+download falhou 6704376 HTTP Error 429: Too Many Requests
+download falhou 776504 HTTP Error 429: Too Many Requests
+download falhou 368970 HTTP Error 429: Too Many Requests
+download falhou 1541117 HTTP Error 429: Too Many Requests
+download falhou 2669738 HTTP Error 429: Too Many Requests
+download falhou 3172480 HTTP Error 429: Too Many Requests
+download falhou 3102264 HTTP Error 429: Too Many Requests
+download falhou 2927990 HTTP Error 429: Too Many Requests
+ok 3 praying hands light 7779543 | portrait, male, prayer, praying, hands, palms together, clasped hands, devotion, spirituality, worship, respect, greeting, namaste, meditation, calm, contemplation, yellow shirt, orange background, warm light, studio portrait
+ok 4 fog forest 5385056 | forest, tree, eucalyptus, road, mist, fog, woodland, nature, landscape, scenic, rural, outdoor, green, travel, journey, serene, tranquil, wilderness, path, canopy
+ok 5 candle light dark 616420 | candle, candlelight, flame, wax, droplet, waterdrop, glass, reflection, glow, warm, dark, black-background, closeup, moody, cozy, illumination, still-life, soft-light, meditation, calm
+ok 6 church altar 7567794 | Limburg Cathedral, cathedral, church, interior, nave, Romanesque, architecture, stone, arch, column, vault, altar, sanctuary, pew, chandelier, aisle, Christianity, religion, medieval, Germany, Hessen, Germany, Limburg
+ok 7 cathedral light 3417820 | prague, praha, czechia, church, interior, gothic, vault, arch, ceiling, window, tracery, stone, architecture, historic, cathedral, chapel, monastery, religion, light, hall
+ok 8 church interior light 102491 | cloister, monastery, corridor, vault, gothic, arch, arcade, window, stone, historic, medieval, architecture, interior, passage, shadow, light, perspective, hallway, church, old
+ok 9 praying hands light 7830281 | woman, candle, flame, prayer, praying, hands, long-hair, spirituality, meditation, devotion, ritual, contemplation, hope, monochrome, black-and-white, candlelight, votive, dramatic-light, introspection, solemn
+ok 10 candle light 4449673 | bokeh, night, dark, lights, candle, darkness, mood, black candle, black candles, black bokeh, bokeh, bokeh, bokeh, bokeh, bokeh
 AVISO: narração pelo edge-tts (não oficial). Cadastre AZURE_SPEECH_KEY antes de monetizar.
-trilha 464 Night Light (Sleepy)
-[vost#0:0/rawvideo @ 0x55a0077f6580] Error submitting a packet to the muxer: Broken pipe
-    Last message repeated 1 times
-[out#0/rawvideo @ 0x55a0077f6200] Error muxing a packet
-[out#0/rawvideo @ 0x55a0077f6200] Task finished with error code: -32 (Broken pipe)
-[out#0/rawvideo @ 0x55a0077f6200] Terminating thread with return code -32 (Broken pipe)
-[vost#0:0/rawvideo @ 0x564e230d1280] Error submitting a packet to the muxer: Broken pipe
-    Last message repeated 1 times
-[out#0/rawvideo @ 0x564e23153300] Error muxing a packet
-[out#0/rawvideo @ 0x564e23153300] Task finished with error code: -32 (Broken pipe)
-[out#0/rawvideo @ 0x564e23153300] Terminating thread with return code -32 (Broken pipe)
-ok novena9-20261224-noite (56.8s, fundo=videos, voz=pt-BR-ThalitaMultilingualNeural)
+trilha 96 Floating Light (Peaceful)
+foto inválida ignorada: /home/runner/work/candeia-diaria/candeia-diaria/trabalho/presepio-20261225-noite/fundo/02-211078.jpg
+foto inválida ignorada: /home/runner/work/candeia-diaria/candeia-diaria/trabalho/presepio-20261225-noite/fundo/02-2663814.jpg
+foto inválida ignorada: /home/runner/work/candeia-diaria/candeia-diaria/trabalho/presepio-20261225-noite/fundo/02-4526661.jpg
+foto inválida ignorada: /home/runner/work/candeia-diaria/candeia-diaria/trabalho/presepio-20261225-noite/fundo/02-4530025.jpg
+foto inválida ignorada: /home/runner/work/candeia-diaria/candeia-diaria/trabalho/presepio-20261225-noite/fundo/02-4714148.jpg
+foto inválida ignorada: /home/runner/work/candeia-diaria/candeia-diaria/trabalho/presepio-20261225-noite/fundo/02-4725379.jpg
+foto inválida ignorada: /home/runner/work/candeia-diaria/candeia-diaria/trabalho/presepio-20261225-noite/fundo/02-4878716.jpg
+foto inválida ignorada: /home/runner/work/candeia-diaria/candeia-diaria/trabalho/presepio-20261225-noite/fundo/02-5032474.jpg
+foto inválida ignorada: /home/runner/work/candeia-diaria/candeia-diaria/trabalho/presepio-20261225-noite/fundo/02-5039459.jpg
+foto inválida ignorada: /home/runner/work/candeia-diaria/candeia-diaria/trabalho/presepio-20261225-noite/fundo/02-5170532.jpg
+foto inválida ignorada: /home/runner/work/candeia-diaria/candeia-diaria/trabalho/presepio-20261225-noite/fundo/02-5291792.jpg
+foto inválida ignorada: /home/runner/work/candeia-diaria/candeia-diaria/trabalho/presepio-20261225-noite/fundo/02-5966160.jpg
+foto inválida ignorada: /home/runner/work/candeia-diaria/candeia-diaria/trabalho/presepio-20261225-noite/fundo/02-6918240.jpg
+foto inválida ignorada: /home/runner/work/candeia-diaria/candeia-diaria/trabalho/presepio-20261225-noite/fundo/02-6937687.jpg
+foto inválida ignorada: /home/runner/work/candeia-diaria/candeia-diaria/trabalho/presepio-20261225-noite/fundo/02-6948694.jpg
+foto inválida ignorada: /home/runner/work/candeia-diaria/candeia-diaria/trabalho/presepio-20261225-noite/fundo/02-7202040.jpg
+foto inválida ignorada: /home/runner/work/candeia-diaria/candeia-diaria/trabalho/presepio-20261225-noite/fundo/02-7302715.jpg
+foto inválida ignorada: /home/runner/work/candeia-diaria/candeia-diaria/trabalho/presepio-20261225-noite/fundo/02-7456919.jpg
+foto inválida ignorada: /home/runner/work/candeia-diaria/candeia-diaria/trabalho/presepio-20261225-noite/fundo/02-7524771.jpg
+foto inválida ignorada: /home/runner/work/candeia-diaria/candeia-diaria/trabalho/presepio-20261225-noite/fundo/02-7543513.jpg
+foto inválida ignorada: /home/runner/work/candeia-diaria/candeia-diaria/trabalho/presepio-20261225-noite/fundo/02-7666546.jpg
+foto inválida ignorada: /home/runner/work/candeia-diaria/candeia-diaria/trabalho/presepio-20261225-noite/fundo/02-8097876.jpg
+foto inválida ignorada: /home/runner/work/candeia-diaria/candeia-diaria/trabalho/presepio-20261225-noite/fundo/02-8357208.jpg
+foto inválida ignorada: /home/runner/work/candeia-diaria/candeia-diaria/trabalho/presepio-20261225-noite/fundo/03-1541117.jpg
+foto inválida ignorada: /home/runner/work/candeia-diaria/candeia-diaria/trabalho/presepio-20261225-noite/fundo/03-2669738.jpg
+foto inválida ignorada: /home/runner/work/candeia-diaria/candeia-diaria/trabalho/presepio-20261225-noite/fundo/03-2927990.jpg
+foto inválida ignorada: /home/runner/work/candeia-diaria/candeia-diaria/trabalho/presepio-20261225-noite/fundo/03-2931671.jpg
+foto inválida ignorada: /home/runner/work/candeia-diaria/candeia-diaria/trabalho/presepio-20261225-noite/fundo/03-3102264.jpg
+foto inválida ignorada: /home/runner/work/candeia-diaria/candeia-diaria/trabalho/presepio-20261225-noite/fundo/03-3172480.jpg
+foto inválida ignorada: /home/runner/work/candeia-diaria/candeia-diaria/trabalho/presepio-20261225-noite/fundo/03-368970.jpg
+foto inválida ignorada: /home/runner/work/candeia-diaria/candeia-diaria/trabalho/presepio-20261225-noite/fundo/03-4538172.jpg
+foto inválida ignorada: /home/runner/work/candeia-diaria/candeia-diaria/trabalho/presepio-20261225-noite/fundo/03-55405.jpg
+foto inválida ignorada: /home/runner/work/candeia-diaria/candeia-diaria/trabalho/presepio-20261225-noite/fundo/03-6704376.jpg
+foto inválida ignorada: /home/runner/work/candeia-diaria/candeia-diaria/trabalho/presepio-20261225-noite/fundo/03-776504.jpg
+foto inválida ignorada: /home/runner/work/candeia-diaria/candeia-diaria/trabalho/presepio-20261225-noite/fundo/03-80097.jpg
+foto inválida ignorada: /home/runner/work/candeia-diaria/candeia-diaria/trabalho/presepio-20261225-noite/fundo/03-80099.jpg
+foto inválida ignorada: /home/runner/work/candeia-diaria/candeia-diaria/trabalho/presepio-20261225-noite/fundo/03-8015357.jpg
+foto inválida ignorada: /home/runner/work/candeia-diaria/candeia-diaria/trabalho/presepio-20261225-noite/fundo/03-8018130.jpg
+ok presepio-20261225-noite (57.6s, fundo=fotos, voz=pt-BR-AntonioNeural)
 2 vídeo(s) gerado(s)
-[vost#0:0/rawvideo @ 0x5580a7bbdfc0] Error submitting a packet to the muxer: Broken pipe
+[vost#0:0/rawvideo @ 0x55a74a7701c0] Error submitting a packet to the muxer: Broken pipe
     Last message repeated 1 times
-[out#0/rawvideo @ 0x5580a7b9ac80] Error muxing a packet
-[out#0/rawvideo @ 0x5580a7b9ac80] Task finished with error code: -32 (Broken pipe)
-[out#0/rawvideo @ 0x5580a7b9ac80] Terminating thread with return code -32 (Broken pipe)
-[vost#0:0/rawvideo @ 0x56183bece280] Error submitting a packet to the muxer: Broken pipe
-    Last message repeated 1 times
-[out#0/rawvideo @ 0x56183bf50300] Error muxing a packet
-[out#0/rawvideo @ 0x56183bf50300] Task finished with error code: -32 (Broken pipe)
-[vost#0:0/rawvideo @ 0x55a832056580] Error submitting a packet to the muxer: Broken pipe
-    Last message repeated 1 times
-[out#0/rawvideo @ 0x55a832056200] Error muxing a packet
-[out#0/rawvideo @ 0x55a832056200] Task finished with error code: -32 (Broken pipe)
-[out#0/rawvideo @ 0x55a832056200] Terminating thread with return code -32 (Broken pipe)
-[out#0/rawvideo @ 0x56183bf50300] Terminating thread with return code -32 (Broken pipe)
-[out#0/rawvideo @ 0x56183bf50300] Error writing trailer: Broken pipe
-[out#0/rawvideo @ 0x56183bf50300] Error closing file: Broken pipe
-[out#0/rawvideo @ 0x55a832056200] Error writing trailer: Broken pipe
-[out#0/rawvideo @ 0x55a832056200] Error closing file: Broken pipe
-[out#0/rawvideo @ 0x5580a7b9ac80] Error writing trailer: Broken pipe
-[out#0/rawvideo @ 0x5580a7b9ac80] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x55a74a76fe40] Error muxing a packet
+[out#0/rawvideo @ 0x55a74a76fe40] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x55a74a76fe40] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x55a74a76fe40] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x55a74a76fe40] Error closing file: Broken pipe
