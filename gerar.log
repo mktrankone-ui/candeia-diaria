@@ -1,113 +1,158 @@
 == bomdia-20261227
-ok 0 sunrise field 128306 | sunrise, dawn, aerial, drone, farmland, field, agriculture, forest, woodland, mist, fog, morning, landscape, countryside, sun, sunlight, horizon, cloud, green, rural
-ok 1 golden hour meadow 178710 | sunset, tree, oak, field, heathland, landscape, nature, forest, meadow, grass, silhouette, golden-hour, countryside, Netherlands, Drenthe, evening, tranquil, sky, cloud, pan
-ok 2 golden hour meadow 177082 | sunrise, morning, fog, mist, meadow, grassland, woodland, tree, shrub, silhouette, sunlight, golden hour, landscape, nature, scenic, Netherlands, Drenthe, Dwingelderveld, national park, dawn, golden
-ok 3 sunrise ocean 364088 | nature, landscape, sea, sun, sunrise, sunlight, horizon, summer, beach, coast, waves, dawn, twilight, reflection, sand, serene, calmness, ocean, morning, sky
-ok 4 sunrise field 129081 | mist, fog, field, farmland, tractor, tree, forest, sunrise, dawn, morning, aerial, drone, rural, landscape, road, agriculture, horizon, silhouette, pasture, low-cloud
-ok 5 person standing ocean sunset 54081 | ocean, waves, sunset, sun, water, nature, sea, splash, shore, beach, tranquil, coastline, calm, serenity, horizon, dusk, twilight, landscape, scenic, peaceful
-ok 6 sunrise field 16288 | field, nature, sunlight, grass, vegetation, landscape, countryside, sunset, rolling, hills, outdoor, scenic, tranquil, golden, serene, meadow, pastoral, idyllic, sunrise, plain
-ok 7 sunrise field 144679 | rooster, awakening, morning, sunrise, field, corral, hen, farm
-ok 8 sunrise ocean 146626 | ocean, sea, sunrise, coast, rocky shore, wave, sunlight, reflection, horizon, island, seascape, dawn, cloud, golden hour, water, nature, tranquility, surf, rock, morning sky, coastal landscape
+ok 0 sunrise field 179804 | sunrise, fog, mist, landscape, Netherlands, Drenthe, rural, aerial, drone, dawn, horizon, woodland, tree, field, nature, morning, sky, orange, atmospheric, calm
+ok 1 cross hill sky 33652 | cross, mountain, summit, nature, landscape, sky, clouds, peak, outdoor, rock, hill, view, panoramic, blue-sky, wilderness, scene, tranquil, serene, horizon, majestic
+ok 5 person standing ocean sunset 223551 | sea, ocean, sky, nature, sunset, purple, clouds, waves, horizon, beach, twilight, dusk, pink, reflection, water, serene, calm, shore, evening, tranquil
+ok 8 sunrise ocean 262915 | sunrise, dawn, nature, sun, sky, ocean, beach, waves, orange, clouds, peaceful, horizon, golden, scenic, sunlight, coastline, calm, landscape, beautiful, reflection
 AVISO: narração pelo edge-tts (não oficial). Cadastre AZURE_SPEECH_KEY antes de monetizar.
-trilha 116 Horizon Line (Uplifting)
-[vost#0:0/rawvideo @ 0x557a4ebd8e40] Error submitting a packet to the muxer: Broken pipe
+trilha 510 The First Dance (Hopeful)
+[vost#0:0/rawvideo @ 0x5647bd710280] Error submitting a packet to the muxer: Broken pipe
     Last message repeated 1 times
-[out#0/rawvideo @ 0x557a4ebd8ac0] Error muxing a packet
-[out#0/rawvideo @ 0x557a4ebd8ac0] Task finished with error code: -32 (Broken pipe)
-[out#0/rawvideo @ 0x557a4ebd8ac0] Terminating thread with return code -32 (Broken pipe)
-[vost#0:0/rawvideo @ 0x558629834080] Error submitting a packet to the muxer: Broken pipe
-    Last message repeated 1 times
-[out#0/rawvideo @ 0x558629834400] Error muxing a packet
-[out#0/rawvideo @ 0x558629834400] Task finished with error code: -32 (Broken pipe)
-[out#0/rawvideo @ 0x558629834400] Terminating thread with return code -32 (Broken pipe)
-[vost#0:0/rawvideo @ 0x562fd5224000] Error submitting a packet to the muxer: Broken pipe
-    Last message repeated 1 times
-[out#0/rawvideo @ 0x562fd51a5b00] Error muxing a packet
-[out#0/rawvideo @ 0x562fd51a5b00] Task finished with error code: -32 (Broken pipe)
-[out#0/rawvideo @ 0x562fd51a5b00] Terminating thread with return code -32 (Broken pipe)
-[vost#0:0/rawvideo @ 0x56267b6d9540] Error submitting a packet to the muxer: Broken pipe
-    Last message repeated 1 times
-[out#0/rawvideo @ 0x56267b6da540] Error muxing a packet
-[out#0/rawvideo @ 0x56267b6da540] Task finished with error code: -32 (Broken pipe)
-[out#0/rawvideo @ 0x56267b6da540] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x5647bd6b3880] Error muxing a packet
+[out#0/rawvideo @ 0x5647bd6b3880] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x5647bd6b3880] Terminating thread with return code -32 (Broken pipe)
 ok bomdia-20261227 (47.1s, fundo=videos, voz=pt-BR-ThalitaMultilingualNeural)
 == bomdia-20261228
-ok 0 sunrise ocean 245316 | sea turtle, hatchling, baby turtle, nesting, beach, sand, shore, crawl, track, ocean, marine, wildlife, reptile, coast, sunrise, sunset, golden-hour, nature, conservation, survival
-ok 1 morning mist lake 6706182 | mountain, fog, mist, cloud, forest, pine, tree, landscape, valley, hill, road, cabin, moody, dramatic, morning, dawn, nature, wilderness, evergreen, alpine
-ok 2 mother child sunset 2972208 | mother, baby, family, parent, child, woman, portrait, indoor, home, armchair, fireplace, smile, holding, sitting, cozy, maternity, care, love, infant, lifestyle
-ok 3 family walking beach sunset 10333084 | pier, ocean, sea, sunset, coast, beach, wooden-pier, seaside-building, architecture, boardwalk, wave, shoreline, seawall, person, walking, golden-hour, clear-sky, tranquil, coastal, travel, United States, Santa Barbara, California
-ok 4 sunrise field 2737920 | moon, cornfield, field, hill, forest, tree, sky, cloud, blue, green, sunrise, dawn, morning, landscape, nature, rural, countryside, outdoor, scenic, tranquil
-ok 5 candle light 6830921 | first advent, candle, flame, light, decoration, christmas, advent
-ok 6 wheat field sunset 6553985 | harvested field, wheat stubble, crop, agriculture, farmland, rural landscape, harvest, golden hour, sunset, late summer, tree, field edge, furrow, straw, cereal crop, countryside, evening light, blue sky, nature, landscape
-ok 7 sunbeam forest 1109180 | forest, fog, sunlight, sunbeam, tree, woodland, mist, backlight, nature, serene, calm, morning, pine, conifer, silhouette, atmospheric, landscape, outdoor, green, haze
-ok 8 sunrise ocean 8143382 | paddleboard, stand-up-paddleboarding, watercraft, bow, point-of-view, open-water, sea, ocean, water, wave, horizon, sunrise, sunset, sky, blue, green, reflection, outdoor, recreation, serenity
+download falhou 2422866 HTTP Error 429: Too Many Requests
+download falhou 3111209 HTTP Error 429: Too Many Requests
+download falhou 3215287 HTTP Error 429: Too Many Requests
+ok 0 cross sunset 2395403 | cross, sunset, silhouette, sea, sun, religion, christian, orthodox, monastery, mount-athos, greece, seascape, dusk, horizon, sky, coast, spiritual, tranquil, meditation, pilgrimage, Greece, Saint Anne skete
+download falhou 4562797 HTTP Error 429: Too Many Requests
+download falhou 2603650 HTTP Error 429: Too Many Requests
+download falhou 123647 HTTP Error 429: Too Many Requests
+download falhou 477640 HTTP Error 429: Too Many Requests
+download falhou 224759 HTTP Error 429: Too Many Requests
+download falhou 4215587 HTTP Error 429: Too Many Requests
+download falhou 846707 HTTP Error 429: Too Many Requests
+download falhou 1043221 HTTP Error 429: Too Many Requests
+download falhou 7417771 HTTP Error 429: Too Many Requests
+download falhou 2658938 HTTP Error 429: Too Many Requests
+ok 1 morning mist lake 1840178 | fog, lake, mountain, forest, reflection, mist, water, shore, pine, evergreen, wilderness, landscape, nature, tranquil, moody, scenic, outdoor, green, blue, morning
+ok 2 mother child sunset 5469313 | mother, toddler, beach, lifting, child, family, parent, woman, bonding, joy, seaside, ocean, sky, summer, sunlight, striped-shirt, infant, carefree, love, portrait
+download falhou 5084307 HTTP Error 429: Too Many Requests
+download falhou 3783893 HTTP Error 429: Too Many Requests
+download falhou 2571045 HTTP Error 429: Too Many Requests
+download falhou 4752353 HTTP Error 429: Too Many Requests
+download falhou 3137039 HTTP Error 429: Too Many Requests
+download falhou 2671831 HTTP Error 429: Too Many Requests
+download falhou 1771399 HTTP Error 429: Too Many Requests
+download falhou 997003 HTTP Error 429: Too Many Requests
+download falhou 346719 HTTP Error 429: Too Many Requests
+download falhou 5497423 HTTP Error 429: Too Many Requests
+download falhou 935941 HTTP Error 429: Too Many Requests
+download falhou 8063426 HTTP Error 429: Too Many Requests
+download falhou 4945097 HTTP Error 429: Too Many Requests
+download falhou 7431825 HTTP Error 429: Too Many Requests
+ok 3 family walking beach sunset 642156 | father, child, family, parent, silhouette, beach, seaside, shore, sea, sunset, sun, sky, cloud, water, wave, sand, summer, vacation, togetherness, backview
+ok 4 church interior light 218840 | church, cathedral, interior, altar, nave, pew, aisle, dome, skylight, sunbeam, light-ray, cross, chapel, sanctuary, faith, religion, spiritual, prayer, sacred, architecture
+download falhou 354231 HTTP Error 429: Too Many Requests
+download falhou 3854101 HTTP Error 429: Too Many Requests
+download falhou 6881415 HTTP Error 429: Too Many Requests
+download falhou 2986722 HTTP Error 429: Too Many Requests
+download falhou 1087119 HTTP Error 429: Too Many Requests
+download falhou 3953423 HTTP Error 429: Too Many Requests
+ok 5 candle light 8454262 | christmas, candle, centerpiece, evergreen, wreath, bauble, pinecone, fairy-light, ornament, heart-ornament, red, gold, festive, holiday, decoration, warm-glow, flame, glass-jar, table-setting, cozy
+download falhou 5241912 HTTP Error 429: Too Many Requests
+download falhou 9971550 HTTP Error 429: Too Many Requests
+download falhou 6844359 HTTP Error 429: Too Many Requests
+download falhou 3970041 HTTP Error 429: Too Many Requests
+download falhou 8040808 HTTP Error 429: Too Many Requests
+download falhou 5334515 HTTP Error 429: Too Many Requests
+download falhou 5541118 HTTP Error 429: Too Many Requests
+download falhou 6396340 HTTP Error 429: Too Many Requests
+download falhou 5297676 HTTP Error 429: Too Many Requests
+download falhou 5360509 HTTP Error 429: Too Many Requests
+download falhou 5374221 HTTP Error 429: Too Many Requests
+download falhou 220735 HTTP Error 429: Too Many Requests
+download falhou 7605290 HTTP Error 429: Too Many Requests
+download falhou 8056934 HTTP Error 429: Too Many Requests
+ok 6 wheat field sunset 2581737 | woman, hand, wheat, field, sunset, golden-hour, summer, dress, floral, bracelet, backlit, sunlight, nature, outdoor, harvest, rural, countryside, evening, warm, silhouette
+download falhou 411491 HTTP Error 429: Too Many Requests
+download falhou 5011254 HTTP Error 429: Too Many Requests
+download falhou 10458298 HTTP Error 429: Too Many Requests
+download falhou 4631017 HTTP Error 429: Too Many Requests
+download falhou 2406116 HTTP Error 429: Too Many Requests
+download falhou 10340608 HTTP Error 429: Too Many Requests
+download falhou 4636732 HTTP Error 429: Too Many Requests
+download falhou 7524771 HTTP Error 429: Too Many Requests
+download falhou 540589 HTTP Error 429: Too Many Requests
+download falhou 1822641 HTTP Error 429: Too Many Requests
+download falhou 2942469 HTTP Error 429: Too Many Requests
+download falhou 8653759 HTTP Error 429: Too Many Requests
+download falhou 270160 HTTP Error 429: Too Many Requests
+download falhou 56930 HTTP Error 429: Too Many Requests
+download falhou 4397970 HTTP Error 429: Too Many Requests
+ok 7 sunbeam forest 3725726 | forest, path, sunbeam, mist, woodland, trail, nature, foliage, tree, green, autumn, moody, mystical, sunlight, undergrowth, canopy, countryside, landscape, morning, serene
+ok 8 church interior light 1674158 | church, stained-glass, window, sunlight, pew, flower, bouquet, interior, religion, faith, prayer, worship, chapel, historic, rustic, shadow, light, quiet, spiritual, memorial
 AVISO: narração pelo edge-tts (não oficial). Cadastre AZURE_SPEECH_KEY antes de monetizar.
 trilha 117 New Dawn (Uplifting)
+foto inválida ignorada: /home/runner/work/candeia-diaria/candeia-diaria/trabalho/bomdia-20261228/fundo/00-2422866.jpg
+foto inválida ignorada: /home/runner/work/candeia-diaria/candeia-diaria/trabalho/bomdia-20261228/fundo/00-3111209.jpg
+foto inválida ignorada: /home/runner/work/candeia-diaria/candeia-diaria/trabalho/bomdia-20261228/fundo/00-3215287.jpg
+foto inválida ignorada: /home/runner/work/candeia-diaria/candeia-diaria/trabalho/bomdia-20261228/fundo/01-1043221.jpg
+foto inválida ignorada: /home/runner/work/candeia-diaria/candeia-diaria/trabalho/bomdia-20261228/fundo/01-123647.jpg
+foto inválida ignorada: /home/runner/work/candeia-diaria/candeia-diaria/trabalho/bomdia-20261228/fundo/01-224759.jpg
+foto inválida ignorada: /home/runner/work/candeia-diaria/candeia-diaria/trabalho/bomdia-20261228/fundo/01-2603650.jpg
+foto inválida ignorada: /home/runner/work/candeia-diaria/candeia-diaria/trabalho/bomdia-20261228/fundo/01-2658938.jpg
+foto inválida ignorada: /home/runner/work/candeia-diaria/candeia-diaria/trabalho/bomdia-20261228/fundo/01-4215587.jpg
+foto inválida ignorada: /home/runner/work/candeia-diaria/candeia-diaria/trabalho/bomdia-20261228/fundo/01-4562797.jpg
+foto inválida ignorada: /home/runner/work/candeia-diaria/candeia-diaria/trabalho/bomdia-20261228/fundo/01-477640.jpg
+foto inválida ignorada: /home/runner/work/candeia-diaria/candeia-diaria/trabalho/bomdia-20261228/fundo/01-7417771.jpg
+foto inválida ignorada: /home/runner/work/candeia-diaria/candeia-diaria/trabalho/bomdia-20261228/fundo/01-846707.jpg
+foto inválida ignorada: /home/runner/work/candeia-diaria/candeia-diaria/trabalho/bomdia-20261228/fundo/03-1771399.jpg
+foto inválida ignorada: /home/runner/work/candeia-diaria/candeia-diaria/trabalho/bomdia-20261228/fundo/03-2571045.jpg
+foto inválida ignorada: /home/runner/work/candeia-diaria/candeia-diaria/trabalho/bomdia-20261228/fundo/03-2671831.jpg
+foto inválida ignorada: /home/runner/work/candeia-diaria/candeia-diaria/trabalho/bomdia-20261228/fundo/03-3137039.jpg
+foto inválida ignorada: /home/runner/work/candeia-diaria/candeia-diaria/trabalho/bomdia-20261228/fundo/03-346719.jpg
+foto inválida ignorada: /home/runner/work/candeia-diaria/candeia-diaria/trabalho/bomdia-20261228/fundo/03-3783893.jpg
+foto inválida ignorada: /home/runner/work/candeia-diaria/candeia-diaria/trabalho/bomdia-20261228/fundo/03-4752353.jpg
+foto inválida ignorada: /home/runner/work/candeia-diaria/candeia-diaria/trabalho/bomdia-20261228/fundo/03-4945097.jpg
+foto inválida ignorada: /home/runner/work/candeia-diaria/candeia-diaria/trabalho/bomdia-20261228/fundo/03-5084307.jpg
+foto inválida ignorada: /home/runner/work/candeia-diaria/candeia-diaria/trabalho/bomdia-20261228/fundo/03-5497423.jpg
+foto inválida ignorada: /home/runner/work/candeia-diaria/candeia-diaria/trabalho/bomdia-20261228/fundo/03-7431825.jpg
+foto inválida ignorada: /home/runner/work/candeia-diaria/candeia-diaria/trabalho/bomdia-20261228/fundo/03-8063426.jpg
+foto inválida ignorada: /home/runner/work/candeia-diaria/candeia-diaria/trabalho/bomdia-20261228/fundo/03-935941.jpg
+foto inválida ignorada: /home/runner/work/candeia-diaria/candeia-diaria/trabalho/bomdia-20261228/fundo/03-997003.jpg
+foto inválida ignorada: /home/runner/work/candeia-diaria/candeia-diaria/trabalho/bomdia-20261228/fundo/05-1087119.jpg
+foto inválida ignorada: /home/runner/work/candeia-diaria/candeia-diaria/trabalho/bomdia-20261228/fundo/05-2986722.jpg
+foto inválida ignorada: /home/runner/work/candeia-diaria/candeia-diaria/trabalho/bomdia-20261228/fundo/05-354231.jpg
+foto inválida ignorada: /home/runner/work/candeia-diaria/candeia-diaria/trabalho/bomdia-20261228/fundo/05-3854101.jpg
+foto inválida ignorada: /home/runner/work/candeia-diaria/candeia-diaria/trabalho/bomdia-20261228/fundo/05-3953423.jpg
+foto inválida ignorada: /home/runner/work/candeia-diaria/candeia-diaria/trabalho/bomdia-20261228/fundo/05-6881415.jpg
+foto inválida ignorada: /home/runner/work/candeia-diaria/candeia-diaria/trabalho/bomdia-20261228/fundo/06-220735.jpg
+foto inválida ignorada: /home/runner/work/candeia-diaria/candeia-diaria/trabalho/bomdia-20261228/fundo/06-3970041.jpg
+foto inválida ignorada: /home/runner/work/candeia-diaria/candeia-diaria/trabalho/bomdia-20261228/fundo/06-5241912.jpg
+foto inválida ignorada: /home/runner/work/candeia-diaria/candeia-diaria/trabalho/bomdia-20261228/fundo/06-5297676.jpg
+foto inválida ignorada: /home/runner/work/candeia-diaria/candeia-diaria/trabalho/bomdia-20261228/fundo/06-5334515.jpg
+foto inválida ignorada: /home/runner/work/candeia-diaria/candeia-diaria/trabalho/bomdia-20261228/fundo/06-5360509.jpg
+foto inválida ignorada: /home/runner/work/candeia-diaria/candeia-diaria/trabalho/bomdia-20261228/fundo/06-5374221.jpg
+foto inválida ignorada: /home/runner/work/candeia-diaria/candeia-diaria/trabalho/bomdia-20261228/fundo/06-5541118.jpg
+foto inválida ignorada: /home/runner/work/candeia-diaria/candeia-diaria/trabalho/bomdia-20261228/fundo/06-6396340.jpg
+foto inválida ignorada: /home/runner/work/candeia-diaria/candeia-diaria/trabalho/bomdia-20261228/fundo/06-6844359.jpg
+foto inválida ignorada: /home/runner/work/candeia-diaria/candeia-diaria/trabalho/bomdia-20261228/fundo/06-7605290.jpg
+foto inválida ignorada: /home/runner/work/candeia-diaria/candeia-diaria/trabalho/bomdia-20261228/fundo/06-8040808.jpg
+foto inválida ignorada: /home/runner/work/candeia-diaria/candeia-diaria/trabalho/bomdia-20261228/fundo/06-8056934.jpg
+foto inválida ignorada: /home/runner/work/candeia-diaria/candeia-diaria/trabalho/bomdia-20261228/fundo/06-9971550.jpg
+foto inválida ignorada: /home/runner/work/candeia-diaria/candeia-diaria/trabalho/bomdia-20261228/fundo/07-10340608.jpg
+foto inválida ignorada: /home/runner/work/candeia-diaria/candeia-diaria/trabalho/bomdia-20261228/fundo/07-10458298.jpg
+foto inválida ignorada: /home/runner/work/candeia-diaria/candeia-diaria/trabalho/bomdia-20261228/fundo/07-1822641.jpg
+foto inválida ignorada: /home/runner/work/candeia-diaria/candeia-diaria/trabalho/bomdia-20261228/fundo/07-2406116.jpg
+foto inválida ignorada: /home/runner/work/candeia-diaria/candeia-diaria/trabalho/bomdia-20261228/fundo/07-270160.jpg
+foto inválida ignorada: /home/runner/work/candeia-diaria/candeia-diaria/trabalho/bomdia-20261228/fundo/07-2942469.jpg
+foto inválida ignorada: /home/runner/work/candeia-diaria/candeia-diaria/trabalho/bomdia-20261228/fundo/07-411491.jpg
+foto inválida ignorada: /home/runner/work/candeia-diaria/candeia-diaria/trabalho/bomdia-20261228/fundo/07-4397970.jpg
+foto inválida ignorada: /home/runner/work/candeia-diaria/candeia-diaria/trabalho/bomdia-20261228/fundo/07-4631017.jpg
+foto inválida ignorada: /home/runner/work/candeia-diaria/candeia-diaria/trabalho/bomdia-20261228/fundo/07-4636732.jpg
+foto inválida ignorada: /home/runner/work/candeia-diaria/candeia-diaria/trabalho/bomdia-20261228/fundo/07-5011254.jpg
+foto inválida ignorada: /home/runner/work/candeia-diaria/candeia-diaria/trabalho/bomdia-20261228/fundo/07-540589.jpg
+foto inválida ignorada: /home/runner/work/candeia-diaria/candeia-diaria/trabalho/bomdia-20261228/fundo/07-56930.jpg
+foto inválida ignorada: /home/runner/work/candeia-diaria/candeia-diaria/trabalho/bomdia-20261228/fundo/07-7524771.jpg
+foto inválida ignorada: /home/runner/work/candeia-diaria/candeia-diaria/trabalho/bomdia-20261228/fundo/07-8653759.jpg
 ok bomdia-20261228 (44.7s, fundo=fotos, voz=pt-BR-ThalitaMultilingualNeural)
-== magnificat-20261226-noite
-ok 8 mountain peak sunrise 56590 | mountain, summit, alpine, Switzerland, landscape, panorama, mountain landscape, sky, rock, ridge, peak, aerial, drone, sunset, golden hour, snow, valley, wilderness, scenic, sunlight, panoramic sweep
-ok 9 wheat field sunset 385269 | sunset, wheat, field, landscape, rural, nature, sky, sun, agriculture, horizon, peaceful, countryside, golden, grass, outdoor, scenic, dusk, serene, farming, tranquil
-ok 10 sunrise ocean 317272 | sunrise, morning, sunset, sky, twilight, evening, sea, ocean, coast, holiday, view, nature, beautiful, background, daytime, season, climate, beautiful wallpaper, island, trip, that, beach, calm, peaceful
-ok 11 sunrise ocean 190960 | sea, ocean, wave, rock, coastline, island, sunrise, dawn, morning, sunlight, reflection, seascape, nature, landscape, aerial, drone, shore, water, golden, Hong Kong
-AVISO: narração pelo edge-tts (não oficial). Cadastre AZURE_SPEECH_KEY antes de monetizar.
-trilha 96 Floating Light (Peaceful)
-[vost#0:0/rawvideo @ 0x56299c2d4f40] Error submitting a packet to the muxer: Broken pipe
+2 vídeo(s) gerado(s)
+[vost#0:0/rawvideo @ 0x55900adf3740] Error submitting a packet to the muxer: Broken pipe
     Last message repeated 1 times
-[out#0/rawvideo @ 0x56299c2e9280] Error muxing a packet
-[out#0/rawvideo @ 0x56299c2e9280] Task finished with error code: -32 (Broken pipe)
-[out#0/rawvideo @ 0x56299c2e9280] Terminating thread with return code -32 (Broken pipe)
-[vost#0:0/rawvideo @ 0x559016434e40] Error submitting a packet to the muxer: Broken pipe
-    Last message repeated 1 times
-[out#0/rawvideo @ 0x559016434ac0] Error muxing a packet
-[out#0/rawvideo @ 0x559016434ac0] Task finished with error code: -32 (Broken pipe)
-[out#0/rawvideo @ 0x559016434ac0] Terminating thread with return code -32 (Broken pipe)
-[vost#0:0/rawvideo @ 0x55b2b0016e40] Error submitting a packet to the muxer: Broken pipe
-    Last message repeated 1 times
-[out#0/rawvideo @ 0x55b2b0016ac0] Error muxing a packet
-[out#0/rawvideo @ 0x55b2b0016ac0] Task finished with error code: -32 (Broken pipe)
-[out#0/rawvideo @ 0x55b2b0016ac0] Terminating thread with return code -32 (Broken pipe)
-[vost#0:0/rawvideo @ 0x562065440900] Error submitting a packet to the muxer: Broken pipe
-    Last message repeated 1 times
-[out#0/rawvideo @ 0x562065440f40] Error muxing a packet
-[out#0/rawvideo @ 0x562065440f40] Task finished with error code: -32 (Broken pipe)
-[out#0/rawvideo @ 0x562065440f40] Terminating thread with return code -32 (Broken pipe)
-[vost#0:0/rawvideo @ 0x55f7697a5f40] Error submitting a packet to the muxer: Broken pipe
-    Last message repeated 1 times
-[out#0/rawvideo @ 0x55f7697ba280] Error muxing a packet
-[out#0/rawvideo @ 0x55f7697ba280] Task finished with error code: -32 (Broken pipe)
-[out#0/rawvideo @ 0x55f7697ba280] Terminating thread with return code -32 (Broken pipe)
-ok magnificat-20261226-noite (67.9s, fundo=videos, voz=pt-BR-ThalitaMultilingualNeural)
-== saudade-20261227-noite
-ok 0 ocean waves sunset 4840012 | sea cave, cave, rock formation, rocky coast, ocean, seascape, sunset, sunset sky, horizon, wave, shoreline, coastal landscape, geology, cliff, stone, silhouette, natural frame, golden hour, tranquil, outdoors
-ok 1 sunset clouds 4337884 | sunset, sun, heaven, clouds, sea, ocean, mood, evening atmosphere, sunrise, dusk, afterglow, water, horizon, the atmosphere, postcard, nature, greeting card
-ok 2 calm lake 4695882 | lake, dusk, sunset, landscape, reflection, cloud, sky, water, tree, silhouette, shore, peninsula, calm, evening, nature, horizon, light, golden, cloudy, landscape-photography
-ok 3 lonely road sunset 10579904 | canyon, gorge, river, winding, road, cliff, rock, valley, aerial-view, landscape, nature, water, reflection, golden-hour, sunset, rugged, remote, narrow-road, scenic, wilderness, Konya, Pınarcık, Türkiye
-ok 4 rain window 5179642 | leaf, foliage, plant, raindrop, water, glass, window, rain, wet, moisture, green, nature, close-up, macro, botanical, garden, outdoor, blur, reflection, background
-ok 5 virgin mary statue 7134530 | Marian apparition, Virgin Mary, Lourdes, Bernadette, Catholic, shrine, altar, church, statue, sculpture, prayer, kneeling, devotion, Gothic, neo-Gothic, gold ornament, rock, Marian devotion, religious art, blue
-ok 6 night sky stars 5437283 | lighthouse, nature, mountains, rocks, stars, sky, night sky, night, space, galaxy, moon, universe, astronomy, cosmos, constellation, starry, landscape
-ok 7 waterfall forest 8347221 | waterfall, river, cascade, gorge, rock, forest, moss, long-exposure, landscape, nature, flowing-water, stream, dusk, sunset, twilight, wilderness, scenic, cliff, riverbank, silky-water
-AVISO: narração pelo edge-tts (não oficial). Cadastre AZURE_SPEECH_KEY antes de monetizar.
-trilha 457 Inner Calm (Peaceful)
-ok saudade-20261227-noite (36.8s, fundo=fotos, voz=pt-BR-AntonioNeural)
-4 vídeo(s) gerado(s)
-[vost#0:0/rawvideo @ 0x559ddfd05d00] Error submitting a packet to the muxer: Broken pipe
-    Last message repeated 1 times
-[out#0/rawvideo @ 0x559ddfce6180] Error muxing a packet
-[out#0/rawvideo @ 0x559ddfce6180] Task finished with error code: -32 (Broken pipe)
-[out#0/rawvideo @ 0x559ddfce6180] Terminating thread with return code -32 (Broken pipe)
-[vost#0:0/rawvideo @ 0x56551f96f100] [vost#0:0/rawvideo @ 0x56265da2b900] Error submitting a packet to the muxer: Broken pipe
-Error submitting a packet to the muxer: Broken pipe
-    Last message repeated 1 times
-    Last message repeated 1 times
-[out#0/rawvideo @ 0x56265da2bf40] [out#0/rawvideo @ 0x56551f962500] Error muxing a packet
-Error muxing a packet
-[out#0/rawvideo @ 0x56551f962500] [out#0/rawvideo @ 0x56265da2bf40] Task finished with error code: -32 (Broken pipe)
-Task finished with error code: -32 (Broken pipe)
-[out#0/rawvideo @ 0x56265da2bf40] Terminating thread with return code -32 (Broken pipe)
-[out#0/rawvideo @ 0x56551f962500] Terminating thread with return code -32 (Broken pipe)
-[out#0/rawvideo @ 0x56265da2bf40] Error writing trailer: Broken pipe
-[out#0/rawvideo @ 0x56265da2bf40] Error closing file: Broken pipe
-[out#0/rawvideo @ 0x559ddfce6180] Error writing trailer: Broken pipe
-[out#0/rawvideo @ 0x559ddfce6180] Error closing file: Broken pipe
-[out#0/rawvideo @ 0x56551f962500] Error writing trailer: Broken pipe
-[out#0/rawvideo @ 0x56551f962500] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x55900ad53780] Error muxing a packet
+[out#0/rawvideo @ 0x55900ad53780] Task finished with error code: -32 (Broken pipe)
+[out#0/rawvideo @ 0x55900ad53780] Terminating thread with return code -32 (Broken pipe)
+[out#0/rawvideo @ 0x55900ad53780] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x55900ad53780] Error closing file: Broken pipe
