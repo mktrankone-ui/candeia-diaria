@@ -2095,9 +2095,9 @@
   "duracao": 44.7,
   "fundo": "fotos",
   "trilha": {
-   "id": 119,
-   "titulo": "New Dawn (Inspiring)",
-   "url": "https://media.snipsound.com/audio/rf_cin02c_new_dawn_inspiring.mp3"
+   "id": 117,
+   "titulo": "New Dawn (Uplifting)",
+   "url": "https://media.snipsound.com/audio/rf_cin02b_new_dawn_uplifting.mp3"
   },
   "voz": "pt-BR-ThalitaMultilingualNeural",
   "tipo_voz": "feminina",
@@ -2131,7 +2131,9 @@
   "duracao": 67.9,
   "fundo": "videos",
   "trilha": {
-   "titulo": "ambiente-01.mp3"
+   "id": 96,
+   "titulo": "Floating Light (Peaceful)",
+   "url": "https://media.snipsound.com/audio/rf_amb01a_floating_light_peaceful.mp3"
   },
   "voz": "pt-BR-ThalitaMultilingualNeural",
   "tipo_voz": "feminina",
@@ -2147,9 +2149,9 @@
   "duracao": 36.8,
   "fundo": "fotos",
   "trilha": {
-   "id": 96,
-   "titulo": "Floating Light (Peaceful)",
-   "url": "https://media.snipsound.com/audio/rf_amb01a_floating_light_peaceful.mp3"
+   "id": 457,
+   "titulo": "Inner Calm (Peaceful)",
+   "url": "https://media.snipsound.com/audio/rf_med01a_inner_calm_peaceful.mp3"
   },
   "voz": "pt-BR-AntonioNeural",
   "tipo_voz": "masculina",
