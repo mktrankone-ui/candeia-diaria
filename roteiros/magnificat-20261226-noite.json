@@ -1,0 +1,55 @@
+{
+  "id": "magnificat-20261226-noite",
+  "serie": "Reze comigo o Magnificat",
+  "tema": "nossa_senhora",
+  "trilha_tema": "paz",
+  "fundo": "videos",
+  "voz": "feminina",
+  "formato": "tradicional",
+  "estilo": "montserrat",
+  "layout": "centro",
+  "linhas": [
+    "Neste sábado de Natal, reze comigo o *Magnificat*, o canto de Maria, por quem você ama.",
+    "A minha alma engrandece o *Senhor*,",
+    "e o meu espírito se alegra em Deus, meu *Salvador*,",
+    "porque olhou para a humildade de sua *serva*.",
+    "Doravante todas as gerações me chamarão *bem-aventurada*,",
+    "porque o Todo-poderoso fez grandes coisas em meu favor. Santo é o seu *nome*.",
+    "A sua *misericórdia* se estende, de geração em geração, sobre aqueles que o temem.",
+    "Manifestou o poder do seu braço e dispersou os *soberbos*.",
+    "Derrubou do trono os poderosos e elevou os *humildes*.",
+    "Encheu de bens os famintos e despediu os ricos de mãos *vazias*.",
+    "Acolheu Israel, seu servo, lembrado da sua *misericórdia*,",
+    "conforme prometera a nossos pais, em favor de Abraão e de sua descendência, para *sempre*.",
+    "Glória ao Pai, ao Filho e ao Espírito Santo. *Amém*."
+  ],
+  "referencia": {
+    "linha": 1,
+    "texto": "Lucas 1,46-55"
+  },
+  "cenas": [
+    "virgin mary statue",
+    "church candles",
+    "sun rays clouds",
+    "white roses",
+    "cathedral light",
+    "light through window",
+    "starry sky mountains",
+    "lion sunset",
+    "mountain peak sunrise",
+    "wheat field sunset",
+    "sunrise ocean",
+    "family walking field",
+    "cross sunset",
+    "rosary hands"
+  ],
+  "cta": [
+    "Envie esta oração para a sua *mãe*",
+    "ou para quem reza com você"
+  ],
+  "cta_falado": "Envie o Magnificat para a sua mãe ou para quem reza com você.",
+  "cta_tipo": "enviar",
+  "legenda": "Reze comigo o Magnificat 🌹\n\nÉ o canto de Maria quando visitou Isabel, e a Igreja o reza todos os dias nas Vésperas. Neste sábado de Natal, reze com Nossa Senhora agradecendo tudo o que Deus fez por você este ano. Envie para a sua mãe ou para quem reza com você e escreva AMÉM.\n\n#magnificat #nossasenhora #sabadodemaria #natal #oração #catolico #igrejacatolica #candeiadiaria",
+  "slot": "noite",
+  "data": "2026-12-26"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "bomdia-20261228",
+  "serie": "Segunda-feira",
+  "tema": "familia",
+  "trilha_tema": "amanhecer",
+  "fundo": "fotos",
+  "voz": "feminina",
+  "formato": "bom_dia",
+  "estilo": "classico",
+  "layout": "baixo",
+  "rodape": "Bom dia!",
+  "linhas": [
+    "Deus, hoje é segunda-feira, 28 de dezembro, dia dos *Santos Inocentes*.",
+    "Obrigada por esta última semana do *ano* que começa.",
+    "Jesus, Tu disseste: deixai vir a mim as *crianças*.",
+    "Hoje eu Te entrego os meus filhos, netos e *afilhados*.",
+    "Protege cada criança do mal, da fome e da *violência*.",
+    "Consola as mães e os pais que choram por um *filho*.",
+    "Abençoa o meu trabalho e o pão desta *semana*.",
+    "Santo Anjo da Guarda, guarda as nossas crianças. Em nome de Jesus, *amém*."
+  ],
+  "referencia": {
+    "linha": 2,
+    "texto": "Marcos 10,14"
+  },
+  "cenas": [
+    "sunrise field",
+    "sunrise mountains",
+    "mother child sunset",
+    "father son nature",
+    "sun rays clouds",
+    "candle light",
+    "wheat field sunset",
+    "sunbeam forest",
+    "golden hour meadow"
+  ],
+  "cta": [
+    "Envie este bom dia para uma *mãe* que você conhece",
+    "e escreva AMÉM pelas crianças"
+  ],
+  "cta_falado": "Envie este bom dia para uma mãe que você conhece, e escreva amém pelas crianças.",
+  "cta_tipo": "enviar",
+  "legenda": "Bom dia, Deus 🙏 Segunda-feira, 28 de dezembro\n\nHoje a Igreja lembra os Santos Inocentes, as crianças de Belém. É dia de rezar por todas as crianças. Envie este bom dia para uma mãe que você conhece e escreva AMÉM pelas crianças da sua família.\n\n#bomdia #bomdiadeus #segundafeira #28dedezembro #santosinocentes #filhos #criancas #oracao #candeiadiaria #catolico",
+  "slot": "bomdia",
+  "data": "2026-12-28"
+}

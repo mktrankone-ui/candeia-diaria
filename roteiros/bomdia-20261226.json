@@ -1,0 +1,46 @@
+{
+  "id": "bomdia-20261226",
+  "serie": "Sábado",
+  "tema": "amanhecer",
+  "trilha_tema": "amanhecer",
+  "fundo": "videos",
+  "voz": "masculina",
+  "formato": "bom_dia",
+  "estilo": "classico",
+  "layout": "baixo",
+  "rodape": "Bom dia!",
+  "linhas": [
+    "Deus, hoje é sábado, 26 de dezembro, dia de *Santo Estêvão*, o primeiro mártir.",
+    "Ainda com a alegria do Natal, eu Te agradeço por este novo *dia*.",
+    "Estêvão perdoou até quem o feria; ensina-me também a *perdoar*.",
+    "Se ficou alguma mágoa nestes dias de festa, eu a coloco nas Tuas *mãos*.",
+    "Abençoa a minha família e quem ainda está na *estrada* voltando para casa.",
+    "Dá força a quem trabalha hoje e paz a quem está *cansado*.",
+    "Neste sábado, Nossa Senhora, cobre a minha casa com o teu *manto*.",
+    "Santo Estêvão, rogai por nós. Em nome de Jesus, *amém*."
+  ],
+  "referencia": {
+    "linha": 2,
+    "texto": "Atos 7,60"
+  },
+  "cenas": [
+    "sunrise sky clouds",
+    "sunrise mountains",
+    "praying hands light",
+    "hands holding sunset",
+    "road mountains sunrise",
+    "golden hour meadow",
+    "virgin mary statue",
+    "sunrise cross",
+    "person arms open sunrise"
+  ],
+  "cta": [
+    "Envie este bom dia para alguém com quem você quer fazer as *pazes*",
+    "e escreva AMÉM"
+  ],
+  "cta_falado": "Envie este bom dia para alguém com quem você quer fazer as pazes, e escreva amém nos comentários.",
+  "cta_tipo": "enviar",
+  "legenda": "Bom dia, Deus 🙏 Sábado, 26 de dezembro\n\nHoje a Igreja celebra Santo Estêvão, o primeiro mártir, que morreu perdoando quem o feria. Envie este bom dia para alguém com quem você quer fazer as pazes depois das festas e escreva AMÉM se rezou comigo.\n\n#bomdia #bomdiadeus #sabado #26dedezembro #santoestevao #natal #perdao #oracao #candeiadiaria #catolico",
+  "slot": "bomdia",
+  "data": "2026-12-26"
+}

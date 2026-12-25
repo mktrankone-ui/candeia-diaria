@@ -1,0 +1,46 @@
+{
+  "id": "bomdia-20261227",
+  "serie": "Domingo",
+  "tema": "familia",
+  "trilha_tema": "familia",
+  "fundo": "videos",
+  "voz": "feminina",
+  "formato": "bom_dia",
+  "estilo": "classico",
+  "layout": "centro",
+  "rodape": "Bom dia!",
+  "linhas": [
+    "Deus, hoje é domingo, 27 de dezembro, dia da *Sagrada Família*.",
+    "Obrigada por Jesus, Maria e José, e pela família que Tu me *deste*.",
+    "José se levantou de noite para proteger o Menino e sua *Mãe*.",
+    "Protege também a minha casa, mesmo nos dias *difíceis*.",
+    "Cura as mágoas entre pais e filhos, entre irmãos e *casais*.",
+    "Lembra-Te de quem está longe e de quem não tem *família* por perto.",
+    "Que hoje, na Missa, a minha família seja *abençoada*.",
+    "Jesus, Maria e José, a minha família vossa é. *Amém*."
+  ],
+  "referencia": {
+    "linha": 2,
+    "texto": "Mateus 2,14"
+  },
+  "cenas": [
+    "sunrise sky clouds",
+    "family walking field",
+    "starry sky mountains",
+    "family hug sunset",
+    "father son nature",
+    "person standing ocean sunset",
+    "church interior light",
+    "mother child sunset",
+    "sun rays clouds"
+  ],
+  "cta": [
+    "Envie este bom dia para o grupo da sua *família*",
+    "e escreva: Jesus, Maria e José"
+  ],
+  "cta_falado": "Envie este bom dia para o grupo da sua família, e escreva nos comentários: Jesus, Maria e José.",
+  "cta_tipo": "enviar",
+  "legenda": "Bom dia, Deus 🙏 Domingo, 27 de dezembro: festa da Sagrada Família\n\nJosé, Maria e Jesus também passaram por dias difíceis e permaneceram juntos. Envie este bom dia para o grupo da sua família e escreva nos comentários: Jesus, Maria e José 🙏\n\n#bomdia #bomdiadeus #domingo #27dedezembro #sagradafamilia #familia #natal #oracao #candeiadiaria #catolico",
+  "slot": "bomdia",
+  "data": "2026-12-27"
+}

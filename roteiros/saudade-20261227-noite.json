@@ -1,0 +1,43 @@
+{
+  "id": "saudade-20261227-noite",
+  "serie": "Oração por quem sentiu saudade no Natal",
+  "tema": "luto",
+  "trilha_tema": "paz",
+  "fundo": "fotos",
+  "voz": "masculina",
+  "formato": "oracao",
+  "estilo": "poppins",
+  "layout": "baixo",
+  "linhas": [
+    "Se neste Natal faltou alguém à sua mesa, reze comigo *agora*.",
+    "Senhor, Tu conheces a *saudade* que ficou depois da festa.",
+    "Guarda junto de Ti quem já *partiu*, na Tua paz.",
+    "Aproxima de nós quem está *longe*, por distância ou por mágoa.",
+    "Enxuga as lágrimas que ninguém *viu* nestes dias.",
+    "Maria, que conheceste a dor, fica perto de quem *chora*.",
+    "Em nome de Jesus, *amém*."
+  ],
+  "referencia": {
+    "linha": 4,
+    "texto": "Apocalipse 21,4"
+  },
+  "cenas": [
+    "candle light dark",
+    "sunset clouds",
+    "sun rays clouds",
+    "person standing ocean sunset",
+    "white roses",
+    "virgin mary statue",
+    "night sky stars",
+    "candle light"
+  ],
+  "cta": [
+    "Envie para alguém que passou este Natal com *saudade*",
+    "Uma oração pode abraçar de longe"
+  ],
+  "cta_falado": "Envie esta oração para alguém que passou este Natal com saudade.",
+  "cta_tipo": "enviar",
+  "legenda": "Oração por quem sentiu saudade no Natal 🕯️\n\nTem gente que sorriu na foto e chorou depois, sozinha. Se faltou alguém à sua mesa, reze comigo. Envie para alguém que passou este Natal com saudade e escreva AMÉM.\n\nSe a tristeza estiver pesada demais, procure ajuda: um padre, um psicólogo ou o CVV (188).\n\n#saudade #luto #natal #oração #fé #Deus #catolico #nossasenhora #candeiadiaria",
+  "slot": "noite",
+  "data": "2026-12-27"
+}

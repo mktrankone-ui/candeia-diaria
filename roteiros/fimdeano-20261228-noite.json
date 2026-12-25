@@ -1,0 +1,43 @@
+{
+  "id": "fimdeano-20261228-noite",
+  "serie": "Oração de quem chegou cansado ao fim do ano",
+  "tema": "paz",
+  "trilha_tema": "noite",
+  "fundo": "videos",
+  "voz": "masculina",
+  "formato": "oracao",
+  "estilo": "montserrat",
+  "layout": "baixo",
+  "linhas": [
+    "Se este ano pesou nos seus ombros, reze comigo esta *noite*.",
+    "Senhor, eu chego cansado ao fim de *dezembro*.",
+    "Carreguei preocupações que nem consegui *contar*.",
+    "Hoje eu lanço sobre Ti o meu *fardo*.",
+    "Fica com o que eu não consegui resolver e me dá *descanso*.",
+    "Nossa Senhora, segura a minha mão nesta *última* semana do ano.",
+    "Em nome de Jesus, *amém*."
+  ],
+  "referencia": {
+    "linha": 3,
+    "texto": "Salmo 55(54),23"
+  },
+  "cenas": [
+    "night lake moon",
+    "man thinking nature",
+    "lonely road sunset",
+    "storm clouds light",
+    "calm lake",
+    "rosary hands",
+    "starry sky mountains",
+    "moonlight ocean"
+  ],
+  "cta": [
+    "Envie para alguém que chegou *cansado* ao fim do ano",
+    "Uma oração pode mudar a noite de alguém"
+  ],
+  "cta_falado": "Envie esta oração para alguém que chegou cansado ao fim do ano.",
+  "cta_tipo": "enviar",
+  "legenda": "Oração de quem chegou cansado ao fim do ano 🙏\n\nNem tudo se resolveu, e tudo bem: hoje a gente entrega o fardo nas mãos de Deus. Envie para alguém que chegou cansado ao fim do ano e escreva AMÉM.\n\n#oração #fé #Deus #Jesus #fimdeano #cansaço #catolico #igrejacatolica #candeiadiaria",
+  "slot": "noite",
+  "data": "2026-12-28"
+}
