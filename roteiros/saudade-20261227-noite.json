@@ -1,7 +1,7 @@
 {
   "id": "saudade-20261227-noite",
   "serie": "Oração por quem sentiu saudade no Natal",
-  "tema": "luto",
+  "tema": "paz",
   "trilha_tema": "paz",
   "fundo": "fotos",
   "voz": "masculina",
@@ -22,14 +22,14 @@
     "texto": "Apocalipse 21,4"
   },
   "cenas": [
-    "candle light dark",
+    "church candles",
     "sunset clouds",
-    "sun rays clouds",
-    "person standing ocean sunset",
     "white roses",
+    "lonely road sunset",
+    "rain window",
     "virgin mary statue",
     "night sky stars",
-    "candle light"
+    "starry sky mountains"
   ],
   "cta": [
     "Envie para alguém que passou este Natal com *saudade*",
