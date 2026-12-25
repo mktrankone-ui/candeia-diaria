@@ -2050,5 +2050,111 @@
   "cta_tipo": "enviar",
   "formato": "historia",
   "motor_voz": "edge"
+ },
+ "bomdia-20261226": {
+  "arquivo": "bomdia-20261226.mp4",
+  "url": "https://raw.githubusercontent.com/mktrankone-ui/candeia-diaria/videos/bomdia-20261226.mp4",
+  "serie": "Sábado",
+  "legenda": "Bom dia, Deus 🙏 Sábado, 26 de dezembro\n\nHoje a Igreja celebra Santo Estêvão, o primeiro mártir, que morreu perdoando quem o feria. Envie este bom dia para alguém com quem você quer fazer as pazes depois das festas e escreva AMÉM se rezou comigo.\n\n#bomdia #bomdiadeus #sabado #26dedezembro #santoestevao #natal #perdao #oracao #candeiadiaria #catolico",
+  "duracao": 52.6,
+  "fundo": "videos",
+  "trilha": {
+   "id": 114,
+   "titulo": "Horizon Line (Hopeful)",
+   "url": "https://media.snipsound.com/audio/rf_cin02a_2_horizon_line_hopeful.mp3"
+  },
+  "voz": "pt-BR-AntonioNeural",
+  "tipo_voz": "masculina",
+  "cta_tipo": "enviar",
+  "formato": "bom_dia",
+  "motor_voz": "edge"
+ },
+ "bomdia-20261227": {
+  "arquivo": "bomdia-20261227.mp4",
+  "url": "https://raw.githubusercontent.com/mktrankone-ui/candeia-diaria/videos/bomdia-20261227.mp4",
+  "serie": "Domingo",
+  "legenda": "Bom dia, Deus 🙏 Domingo, 27 de dezembro: festa da Sagrada Família\n\nJosé, Maria e Jesus também passaram por dias difíceis e permaneceram juntos. Envie este bom dia para o grupo da sua família e escreva nos comentários: Jesus, Maria e José 🙏\n\n#bomdia #bomdiadeus #domingo #27dedezembro #sagradafamilia #familia #natal #oracao #candeiadiaria #catolico",
+  "duracao": 47.1,
+  "fundo": "videos",
+  "trilha": {
+   "id": 116,
+   "titulo": "Horizon Line (Uplifting)",
+   "url": "https://media.snipsound.com/audio/rf_cin02b_2_horizon_line_uplifting.mp3"
+  },
+  "voz": "pt-BR-ThalitaMultilingualNeural",
+  "tipo_voz": "feminina",
+  "cta_tipo": "enviar",
+  "formato": "bom_dia",
+  "motor_voz": "edge"
+ },
+ "bomdia-20261228": {
+  "arquivo": "bomdia-20261228.mp4",
+  "url": "https://raw.githubusercontent.com/mktrankone-ui/candeia-diaria/videos/bomdia-20261228.mp4",
+  "serie": "Segunda-feira",
+  "legenda": "Bom dia, Deus 🙏 Segunda-feira, 28 de dezembro\n\nHoje a Igreja lembra os Santos Inocentes, as crianças de Belém. É dia de rezar por todas as crianças. Envie este bom dia para uma mãe que você conhece e escreva AMÉM pelas crianças da sua família.\n\n#bomdia #bomdiadeus #segundafeira #28dedezembro #santosinocentes #filhos #criancas #oracao #candeiadiaria #catolico",
+  "duracao": 44.7,
+  "fundo": "fotos",
+  "trilha": {
+   "id": 119,
+   "titulo": "New Dawn (Inspiring)",
+   "url": "https://media.snipsound.com/audio/rf_cin02c_new_dawn_inspiring.mp3"
+  },
+  "voz": "pt-BR-ThalitaMultilingualNeural",
+  "tipo_voz": "feminina",
+  "cta_tipo": "enviar",
+  "formato": "bom_dia",
+  "motor_voz": "edge"
+ },
+ "fimdeano-20261228-noite": {
+  "arquivo": "fimdeano-20261228-noite.mp4",
+  "url": "https://raw.githubusercontent.com/mktrankone-ui/candeia-diaria/videos/fimdeano-20261228-noite.mp4",
+  "serie": "Oração de quem chegou cansado ao fim do ano",
+  "legenda": "Oração de quem chegou cansado ao fim do ano 🙏\n\nNem tudo se resolveu, e tudo bem: hoje a gente entrega o fardo nas mãos de Deus. Envie para alguém que chegou cansado ao fim do ano e escreva AMÉM.\n\n#oração #fé #Deus #Jesus #fimdeano #cansaço #catolico #igrejacatolica #candeiadiaria",
+  "duracao": 34.0,
+  "fundo": "videos",
+  "trilha": {
+   "id": 464,
+   "titulo": "Night Light (Sleepy)",
+   "url": "https://media.snipsound.com/audio/rf_med02a_2_night_light_sleepy.mp3"
+  },
+  "voz": "pt-BR-AntonioNeural",
+  "tipo_voz": "masculina",
+  "cta_tipo": "enviar",
+  "formato": "oracao",
+  "motor_voz": "edge"
+ },
+ "magnificat-20261226-noite": {
+  "arquivo": "magnificat-20261226-noite.mp4",
+  "url": "https://raw.githubusercontent.com/mktrankone-ui/candeia-diaria/videos/magnificat-20261226-noite.mp4",
+  "serie": "Reze comigo o Magnificat",
+  "legenda": "Reze comigo o Magnificat 🌹\n\nÉ o canto de Maria quando visitou Isabel, e a Igreja o reza todos os dias nas Vésperas. Neste sábado de Natal, reze com Nossa Senhora agradecendo tudo o que Deus fez por você este ano. Envie para a sua mãe ou para quem reza com você e escreva AMÉM.\n\n#magnificat #nossasenhora #sabadodemaria #natal #oração #catolico #igrejacatolica #candeiadiaria",
+  "duracao": 67.9,
+  "fundo": "videos",
+  "trilha": {
+   "titulo": "ambiente-01.mp3"
+  },
+  "voz": "pt-BR-ThalitaMultilingualNeural",
+  "tipo_voz": "feminina",
+  "cta_tipo": "enviar",
+  "formato": "tradicional",
+  "motor_voz": "edge"
+ },
+ "saudade-20261227-noite": {
+  "arquivo": "saudade-20261227-noite.mp4",
+  "url": "https://raw.githubusercontent.com/mktrankone-ui/candeia-diaria/videos/saudade-20261227-noite.mp4",
+  "serie": "Oração por quem sentiu saudade no Natal",
+  "legenda": "Oração por quem sentiu saudade no Natal 🕯️\n\nTem gente que sorriu na foto e chorou depois, sozinha. Se faltou alguém à sua mesa, reze comigo. Envie para alguém que passou este Natal com saudade e escreva AMÉM.\n\nSe a tristeza estiver pesada demais, procure ajuda: um padre, um psicólogo ou o CVV (188).\n\n#saudade #luto #natal #oração #fé #Deus #catolico #nossasenhora #candeiadiaria",
+  "duracao": 36.8,
+  "fundo": "fotos",
+  "trilha": {
+   "id": 96,
+   "titulo": "Floating Light (Peaceful)",
+   "url": "https://media.snipsound.com/audio/rf_amb01a_floating_light_peaceful.mp3"
+  },
+  "voz": "pt-BR-AntonioNeural",
+  "tipo_voz": "masculina",
+  "cta_tipo": "enviar",
+  "formato": "oracao",
+  "motor_voz": "edge"
  }
 }
